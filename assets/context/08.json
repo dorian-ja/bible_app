@@ -1,0 +1,46 @@
+{
+ "book": "Ruth",
+ "intro": [
+  {
+   "title": "Cadre historique",
+   "text": [
+    "Les événements se déroulent vers 1100 av. J.-C., à l'époque des Juges.",
+    "Israël a alors peu de structures politiques. Les liens de clan et de tribu comptent plus que l'identité nationale.",
+    "La plupart des familles vivent de leurs récoltes et de leurs animaux. Les collines d'Israël sont fertiles, mais quelques années de faibles pluies peuvent provoquer une famine."
+   ]
+  },
+  {
+   "title": "Lieux",
+   "text": [
+    "L'histoire se passe entre Bethléhem, en Juda, et le pays de Moab. Le retour à Bethléhem a lieu au début de la récolte de l'orge, au printemps."
+   ]
+  },
+  {
+   "title": "Auteur et date",
+   "text": [
+    "L'auteur est inconnu.",
+    "Certains spécialistes pensent que le récit est fictif. D'autres, dont les auteurs de ces notes, le jugent ancré dans l'histoire, car il reflète bien son époque. Il n'existe pas de preuve directe de l'existence des personnages."
+   ]
+  }
+ ],
+ "notes": [
+  {"c": 1, "v": 1, "c2": 1, "v2": 1, "type": "Époque", "text": ["Les juges ont régné à partir de la mort de Josué (environ 1376 ou 1200 av. J.-C.) jusqu'au début du règne du roi Saül (environ 1050 av. J.-C.).", "Les événements du livre de Ruth ont eu lieu vers 1100 av. J.-C.", "La famine dans les collines d'Israël était généralement causée par la sécheresse.", "Bethléhem était une petite ville dans les collines du nord de Juda.", "Moab, la région au sud-est de Juda, recevait parfois suffisamment de pluie pour ses besoins, alors que Juda n'en recevait pas."]},
+  {"c": 1, "v": 2, "c2": 1, "v2": 2, "type": "Lieu", "text": ["Les Ephratiens étaient du clan d'Ephrata, qui se trouvait à Bethléhem en Juda."]},
+  {"c": 1, "v": 15, "c2": 1, "v2": 15, "type": "Culture", "text": ["Chaque nation croyait en sa propre divinité territoriale."]},
+  {"c": 1, "v": 22, "c2": 1, "v2": 22, "type": "Coutume", "text": ["La récolte de l'orge commençait entre la fin du mois de mars et la mi-avril, selon notre calendrier."]},
+  {"c": 2, "v": 2, "c2": 2, "v2": 2, "type": "Coutume", "text": ["Les moissonneurs devaient laisser du grain pour que les pauvres puissent glaner."]},
+  {"c": 2, "v": 7, "c2": 2, "v2": 7, "type": "Coutume", "text": ["De nombreux agriculteurs des collines d'Israël ont érigé des abris à côté de leurs champs pour les utiliser pendant la récolte. Les travailleurs utilisaient ces abris pour se mettre à l'ombre pendant le déjeuner, ou d'autres pauses pendant la longue et dure journée de travail. De tels abris peuvent encore être vus dans certaines parties des collines."]},
+  {"c": 2, "v": 8, "c2": 2, "v2": 9, "type": "Coutume", "text": ["Après que les hommes ont coupé le grain et l'ont attaché en petits paquets, les femmes rassemblent les paquets en plus grandes gerbes. La Torah ne demandait pas aux agriculteurs de permettre aux glaneurs d'entrer dans les champs avant que les gerbes aient été emmenées à l'aire de battage."]},
+  {"c": 2, "v": 19, "c2": 2, "v2": 19, "type": "Mesure", "text": ["Ruth n'aurait normalement pas pu glaner plus qu'un épha d'orge (environ 20 litres)."]},
+  {"c": 2, "v": 20, "c2": 2, "v2": 20, "type": "Coutume", "text": ["La loi spécifiait que le go’el, le parent masculin le plus proche, devait aider un parent qui se retrouvait dans des difficultés économiques."]},
+  {"c": 3, "v": 2, "c2": 3, "v2": 2, "type": "Coutume", "text": ["L’aire de battage était une zone plane, faite de pierre ou de terre tassée. Le fermier y déposait des gerbes de grain qu’il battait pour en séparer le grain de la paille. Ensuite, il procédait au vannage en lançant le mélange en l’air à l’aide d’une fourche ou d’une pelle en bois. Le vent emportait la paille et le son, plus légers, tandis que les grains plus lourds retombaient sur l’aire."]},
+  {"c": 3, "v": 3, "c2": 3, "v2": 3, "type": "Coutume", "text": ["Ruth s’était probablement lavée à l’aide d’un linge trempé dans l’eau, car seuls les riches disposaient d’installations permettant l’immersion. Le bain n’était pas une habitude quotidienne, mais un geste réservé aux occasions particulières."]},
+  {"c": 3, "v": 7, "c2": 3, "v2": 7, "type": "Coutume", "text": ["Le propriétaire terrien passait la nuit sur l’aire de battage afin de décourager les voleurs de venir prendre du grain."]},
+  {"c": 3, "v": 9, "c2": 3, "v2": 9, "type": "Coutume", "text": ["Étends ton aile sur ta servante : c'était une façon de demander à Boaz de l'épouser."]},
+  {"c": 3, "v": 15, "c2": 3, "v2": 15, "type": "Mesure", "text": ["Il existait deux types de mesure. La plus petite, l’omer, représentait un dixième d’un épha (environ 2 litres), tandis que la plus grande, le seah, équivalait à un tiers d’un épha (presque 7 litres)."]},
+  {"c": 4, "v": 1, "c2": 4, "v2": 1, "type": "Coutume", "text": ["La majorité des transactions légales, y compris celles liées aux transferts de propriété, se déroulaient à la porte de la ville."]},
+  {"c": 4, "v": 4, "c2": 4, "v2": 4, "type": "Coutume", "text": ["La loi prévoyait qu’un proche parent, appelé rédempteur familial, intervienne pour acheter une terre lorsqu’un propriétaire était contraint de la vendre, en exerçant son droit de rachat.", "Cette disposition visait à maintenir la terre au sein de la famille ; le rédempteur agissait alors comme gardien du bien jusqu’à ce que le propriétaire appauvri puisse se rétablir financièrement et le récupérer."]},
+  {"c": 4, "v": 5, "c2": 4, "v2": 5, "type": "Coutume", "text": ["Dans l’ancien Israël, la propriété foncière et la transmission d’un héritage étaient étroitement liées."]},
+  {"c": 4, "v": 7, "c2": 4, "v2": 7, "type": "Coutume", "text": ["Le livre de Ruth n'a pas été écrit immédiatement après les événements qu’il décrit. Au moment de sa rédaction, la plupart des gens ne se souvenaient plus de cette coutume consistant à retirer une sandale, ni de sa signification. Pourtant, ce geste symbolisait le transfert d’un droit d’achat pour racheter une terre."]}
+ ]
+}
