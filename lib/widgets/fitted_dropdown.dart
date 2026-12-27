@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 
-/// Liste déroulante sur toute la largeur disponible.
+/// Liste déroulante sur toute la largeur disponible, dont le choix rétrécit
+/// pour rester lisible en entier (petit écran, grande police).
 class FittedDropdown extends StatelessWidget {
   const FittedDropdown({
     super.key,
@@ -28,6 +29,16 @@ class FittedDropdown extends StatelessWidget {
       items: [
         for (final v in items)
           DropdownMenuItem(value: v, child: Text(label(v))),
+      ],
+      selectedItemBuilder: (context) => [
+        for (final v in items)
+          Align(
+            alignment: AlignmentDirectional.centerStart,
+            child: FittedBox(
+              fit: BoxFit.scaleDown,
+              child: Text(label(v), maxLines: 1),
+            ),
+          ),
       ],
       onChanged: onChanged,
     );

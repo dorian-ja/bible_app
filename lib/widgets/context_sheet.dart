@@ -13,6 +13,7 @@ Future<void> showContextSheet(
     context: context,
     isScrollControlled: true,
     useSafeArea: true,
+    clipBehavior: Clip.antiAlias,
     builder: (_) => ContextSheet(data: data, chapter: chapter, verse: verse),
   );
 }
@@ -63,8 +64,13 @@ class ContextSheet extends StatelessWidget {
                   child: TabBar(
                     onTap: (_) => scrollController.jumpTo(0),
                     tabs: [
-                      Tab(text: 'Ce $passage'),
-                      const Tab(text: 'Le livre'),
+                      for (final label in ['Ce $passage', 'Le livre'])
+                        Tab(
+                          child: FittedBox(
+                            fit: BoxFit.scaleDown,
+                            child: Text(label),
+                          ),
+                        ),
                     ],
                   ),
                 ),

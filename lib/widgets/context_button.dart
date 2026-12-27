@@ -28,6 +28,7 @@ class ContextButton extends StatefulWidget {
 
 class _ContextButtonState extends State<ContextButton> {
   BookContext? _data;
+  bool _failed = false;
 
   @override
   void initState() {
@@ -38,24 +39,31 @@ class _ContextButtonState extends State<ContextButton> {
   @override
   void didUpdateWidget(covariant ContextButton oldWidget) {
     super.didUpdateWidget(oldWidget);
-    if (oldWidget.book != widget.book) {
-      _data = null;
+    final bookChanged = oldWidget.book != widget.book;
+    if (bookChanged) _data = null;
+    // Sur le web, une coupure du réseau peut faire rater la lecture :
+    // réessayer au changement de chapitre.
+    if (bookChanged || (_failed && oldWidget.chapter != widget.chapter)) {
       _load();
     }
   }
 
   Future<void> _load() async {
     final book = widget.book;
+    _failed = false;
     if (book == null) return;
     BookContext? data;
+    var failed = false;
     try {
       data = await (widget.service ?? ContextService.instance).load(book);
     } catch (e) {
       // Le contexte est un complément : son absence ne gêne pas la lecture.
+      failed = true;
       debugPrint('Contexte illisible pour $book : $e');
     }
     // Le livre a pu changer pendant le chargement.
     if (!mounted || widget.book != book) return;
+    _failed = failed;
     setState(() => _data = data);
     widget.onLoaded?.call(data);
   }
