@@ -1,4 +1,14 @@
 import 'package:bible_app/services/context_service.dart';
+import 'package:flutter/rendering.dart';
+import 'package:flutter_test/flutter_test.dart';
+
+/// Vérifie qu'un texte est affiché en entier, sur une seule ligne.
+void expectTextNotCut(WidgetTester tester, Finder text) {
+  final paragraph = tester.renderObject<RenderParagraph>(
+      find.descendant(of: text, matching: find.byType(RichText)));
+  expect(paragraph.getMaxIntrinsicWidth(double.infinity),
+      lessThanOrEqualTo(paragraph.size.width + 0.5));
+}
 
 ContextNote contextNote(int c, int v, int c2, int v2,
         {String type = 'Lieu', List<String> text = const ['Texte.']}) =>

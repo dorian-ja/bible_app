@@ -58,6 +58,17 @@ void main() {
     expect(tester.takeException(), isNull);
   });
 
+  testWidgets('une lecture ratée est retentée au chapitre suivant',
+      (tester) async {
+    await tester.pumpWidget(page('Genèse', 10, service));
+    service.answers.remove('Genèse')!.completeError(Exception('réseau'));
+    await tester.pump();
+    await tester.pumpWidget(page('Genèse', 11, service));
+    service.answers['Genèse']?.complete(genesis);
+    await tester.pump();
+    expect(button, findsOneWidget);
+  });
+
   testWidgets('une réponse tardive pour l\'ancien livre est ignorée',
       (tester) async {
     await tester.pumpWidget(page('Genèse', 10, service));

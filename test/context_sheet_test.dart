@@ -85,6 +85,21 @@ void main() {
         findsOneWidget);
   });
 
+  testWidgets('les onglets restent lisibles en grande police', (tester) async {
+    tester.view.physicalSize = const Size(320, 568);
+    tester.view.devicePixelRatio = 1;
+    addTearDown(tester.view.reset);
+    await openSheet(tester, genesis, 10, textScale: 2);
+    expectTextNotCut(tester, find.text('Ce chapitre'));
+  });
+
+  testWidgets('les coins arrondis restent visibles en défilant',
+      (tester) async {
+    await openSheet(tester, genesis, 10);
+    final sheet = tester.widget<BottomSheet>(find.byType(BottomSheet));
+    expect(sheet.clipBehavior, Clip.antiAlias);
+  });
+
   for (final brightness in Brightness.values) {
     for (final size in const [Size(320, 568), Size(568, 320)]) {
       testWidgets(

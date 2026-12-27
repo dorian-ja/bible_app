@@ -81,6 +81,22 @@ void main() {
     }
   });
 
+  test('les noms propres suivent l\'orthographe de l\'appli', () {
+    for (final e in books.entries) {
+      for (final t in _allTexts(e.value)) {
+        expect(t, isNot(matches(RegExp('Ésaü|Éternel|Égypte|Édom|Éphraïm'))),
+            reason: t);
+      }
+    }
+  });
+
+  test('Psaume 22.18 : le tirage au sort est présenté comme un jeu', () {
+    final note = (books['Psaume']!['notes'] as List).singleWhere(
+        (n) => n['c'] == 22 && '${n['text']}'.contains('tirage au sort'));
+    expect(note['v'], 18);
+    expect('${note['text']}', contains('jeu de hasard'));
+  });
+
   test('Psaume 72.10 : Séba est en Arabie, comme dans le texte de l\'appli', () {
     final note = (books['Psaume']!['notes'] as List)
         .firstWhere((n) => n['c'] == 72 && n['v'] == 10);

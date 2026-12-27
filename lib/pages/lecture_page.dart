@@ -13,6 +13,7 @@ import '../services/tts_service.dart';
 import '../utils/note_colors.dart';
 import '../widgets/context_button.dart';
 import '../widgets/context_sheet.dart';
+import '../widgets/fitted_dropdown.dart';
 import '../widgets/note_color_picker.dart';
 import '../widgets/share_verse_image_dialog.dart';
 import '../main.dart' show themeService;
@@ -995,16 +996,9 @@ class _LecturePageState extends State<LecturePage>
               child: Row(
                 children: [
                   Expanded(
-                    child: DropdownButton<String>(
-                      // Défense : pendant la transition (didUpdateWidget vient
-                      // d'installer un nouveau livre mais _books pas encore mis
-                      // à jour), évite l'assertion "value not in items".
-                      value: _books.contains(selectedBook) ? selectedBook : null,
-                      isExpanded: true,
-                      items: _books
-                          .map((b) =>
-                              DropdownMenuItem(value: b, child: Text(b)))
-                          .toList(),
+                    child: FittedDropdown(
+                      value: selectedBook,
+                      items: _books,
                       onChanged: (v) {
                         if (v != null) {
                           FocusScope.of(context).unfocus();
@@ -1017,19 +1011,10 @@ class _LecturePageState extends State<LecturePage>
                   ),
                   const SizedBox(width: 16),
                   Expanded(
-                    child: DropdownButton<String>(
-                      // Défense : selectedChapter peut être pour le nouveau
-                      // livre alors que _chapters contient encore ceux de
-                      // l'ancien (rebuild entre didUpdateWidget et fin du
-                      // chargement async).
-                      value: _chapters.contains(selectedChapter)
-                          ? selectedChapter
-                          : null,
-                      isExpanded: true,
-                      items: _chapters
-                          .map((ch) => DropdownMenuItem(
-                              value: ch, child: Text('Ch. $ch')))
-                          .toList(),
+                    child: FittedDropdown(
+                      value: selectedChapter,
+                      items: _chapters,
+                      label: (ch) => 'Ch. $ch',
                       onChanged: (v) {
                         if (v != null) {
                           FocusScope.of(context).unfocus();

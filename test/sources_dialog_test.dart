@@ -21,6 +21,8 @@ void main() {
       'CC BY-SA 4.0',
       'creativecommons.org/licenses/by-sa/4.0',
       'raccourcies',
+      'introductions',
+      'https://github.com/BibleAquifer',
     ]) {
       expect(find.textContaining(mention), findsOneWidget, reason: mention);
     }
