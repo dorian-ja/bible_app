@@ -202,6 +202,8 @@ void main() {
     Finder around(String name) => find.descendant(
         of: find.byType(PeopleCircle), matching: find.text(name));
     expect(around('David'), findsOneWidget);
+    await tester.ensureVisible(find.widgetWithText(FilterChip, 'Conflit'));
+    await tester.pumpAndSettle();
     await tester.tap(find.widgetWithText(FilterChip, 'Conflit'));
     await tester.pumpAndSettle();
     expect(around('David'), findsNothing);
