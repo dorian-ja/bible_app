@@ -1,0 +1,29 @@
+{
+ "book": "Galates",
+ "intro": [
+  {
+   "title": "Cadre historique",
+   "text": [
+    "La Galatie se trouve en Asie mineure, dans la Turquie actuelle.",
+    "Les premiers chrétiens débattent d'une question : un non-Juif doit-il suivre la loi juive et être circoncis ?"
+   ]
+  },
+  {
+   "title": "Auteur et date",
+   "text": [
+    "La lettre est de Paul. Sa date est discutée : vers 49–50 ou entre 53 et 57 apr. J.-C."
+   ]
+  }
+ ],
+ "notes": [
+  {"c": 2, "v": 10, "c2": 2, "v2": 10, "type": "Époque", "text": ["Les chrétiens de Judée ont connu de nombreuses années de grande pauvreté."]},
+  {"c": 2, "v": 11, "c2": 2, "v2": 11, "type": "Culture", "text": ["Céphas est un mot araméen qui veut dire « pierre » ou « rocher ». C'est l'autre nom de Pierre."]},
+  {"c": 2, "v": 12, "c2": 2, "v2": 12, "type": "Coutume", "text": ["Des Juifs pieux évitaient de manger avec des non-Juifs."]},
+  {"c": 3, "v": 13, "c2": 3, "v2": 13, "type": "Coutume", "text": ["La loi de Moïse considérait comme maudit un criminel pendu au bois."]},
+  {"c": 3, "v": 24, "c2": 3, "v2": 24, "type": "Coutume", "text": ["Dans le monde grec et romain, le pédagogue était un serviteur de confiance. Il formait et protégeait l'enfant jusqu'à l'âge adulte."]},
+  {"c": 4, "v": 1, "c2": 4, "v2": 3, "type": "Coutume", "text": ["Avant l'âge adulte, un héritier dépendait de tuteurs, jusqu'au jour fixé par son père."]},
+  {"c": 4, "v": 25, "c2": 4, "v2": 25, "type": "Lieu", "text": ["La tradition place le mont Sinaï dans la péninsule du même nom, en Egypte. Certains le situent plutôt en Arabie, au pays de Madian."]},
+  {"c": 5, "v": 1, "c2": 5, "v2": 1, "type": "Objet", "text": ["Un joug est une lourde barre de bois. Elle relie deux bœufs pour qu'ils tirent une charge."]},
+  {"c": 6, "v": 11, "c2": 6, "v2": 18, "type": "Coutume", "text": ["On dictait souvent ses lettres à un scribe. Quelques mots de la main de l'auteur prouvaient que la lettre venait bien de lui."]}
+ ]
+}

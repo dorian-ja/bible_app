@@ -1,0 +1,78 @@
+{
+ "book": "Daniel",
+ "intro": [
+  {
+   "title": "Cadre historique",
+   "text": [
+    "Le récit se passe à Babylone, de 605 à environ 536 av. J.-C., sous des rois babyloniens puis perses.",
+    "Les visions évoquent aussi les empires suivants, jusqu'aux rois grecs de Syrie. L'un d'eux, Antiochus IV, a persécuté les Juifs entre 167 et 164 av. J.-C."
+   ]
+  },
+  {
+   "title": "Auteur et date",
+   "text": [
+    "La date est très débattue. Certains pensent que Daniel a écrit le livre à la fin des années 500 av. J.-C. D'autres le datent d'environ 164 av. J.-C., car il décrit avec précision des faits de cette époque.",
+    "Le livre est écrit en deux langues : l'hébreu et l'araméen (chapitres 2 à 7)."
+   ]
+  }
+ ],
+ "notes": [
+  {"c": 1, "v": 1, "c2": 1, "v2": 1, "type": "Époque", "text": ["Jojakim a régné de 609 à 598 av. J.-C. Ce premier départ en exil date de 605. D'autres ont suivi en 597 et en 586."]},
+  {"c": 1, "v": 3, "c2": 1, "v2": 3, "type": "Pouvoir", "text": ["Le mot traduit par « eunuque » désigne ici sans doute un haut fonctionnaire."]},
+  {"c": 1, "v": 4, "c2": 1, "v2": 4, "type": "Culture", "text": ["La littérature babylonienne comprenait des récits, des lois, des traités de magie, de mathématiques et d'astrologie."]},
+  {"c": 1, "v": 6, "c2": 1, "v2": 7, "type": "Coutume", "text": ["Donner un nom babylonien à un étranger l'intégrait à la cour. Plusieurs de ces noms évoquent des dieux de Babylone."]},
+  {"c": 1, "v": 8, "c2": 1, "v2": 8, "type": "Coutume", "text": ["La viande et le vin du roi avaient sans doute été offerts aux dieux. Certaines viandes étaient aussi interdites par la loi d'Israël."]},
+  {"c": 1, "v": 20, "c2": 1, "v2": 20, "type": "Coutume", "text": ["Les magiciens et les astrologues formaient une classe de savants, consultés par le roi."]},
+  {"c": 1, "v": 21, "c2": 1, "v2": 21, "type": "Époque", "text": ["Cyrus a pris Babylone en 539 av. J.-C."]},
+  {"c": 2, "v": 2, "c2": 2, "v2": 2, "type": "Coutume", "text": ["Les savants de Babylone interprétaient les rêves à l'aide de recueils. Les astrologues étudiaient le ciel pour prévoir les événements."]},
+  {"c": 2, "v": 4, "c2": 2, "v2": 4, "type": "Culture", "text": ["Ici, le livre passe de l'hébreu à l'araméen, la langue des échanges dans tout l'empire. Il revient à l'hébreu au chapitre 8."]},
+  {"c": 2, "v": 28, "c2": 2, "v2": 28, "type": "Culture", "text": ["Dans le monde antique, les rêves étaient souvent considérés comme annonçant l'avenir."]},
+  {"c": 2, "v": 39, "c2": 2, "v2": 39, "type": "Pouvoir", "text": ["Les quatre royaumes sont souvent lus ainsi : Babylone, la Perse, la Grèce et Rome. D'autres séparent la Médie et la Perse, et s'arrêtent à la Grèce."]},
+  {"c": 3, "v": 1, "c2": 3, "v2": 1, "type": "Lieu", "text": ["Dura se trouvait sans doute près de la ville de Babylone."]},
+  {"c": 3, "v": 1, "c2": 3, "v2": 1, "type": "Mesure", "text": ["Soixante coudées font environ 27 mètres."]},
+  {"c": 3, "v": 2, "c2": 3, "v2": 2, "type": "Pouvoir", "text": ["Les différentes classes de personnes répertoriées ici étaient toutes des fonctionnaires."]},
+  {"c": 3, "v": 7, "c2": 3, "v2": 7, "type": "Coutume", "text": ["En Babylonie, se prosterner devant la statue d'un dieu était une pratique normale."]},
+  {"c": 4, "v": 30, "c2": 4, "v2": 30, "type": "Objet", "text": ["Babylone avait de grandes murailles et des portes couvertes de briques bleues, décorées de lions et de dragons."]},
+  {"c": 5, "v": 1, "c2": 5, "v2": 1, "type": "Pouvoir", "text": ["Belschatsar était le fils de Nabonide, dernier roi de Babylone. Il gouvernait la ville à la place de son père, installé en Arabie. « Père » peut vouloir dire « ancêtre » ou « prédécesseur »."]},
+  {"c": 5, "v": 2, "c2": 5, "v2": 4, "type": "Culture", "text": ["Les historiens grecs Hérodote et Xénophon racontent aussi que l'on faisait la fête la nuit où Babylone a été prise."]},
+  {"c": 5, "v": 25, "c2": 5, "v2": 28, "type": "Mesure", "text": ["En araméen, ces mots sont aussi des noms de poids utilisés sur une balance : la mine, le sicle et la demi-mine."]},
+  {"c": 5, "v": 31, "c2": 5, "v2": 31, "type": "Pouvoir", "text": ["Darius le Mède n'est pas connu par d'autres sources. C'était peut-être un gouverneur nommé par Cyrus, ou un autre nom de Cyrus."]},
+  {"c": 6, "v": 8, "c2": 6, "v2": 8, "type": "Pouvoir", "text": ["Dans l'empire perse, une loi scellée ne pouvait pas être changée."]},
+  {"c": 6, "v": 10, "c2": 6, "v2": 11, "type": "Coutume", "text": ["Les exilés priaient en se tournant vers Jérusalem."]},
+  {"c": 7, "v": 1, "c2": 7, "v2": 1, "type": "Époque", "text": ["Belschatsar gouvernait à partir d'environ 553 av. J.-C. Cette vision se place donc avant les chapitres 5 et 6."]},
+  {"c": 7, "v": 2, "c2": 7, "v2": 2, "type": "Culture", "text": ["Dans le Proche-Orient ancien, la mer évoquait le chaos."]},
+  {"c": 7, "v": 4, "c2": 7, "v2": 4, "type": "Culture", "text": ["Des lions ailés décoraient les monuments de Mésopotamie."]},
+  {"c": 7, "v": 6, "c2": 7, "v2": 6, "type": "Pouvoir", "text": ["On y voit souvent l'empire grec d'Alexandre le Grand. À sa mort, en 323 av. J.-C., ses généraux l'ont divisé en quatre."]},
+  {"c": 7, "v": 7, "c2": 7, "v2": 7, "type": "Pouvoir", "text": ["Beaucoup voient dans la quatrième bête l'empire romain. D'autres y voient les successeurs grecs d'Alexandre. Les cornes représentent des rois."]},
+  {"c": 8, "v": 1, "c2": 8, "v2": 1, "type": "Époque", "text": ["La troisième année de Belschatsar se situe vers 551 av. J.-C."]},
+  {"c": 8, "v": 2, "c2": 8, "v2": 2, "type": "Lieu", "text": ["Suse, au sud-ouest de l'Iran actuel, est devenue l'une des capitales de la Perse. L'Ulaï était sans doute un canal."]},
+  {"c": 8, "v": 20, "c2": 8, "v2": 20, "type": "Pouvoir", "text": ["La Médie, d'abord la plus puissante, a été réunie à la Perse par Cyrus."]},
+  {"c": 8, "v": 21, "c2": 8, "v2": 21, "type": "Pouvoir", "text": ["Le premier roi grec est Alexandre le Grand, mort en 323 av. J.-C."]},
+  {"c": 8, "v": 23, "c2": 8, "v2": 25, "type": "Pouvoir", "text": ["Cette description correspond à Antiochus IV Epiphane, roi de Syrie de 175 à 163 av. J.-C. Il a interdit le culte juif et voulu imposer les usages grecs."]},
+  {"c": 8, "v": 26, "c2": 8, "v2": 26, "type": "Époque", "text": ["Antiochus IV a profané le Temple en décembre 167 av. J.-C. Le culte a repris en décembre 164."]},
+  {"c": 9, "v": 1, "c2": 9, "v2": 1, "type": "Époque", "text": ["Babylone vient de tomber : cette année est 539 av. J.-C."]},
+  {"c": 9, "v": 2, "c2": 9, "v2": 2, "type": "Époque", "text": ["Jérusalem a été détruite en 586 av. J.-C. Les premiers exilés rentrent en 538 et le Temple est achevé en 515."]},
+  {"c": 9, "v": 3, "c2": 9, "v2": 3, "type": "Coutume", "text": ["Jeûner, porter un sac et s'asseoir dans la cendre exprimaient la tristesse."]},
+  {"c": 9, "v": 21, "c2": 9, "v2": 21, "type": "Coutume", "text": ["Avant la destruction du Temple, on offrait un agneau chaque matin et chaque soir."]},
+  {"c": 9, "v": 24, "c2": 9, "v2": 24, "type": "Mesure", "text": ["On compte souvent une « semaine » comme sept ans, soit 490 ans en tout. Beaucoup y voient plutôt un nombre symbolique."]},
+  {"c": 9, "v": 26, "c2": 9, "v2": 26, "type": "Pouvoir", "text": ["Certains rattachent ces versets au temps d'Antiochus IV (171–164 av. J.-C.). D'autres pensent à la destruction de Jérusalem par les Romains, en 70 apr. J.-C."]},
+  {"c": 10, "v": 20, "c2": 10, "v2": 20, "type": "Pouvoir", "text": ["L'empire perse durera jusqu'à la conquête grecque, en 331 av. J.-C."]},
+  {"c": 11, "v": 2, "c2": 11, "v2": 2, "type": "Pouvoir", "text": ["Ces rois perses sont probablement Cambyse, Gaumata, Darius Ier et Xerxès Ier, qui a fait la guerre à la Grèce."]},
+  {"c": 11, "v": 3, "c2": 11, "v2": 3, "type": "Pouvoir", "text": ["Ce roi puissant est Alexandre le Grand. En une dizaine d'années, il a conquis un empire de la Grèce à l'Inde."]},
+  {"c": 11, "v": 4, "c2": 11, "v2": 4, "type": "Pouvoir", "text": ["Alexandre est mort à Babylone en 323 av. J.-C. Ses généraux se sont partagé son empire."]},
+  {"c": 11, "v": 5, "c2": 11, "v2": 5, "type": "Pouvoir", "text": ["Les rois du midi sont les Ptolémées, qui régnaient sur l'Egypte. Les rois du septentrion sont les Séleucides, qui régnaient sur la Syrie. La Judée se trouvait entre les deux."]},
+  {"c": 11, "v": 6, "c2": 11, "v2": 6, "type": "Pouvoir", "text": ["Vers 250 av. J.-C., Bérénice, fille du roi d'Egypte Ptolémée II, a épousé le roi de Syrie Antiochus II. Tous deux ont été assassinés."]},
+  {"c": 11, "v": 7, "c2": 11, "v2": 8, "type": "Pouvoir", "text": ["Ptolémée III, frère de Bérénice, a envahi la Syrie vers 246 av. J.-C."]},
+  {"c": 11, "v": 10, "c2": 11, "v2": 12, "type": "Pouvoir", "text": ["Antiochus III, roi de Syrie, a été battu par l'Egypte à la bataille de Raphia, en 217 av. J.-C."]},
+  {"c": 11, "v": 15, "c2": 11, "v2": 15, "type": "Pouvoir", "text": ["Vers 200 av. J.-C., Antiochus III a battu l'Egypte et pris Sidon. La Judée est alors passée sous le pouvoir de la Syrie."]},
+  {"c": 11, "v": 18, "c2": 11, "v2": 18, "type": "Pouvoir", "text": ["Antiochus III a attaqué l'Asie mineure et la Grèce. Les Romains l'ont arrêté en 191 et en 190 av. J.-C."]},
+  {"c": 11, "v": 20, "c2": 11, "v2": 20, "type": "Pouvoir", "text": ["Séleucus IV (187–175 av. J.-C.) a envoyé Héliodore prendre l'argent du Temple de Jérusalem."]},
+  {"c": 11, "v": 21, "c2": 11, "v2": 39, "type": "Pouvoir", "text": ["Le roi « méprisé » est Antiochus IV Epiphane, roi de Syrie de 175 à 163 av. J.-C."]},
+  {"c": 11, "v": 25, "c2": 11, "v2": 27, "type": "Pouvoir", "text": ["Antiochus IV a attaqué l'Egypte de Ptolémée VI entre 170 et 168 av. J.-C."]},
+  {"c": 11, "v": 29, "c2": 11, "v2": 35, "type": "Pouvoir", "text": ["Les navires de Kittim sont ceux de Rome, qui ont obligé Antiochus IV à quitter l'Egypte. En 167 av. J.-C., il a interdit le culte juif et profané le Temple."]},
+  {"c": 11, "v": 34, "c2": 11, "v2": 34, "type": "Époque", "text": ["Les Maccabées ont mené la révolte contre Antiochus IV. Le Temple a été purifié en 164 av. J.-C. La fête de la Dédicace rappelle cet événement."]},
+  {"c": 11, "v": 40, "c2": 11, "v2": 40, "type": "Pouvoir", "text": ["Aucun fait connu ne correspond exactement à cette fin de chapitre. On l'explique de plusieurs façons."]},
+  {"c": 12, "v": 5, "c2": 12, "v2": 5, "type": "Lieu", "text": ["Le fleuve est le Tigre, en Mésopotamie."]},
+  {"c": 12, "v": 11, "c2": 12, "v2": 12, "type": "Mesure", "text": ["Mille deux cent quatre-vingt-dix jours font environ trois ans et demi."]}
+ ]
+}

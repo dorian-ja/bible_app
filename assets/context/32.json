@@ -1,0 +1,28 @@
+{
+ "book": "Jonas",
+ "intro": [
+  {
+   "title": "Cadre historique",
+   "text": [
+    "Le livre des Rois cite Jonas comme un prophète du royaume du nord, sous Jéroboam II (793–753 av. J.-C.). Ninive était une grande ville de l'empire assyrien, l'ennemi d'Israël."
+   ]
+  },
+  {
+   "title": "Auteur",
+   "text": [
+    "L'auteur et la date sont inconnus. Le nom du livre vient de son personnage principal."
+   ]
+  }
+ ],
+ "notes": [
+  {"c": 1, "v": 1, "c2": 1, "v2": 1, "type": "Époque", "text": ["Jonas est aussi cité dans le livre des Rois, sous Jéroboam II (793–753 av. J.-C.)."]},
+  {"c": 1, "v": 2, "c2": 1, "v2": 2, "type": "Lieu", "text": ["Ninive était une grande ville d'Assyrie, sur le Tigre, en face de l'actuelle Mossoul, en Irak. Elle a été détruite en 612 av. J.-C."]},
+  {"c": 1, "v": 3, "c2": 1, "v2": 3, "type": "Lieu", "text": ["Japho est un port de la Méditerranée, près de l'actuelle Tel-Aviv. Tarsis se trouvait peut-être en Espagne, à l'opposé de Ninive."]},
+  {"c": 1, "v": 7, "c2": 1, "v2": 8, "type": "Coutume", "text": ["On pensait souvent qu'un malheur venait d'un dieu offensé. Le sort servait à trouver le coupable."]},
+  {"c": 1, "v": 9, "c2": 1, "v2": 9, "type": "Culture", "text": ["Beaucoup de peuples pensaient que chaque dieu dominait un domaine : la mer, l'orage, un pays."]},
+  {"c": 2, "v": 2, "c2": 2, "v2": 2, "type": "Culture", "text": ["Le séjour des morts est la demeure des défunts, imaginée au plus profond de la terre."]},
+  {"c": 3, "v": 3, "c2": 3, "v2": 3, "type": "Mesure", "text": ["Le tour de la ville ne faisait que quelques kilomètres. Les trois jours désignent peut-être toute la région, ou la durée de la visite."]},
+  {"c": 3, "v": 5, "c2": 3, "v2": 6, "type": "Coutume", "text": ["Jeûner, porter un sac et s'asseoir dans la cendre exprimaient la tristesse et le regret. Les Assyriens avaient des usages proches."]},
+  {"c": 3, "v": 6, "c2": 3, "v2": 6, "type": "Pouvoir", "text": ["Le « roi de Ninive » était peut-être le roi d'Assyrie ou le gouverneur de la ville."]}
+ ]
+}

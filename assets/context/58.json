@@ -1,0 +1,41 @@
+{
+ "book": "Hébreux",
+ "intro": [
+  {
+   "title": "Cadre historique",
+   "text": [
+    "Dans l'empire romain, Juifs et chrétiens sont souvent mal vus, car ils ne croient pas aux dieux grecs et romains.",
+    "Les lecteurs connaissent bien le culte juif. Ils vivaient peut-être à Rome."
+   ]
+  },
+  {
+   "title": "Auteur et date",
+   "text": [
+    "L'auteur est inconnu. Presque tous les spécialistes écartent Paul.",
+    "La date est incertaine, peut-être dans les années 60 apr. J.-C., au temps de l'empereur Néron."
+   ]
+  }
+ ],
+ "notes": [
+  {"c": 1, "v": 3, "c2": 1, "v2": 3, "type": "Objet", "text": ["Le mot traduit par « empreinte » désignait la marque imprimée sur un objet, comme une pièce de monnaie."]},
+  {"c": 1, "v": 8, "c2": 1, "v2": 9, "type": "Coutume", "text": ["On versait de l'huile d'olive sur la tête des rois d'Israël au début de leur règne."]},
+  {"c": 1, "v": 13, "c2": 1, "v2": 13, "type": "Coutume", "text": ["Dans l'Antiquité, un roi vainqueur posait le pied sur le cou ou le dos de son ennemi."]},
+  {"c": 2, "v": 2, "c2": 2, "v2": 2, "type": "Culture", "text": ["Selon la tradition juive, la loi avait été transmise à Moïse par des anges."]},
+  {"c": 6, "v": 17, "c2": 6, "v2": 18, "type": "Coutume", "text": ["En Israël, celui qui avait tué par accident pouvait se réfugier dans certaines villes."]},
+  {"c": 6, "v": 19, "c2": 6, "v2": 20, "type": "Objet", "text": ["Une ancre était une image de sécurité.", "Dans le sanctuaire, un voile séparait le lieu saint, réservé aux prêtres, du lieu très saint."]},
+  {"c": 7, "v": 2, "c2": 7, "v2": 2, "type": "Culture", "text": ["Salem se rapproche du mot hébreu shalom, « paix »."]},
+  {"c": 7, "v": 5, "c2": 7, "v2": 6, "type": "Coutume", "text": ["Chez les Israélites, les prêtres recevaient la dîme, le dixième des biens."]},
+  {"c": 7, "v": 12, "c2": 7, "v2": 12, "type": "Coutume", "text": ["Selon la loi de Moïse, les prêtres devaient descendre d'Aaron."]},
+  {"c": 9, "v": 2, "c2": 9, "v2": 2, "type": "Objet", "text": ["Le tabernacle était une tente à deux pièces. Les prêtres entraient chaque jour dans la première."]},
+  {"c": 9, "v": 4, "c2": 9, "v2": 4, "type": "Objet", "text": ["L'emplacement exact de cet autel n'est pas certain. Il se trouvait probablement juste devant le voile."]},
+  {"c": 9, "v": 5, "c2": 9, "v2": 5, "type": "Objet", "text": ["Les chérubins étaient des figures sculptées sur le couvercle de l'arche."]},
+  {"c": 9, "v": 13, "c2": 9, "v2": 13, "type": "Coutume", "text": ["On mêlait à de l'eau les cendres d'une vache, pour purifier les personnes devenues impures."]},
+  {"c": 9, "v": 18, "c2": 9, "v2": 19, "type": "Objet", "text": ["Les branches d'hysope, une plante odorante, servaient dans les rites de purification."]},
+  {"c": 9, "v": 22, "c2": 9, "v2": 22, "type": "Coutume", "text": ["Dans la loi de Moïse, beaucoup de rites de purification demandaient le sang d'un animal."]},
+  {"c": 10, "v": 34, "c2": 10, "v2": 34, "type": "Coutume", "text": ["Les prisonniers dépendaient de leur famille et de leurs amis pour manger et se vêtir."]},
+  {"c": 11, "v": 35, "c2": 11, "v2": 35, "type": "Époque", "text": ["Le texte pense peut-être aux persécutions des années 170 et 160 av. J.-C., sous le roi grec Antiochus IV."]},
+  {"c": 11, "v": 37, "c2": 11, "v2": 37, "type": "Culture", "text": ["Selon la tradition, Jérémie fut lapidé et Esaïe scié en deux."]},
+  {"c": 12, "v": 2, "c2": 12, "v2": 2, "type": "Coutume", "text": ["La crucifixion était la mort la plus honteuse. Elle était réservée aux esclaves et aux criminels qui n'étaient pas citoyens romains."]},
+  {"c": 13, "v": 2, "c2": 13, "v2": 2, "type": "Coutume", "text": ["Au premier siècle, la plupart des voyageurs ne logeaient pas dans des auberges. Ils comptaient sur l'accueil des habitants."]}
+ ]
+}

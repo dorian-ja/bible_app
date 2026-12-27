@@ -1,0 +1,22 @@
+{
+ "book": "Jude",
+ "intro": [
+  {
+   "title": "Cadre historique",
+   "text": [
+    "On ne sait pas à qui la lettre était destinée. Elle cite des traditions juives connues à l'époque, mais absentes de l'Ancien Testament."
+   ]
+  },
+  {
+   "title": "Auteur et date",
+   "text": [
+    "L'auteur se présente comme Jude, frère de Jacques. La lettre daterait d'entre 45 et 90 apr. J.-C."
+   ]
+  }
+ ],
+ "notes": [
+  {"c": 1, "v": 9, "c2": 1, "v2": 9, "type": "Culture", "text": ["Ce récit ne se trouve pas dans l'Ancien Testament. Il vient de la tradition juive. « Archange » y désigne un ange du plus haut rang."]},
+  {"c": 1, "v": 13, "c2": 1, "v2": 13, "type": "Culture", "text": ["On appelait les planètes « étoiles errantes », car elles semblent changer de route dans le ciel."]},
+  {"c": 1, "v": 14, "c2": 1, "v2": 15, "type": "Culture", "text": ["Plusieurs écrits juifs anciens portent le nom d'Enoch. Ils datent d'entre l'Ancien et le Nouveau Testament."]}
+ ]
+}

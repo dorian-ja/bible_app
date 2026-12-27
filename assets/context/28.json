@@ -1,0 +1,50 @@
+{
+ "book": "Osée",
+ "intro": [
+  {
+   "title": "Cadre historique",
+   "text": [
+    "Osée parle dans le royaume du nord, Israël, d'environ 760 à 722 av. J.-C. Après le long règne de Jéroboam II, le pays est instable. Six rois se suivent en trente ans et quatre sont assassinés.",
+    "L'Assyrie menace. Elle détruit le royaume en 722 av. J.-C."
+   ]
+  },
+  {
+   "title": "Auteur et date",
+   "text": [
+    "On sait peu de choses d'Osée, fils de Beéri. Ses paroles ont sans doute été rassemblées par écrit en Juda, après 722 av. J.-C."
+   ]
+  }
+ ],
+ "notes": [
+  {"c": 1, "v": 1, "c2": 1, "v2": 1, "type": "Époque", "text": ["Osée a parlé dans le royaume du nord sous ses sept derniers rois. Jéroboam II a régné de 793 à 753 av. J.-C."]},
+  {"c": 1, "v": 4, "c2": 1, "v2": 4, "type": "Lieu", "text": ["Jizreel est une vallée fertile du nord d'Israël. Le roi Jéhu y avait massacré la famille d'Achab."]},
+  {"c": 1, "v": 5, "c2": 1, "v2": 5, "type": "Époque", "text": ["Le roi assyrien Tiglath-Piléser III a pris la vallée de Jizreel en 733 av. J.-C."]},
+  {"c": 1, "v": 11, "c2": 1, "v2": 11, "type": "Pouvoir", "text": ["Israël et Juda formaient deux royaumes séparés depuis environ deux siècles."]},
+  {"c": 2, "v": 5, "c2": 2, "v2": 5, "type": "Culture", "text": ["Les Baals étaient des dieux cananéens de la fertilité. On leur attribuait les récoltes, la laine, le lin et l'huile."]},
+  {"c": 2, "v": 16, "c2": 2, "v2": 16, "type": "Culture", "text": ["Le mot Baal veut dire « maître » et aussi « mari ». C'est le nom du grand dieu cananéen de la fertilité."]},
+  {"c": 2, "v": 19, "c2": 2, "v2": 20, "type": "Coutume", "text": ["Les fiançailles engageaient déjà les époux devant la loi. Le futur mari versait une dot."]},
+  {"c": 3, "v": 1, "c2": 3, "v2": 1, "type": "Culture", "text": ["On offrait des gâteaux de raisins dans certains cultes de la fertilité."]},
+  {"c": 4, "v": 12, "c2": 4, "v2": 12, "type": "Culture", "text": ["Certains consultaient des objets de bois pour connaître l'avenir."]},
+  {"c": 4, "v": 13, "c2": 4, "v2": 13, "type": "Culture", "text": ["Beaucoup de cultes cananéens se tenaient sur les hauteurs, près de grands arbres. Ils pouvaient comprendre des rites sexuels."]},
+  {"c": 4, "v": 15, "c2": 4, "v2": 15, "type": "Lieu", "text": ["Beth-Aven, « maison de méchanceté », est un surnom de Béthel, « maison de Dieu ». C'était le grand sanctuaire du royaume du nord."]},
+  {"c": 5, "v": 8, "c2": 5, "v2": 9, "type": "Lieu", "text": ["Guibea, Rama et Béthel se trouvaient dans le territoire de Benjamin."]},
+  {"c": 6, "v": 1, "c2": 6, "v2": 3, "type": "Lieu", "text": ["Les pluies de l'automne et du printemps étaient indispensables aux récoltes."]},
+  {"c": 7, "v": 3, "c2": 7, "v2": 7, "type": "Pouvoir", "text": ["En vingt-cinq ans environ, sept rois se sont succédé dans le royaume du nord. Quatre ont été assassinés."]},
+  {"c": 7, "v": 8, "c2": 7, "v2": 8, "type": "Objet", "text": ["Le pain se cuisait en galettes, qu'il fallait retourner."]},
+  {"c": 7, "v": 8, "c2": 7, "v2": 12, "type": "Pouvoir", "text": ["Israël cherchait l'alliance tantôt de l'Egypte, tantôt de l'Assyrie."]},
+  {"c": 7, "v": 14, "c2": 7, "v2": 14, "type": "Coutume", "text": ["Plusieurs traductions lisent ici « ils se font des incisions », un rite du culte de Baal."]},
+  {"c": 8, "v": 1, "c2": 8, "v2": 1, "type": "Objet", "text": ["La trompette, une corne de bélier, annonçait la guerre ou appelait au culte."]},
+  {"c": 8, "v": 5, "c2": 8, "v2": 6, "type": "Culture", "text": ["Jéroboam Ier avait installé des veaux d'or à Dan et à Béthel, vers 930 av. J.-C., pour éviter que le peuple n'aille à Jérusalem."]},
+  {"c": 9, "v": 3, "c2": 9, "v2": 3, "type": "Époque", "text": ["Les Assyriens ont déporté les habitants du royaume du nord en 722 av. J.-C."]},
+  {"c": 9, "v": 8, "c2": 9, "v2": 8, "type": "Pouvoir", "text": ["La sentinelle montait la garde sur le mur de la ville pour signaler un danger."]},
+  {"c": 10, "v": 5, "c2": 10, "v2": 6, "type": "Pouvoir", "text": ["Les vainqueurs emportaient souvent les statues des dieux des vaincus."]},
+  {"c": 10, "v": 14, "c2": 10, "v2": 14, "type": "Lieu", "text": ["Cet événement et la ville de Beth-Arbel ne sont pas connus par ailleurs."]},
+  {"c": 12, "v": 1, "c2": 12, "v2": 1, "type": "Pouvoir", "text": ["Le dernier roi d'Israël s'est soumis à l'Assyrie, puis a cherché l'aide de l'Egypte."]},
+  {"c": 12, "v": 7, "c2": 12, "v2": 8, "type": "Objet", "text": ["Une balance fausse permettait de tricher sur les quantités. Le mot « marchand » se dit ici « Canaan » en hébreu."]},
+  {"c": 12, "v": 9, "c2": 12, "v2": 9, "type": "Coutume", "text": ["Pendant la fête des tabernacles, on vivait sous des tentes en souvenir du désert."]},
+  {"c": 12, "v": 11, "c2": 12, "v2": 11, "type": "Lieu", "text": ["Galaad se trouvait à l'est du Jourdain et Guilgal près de Jéricho."]},
+  {"c": 13, "v": 2, "c2": 13, "v2": 2, "type": "Coutume", "text": ["Baiser une statue était un geste d'adoration."]},
+  {"c": 13, "v": 16, "c2": 13, "v2": 16, "type": "Époque", "text": ["Samarie est tombée devant les Assyriens en 722 av. J.-C., après un siège de trois ans."]},
+  {"c": 14, "v": 5, "c2": 14, "v2": 5, "type": "Lieu", "text": ["Dans ce pays sec, la rosée est une source d'eau précieuse."]}
+ ]
+}

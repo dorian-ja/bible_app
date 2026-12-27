@@ -1,0 +1,23 @@
+{
+ "book": "Philémon",
+ "intro": [
+  {
+   "title": "Cadre historique",
+   "text": [
+    "Philémon est le maître d'un esclave, Onésime. Il vit à Colosses, en Asie mineure.",
+    "L'esclavage fait alors partie de la vie de tous les jours dans l'empire romain."
+   ]
+  },
+  {
+   "title": "Auteur et date",
+   "text": [
+    "Paul écrit cette courte lettre depuis une prison."
+   ]
+  }
+ ],
+ "notes": [
+  {"c": 1, "v": 2, "c2": 1, "v2": 2, "type": "Coutume", "text": ["Les premiers chrétiens se réunissaient dans des maisons privées."]},
+  {"c": 1, "v": 10, "c2": 1, "v2": 10, "type": "Pouvoir", "text": ["Chez les Romains, un esclave en fuite pouvait être fouetté, marqué au fer rouge ou même tué, selon la volonté de son maître."]},
+  {"c": 1, "v": 11, "c2": 1, "v2": 11, "type": "Culture", "text": ["Onésime signifie « utile ». C'est sans doute un jeu de mots."]}
+ ]
+}

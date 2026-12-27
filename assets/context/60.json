@@ -1,0 +1,27 @@
+{
+ "book": "1 Pierre",
+ "intro": [
+  {
+   "title": "Cadre historique",
+   "text": [
+    "La lettre s'adresse à des chrétiens du nord de l'Asie mineure, dans la Turquie actuelle. Leur entourage se méfie d'eux, car ils ne suivent pas les usages romains."
+   ]
+  },
+  {
+   "title": "Auteur et date",
+   "text": [
+    "Elle porte le nom de Pierre. Elle aurait été écrite à Rome, vers la fin de sa vie."
+   ]
+  }
+ ],
+ "notes": [
+  {"c": 1, "v": 1, "c2": 1, "v2": 1, "type": "Lieu", "text": ["Le Pont, la Galatie, la Cappadoce, l'Asie et la Bithynie étaient des provinces romaines, dans la Turquie actuelle."]},
+  {"c": 1, "v": 13, "c2": 1, "v2": 13, "type": "Objet", "text": ["Avant de travailler ou de courir, un homme relevait sa longue tunique et la glissait dans sa ceinture."]},
+  {"c": 1, "v": 18, "c2": 1, "v2": 18, "type": "Coutume", "text": ["Une rançon libérait un prisonnier ou un esclave."]},
+  {"c": 2, "v": 13, "c2": 2, "v2": 13, "type": "Pouvoir", "text": ["Le « roi » est ici l'empereur romain."]},
+  {"c": 2, "v": 18, "c2": 2, "v2": 18, "type": "Pouvoir", "text": ["Les esclaves n'avaient aucun droit. Certains avaient des postes importants, mais la plupart étaient durement traités."]},
+  {"c": 3, "v": 7, "c2": 3, "v2": 7, "type": "Coutume", "text": ["Dans cette société, les femmes avaient moins de droits que les hommes."]},
+  {"c": 5, "v": 12, "c2": 5, "v2": 12, "type": "Coutume", "text": ["Silvain a sans doute écrit la lettre sous la dictée de Pierre."]},
+  {"c": 5, "v": 13, "c2": 5, "v2": 13, "type": "Lieu", "text": ["« Babylone » désigne probablement Rome. Babylone avait été la capitale d'un grand empire et avait détruit Jérusalem."]}
+ ]
+}

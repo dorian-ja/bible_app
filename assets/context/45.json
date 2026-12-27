@@ -1,0 +1,44 @@
+{
+ "book": "Romains",
+ "intro": [
+  {
+   "title": "Cadre historique",
+   "text": [
+    "La lettre s'adresse aux chrétiens de Rome, capitale de l'empire. Juifs et non-Juifs s'y côtoient.",
+    "Vers 49 apr. J.-C., l'empereur Claude avait expulsé des Juifs de la ville."
+   ]
+  },
+  {
+   "title": "Auteur et date",
+   "text": [
+    "Paul l'a écrite vers 57 apr. J.-C., sans doute à Corinthe, en Grèce."
+   ]
+  }
+ ],
+ "notes": [
+  {"c": 1, "v": 14, "c2": 1, "v2": 14, "type": "Culture", "text": ["Les Grecs appelaient « barbares » ceux qui parlaient mal leur langue. Le mot imite, en se moquant, des sons incompris : « bar bar »."]},
+  {"c": 2, "v": 25, "c2": 2, "v2": 25, "type": "Coutume", "text": ["La circoncision était un signe essentiel de l'identité juive. Le roi grec Antiochus IV l'avait interdite, ce qui a contribué à la révolte des Maccabées (166–160 av. J.-C.)."]},
+  {"c": 3, "v": 24, "c2": 3, "v2": 24, "type": "Coutume", "text": ["À cette époque, la « rédemption » était le prix payé pour affranchir un esclave."]},
+  {"c": 3, "v": 25, "c2": 3, "v2": 25, "type": "Objet", "text": ["Le même mot grec désigne le propitiatoire, le couvercle de l'arche de l'alliance."]},
+  {"c": 4, "v": 1, "c2": 4, "v2": 1, "type": "Culture", "text": ["Les Juifs voyaient en Abraham le père fondateur de leur peuple."]},
+  {"c": 7, "v": 1, "c2": 7, "v2": 1, "type": "Culture", "text": ["Certains non-Juifs de Rome connaissaient aussi la loi. Attirés par le judaïsme, ils fréquentaient les synagogues."]},
+  {"c": 8, "v": 15, "c2": 8, "v2": 15, "type": "Coutume", "text": ["Chez les Romains, un fils adopté avait tous les droits d'un enfant naturel. L'empereur Auguste avait été adopté par Jules César.", "« Abba » veut dire « père », dans le langage de la famille."]},
+  {"c": 11, "v": 17, "c2": 11, "v2": 24, "type": "Coutume", "text": ["L'olivier était l'arbre fruitier le plus répandu autour de la Méditerranée."]},
+  {"c": 11, "v": 24, "c2": 11, "v2": 24, "type": "Coutume", "text": ["D'habitude, on greffait une branche d'olivier cultivé sur un arbre sauvage, pour profiter de sa vigueur."]},
+  {"c": 12, "v": 2, "c2": 12, "v2": 2, "type": "Culture", "text": ["Les Juifs divisaient l'histoire en deux âges : le siècle présent et le siècle à venir."]},
+  {"c": 13, "v": 6, "c2": 13, "v2": 6, "type": "Pouvoir", "text": ["À cette époque, une révolte contre les impôts avait éclaté à Rome."]},
+  {"c": 13, "v": 12, "c2": 13, "v2": 13, "type": "Culture", "text": ["Chez les Grecs, les Romains et les Juifs, la lumière représentait le bien, et la nuit le mal."]},
+  {"c": 14, "v": 2, "c2": 14, "v2": 2, "type": "Coutume", "text": ["Loin de leur pays, des Juifs pieux évitaient la viande. Ils n'étaient pas sûrs qu'elle avait été préparée selon la loi."]},
+  {"c": 14, "v": 5, "c2": 14, "v2": 5, "type": "Coutume", "text": ["Il s'agit probablement des jours de fête juifs et du sabbat."]},
+  {"c": 14, "v": 21, "c2": 14, "v2": 21, "type": "Coutume", "text": ["Le vin servait souvent aux cultes grecs et romains. Des Juifs s'en abstenaient parfois pour cette raison."]},
+  {"c": 15, "v": 19, "c2": 15, "v2": 19, "type": "Lieu", "text": ["L'Illyrie était une province romaine au bord de la mer Adriatique, dans l'Albanie et la Croatie actuelles."]},
+  {"c": 15, "v": 24, "c2": 15, "v2": 24, "type": "Lieu", "text": ["« Espagne » désignait toute la péninsule : l'Espagne et le Portugal actuels. C'était l'extrémité ouest du monde méditerranéen."]},
+  {"c": 15, "v": 26, "c2": 15, "v2": 26, "type": "Époque", "text": ["Des famines avaient frappé la région de Jérusalem."]},
+  {"c": 16, "v": 1, "c2": 16, "v2": 1, "type": "Lieu", "text": ["Cenchrées était le port de Corinthe, à environ huit kilomètres de la ville."]},
+  {"c": 16, "v": 5, "c2": 16, "v2": 5, "type": "Coutume", "text": ["Les premiers chrétiens n'avaient pas de bâtiments à eux. Ils se réunissaient dans des maisons."]},
+  {"c": 16, "v": 7, "c2": 16, "v2": 7, "type": "Culture", "text": ["Le nom grec peut désigner un homme, Junias, ou une femme, Junia. La plupart des spécialistes y voient une femme."]},
+  {"c": 16, "v": 10, "c2": 16, "v2": 10, "type": "Pouvoir", "text": ["Aristobule était probablement un frère du roi Hérode Agrippa Ier. Il a longtemps vécu à Rome."]},
+  {"c": 16, "v": 16, "c2": 16, "v2": 16, "type": "Coutume", "text": ["Dans l'Antiquité, le baiser était une façon courante de se saluer."]},
+  {"c": 16, "v": 22, "c2": 16, "v2": 22, "type": "Coutume", "text": ["Tertius est le scribe. On dictait souvent ses lettres à un scribe."]}
+ ]
+}

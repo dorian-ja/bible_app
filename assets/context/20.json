@@ -1,0 +1,42 @@
+{
+ "book": "Proverbes",
+ "intro": [
+  {
+   "title": "Cadre",
+   "text": [
+    "Ce recueil réunit des proverbes de plusieurs époques et de plusieurs milieux : la cour du roi, la famille, la campagne, le commerce. Beaucoup s'adressent à un jeune homme qui entre dans la vie adulte."
+   ]
+  },
+  {
+   "title": "Auteurs et date",
+   "text": [
+    "Le livre est rattaché à Salomon, roi réputé pour sa sagesse. Il cite aussi « les sages », Agur, Lemuel et les gens d'Ezéchias, qui ont ajouté des proverbes.",
+    "Une partie ressemble à un texte égyptien, l'Enseignement d'Aménémopé (vers 1100 av. J.-C.). Le recueil a pris sa forme finale plusieurs siècles après Salomon."
+   ]
+  }
+ ],
+ "notes": [
+  {"c": 1, "v": 8, "c2": 9, "v2": 18, "type": "Coutume", "text": ["Dans le Proche-Orient ancien, les recueils de sagesse prenaient souvent la forme de conseils d'un père à son fils."]},
+  {"c": 1, "v": 12, "c2": 1, "v2": 12, "type": "Culture", "text": ["Dans l'Ancien Testament, le séjour des morts est le lieu où se trouvent les défunts."]},
+  {"c": 4, "v": 3, "c2": 4, "v2": 3, "type": "Coutume", "text": ["Associer la mère à l'enseignement de la sagesse est rare dans les textes de ce genre au Proche-Orient ancien."]},
+  {"c": 5, "v": 1, "c2": 5, "v2": 23, "type": "Coutume", "text": ["Ces conseils visaient d'abord de jeunes hommes au début de leur carrière. On trouve les mêmes mises en garde dans la sagesse égyptienne."]},
+  {"c": 5, "v": 15, "c2": 5, "v2": 18, "type": "Objet", "text": ["La citerne et le puits étaient des biens précieux. Ils représentent ici l'épouse."]},
+  {"c": 8, "v": 3, "c2": 8, "v2": 3, "type": "Coutume", "text": ["Dans l'ancien Proche-Orient, les portes de la ville étaient l'endroit où l'on se retrouvait pour mener à bien des procédures légales et des transactions commerciales."]},
+  {"c": 9, "v": 2, "c2": 9, "v2": 2, "type": "Coutume", "text": ["Dans l'ancien Proche-Orient, un mariage, une victoire militaire ou la conclusion d'un traité s'accompagnaient d'un grand banquet."]},
+  {"c": 9, "v": 3, "c2": 9, "v2": 3, "type": "Lieu", "text": ["Dans le Proche-Orient ancien, on bâtissait souvent les temples sur les hauteurs de la ville."]},
+  {"c": 10, "v": 7, "c2": 10, "v2": 7, "type": "Coutume", "text": ["Le nom d'une personne méchante tombe en pourriture : En Israël, comme c'est encore le cas de nos jours au Moyen-Orient, l'honneur et la honte étaient des moteurs puissants."]},
+  {"c": 11, "v": 1, "c2": 11, "v2": 1, "type": "Objet", "text": ["Les balances étaient souvent composées de deux bols en métal suspendus à une barre transversale."]},
+  {"c": 13, "v": 17, "c2": 13, "v2": 17, "type": "Coutume", "text": ["Les nouvelles circulaient surtout par des messagers. Leur fidélité était essentielle."]},
+  {"c": 15, "v": 25, "c2": 15, "v2": 25, "type": "Coutume", "text": ["Dans le Proche-Orient ancien, une veuve n'avait souvent ni soutien ni protection. Les bornes marquaient la limite de son champ."]},
+  {"c": 18, "v": 18, "c2": 18, "v2": 18, "type": "Coutume", "text": ["Tirer au sort était une méthode reconnue pour chercher la volonté de Dieu."]},
+  {"c": 20, "v": 10, "c2": 20, "v2": 10, "type": "Mesure", "text": ["Des marchands malhonnêtes utilisaient de faux poids et de fausses mesures. L'épha servait à mesurer le grain."]},
+  {"c": 20, "v": 16, "c2": 20, "v2": 16, "type": "Coutume", "text": ["Un prêteur pouvait exiger un gage, par exemple un vêtement."]},
+  {"c": 22, "v": 17, "c2": 24, "v2": 22, "type": "Culture", "text": ["Les « trente » conseils de cette partie ressemblent à un texte égyptien plus ancien, l'Enseignement d'Aménémopé, qui compte trente chapitres."]},
+  {"c": 22, "v": 28, "c2": 22, "v2": 28, "type": "Coutume", "text": ["Principe 4 : La propriété était délimitée par des pierres érigées comme des bornes ; déplacer ces anciennes bornes constituait une grave offense."]},
+  {"c": 25, "v": 1, "c2": 29, "v2": 27, "type": "Époque", "text": ["Ezéchias a régné environ de 728 à 686 av. J.-C. Ces proverbes ont été copiés plus de deux siècles après Salomon."]},
+  {"c": 28, "v": 8, "c2": 28, "v2": 8, "type": "Coutume", "text": ["La loi interdisait de percevoir des intérêts sur les prêts accordés aux Israélites dans le besoin."]},
+  {"c": 30, "v": 1, "c2": 30, "v2": 1, "type": "Lieu", "text": ["Agur n'est pas connu ailleurs. S'il était de Massa, une tribu d'Arabie citée dans des textes assyriens, il n'était pas israélite."]},
+  {"c": 31, "v": 1, "c2": 31, "v2": 9, "type": "Lieu", "text": ["Le roi Lemuel n'est pas connu ailleurs. Il venait peut-être aussi de Massa, en Arabie."]},
+  {"c": 31, "v": 22, "c2": 31, "v2": 24, "type": "Coutume", "text": ["Dans l'ancien Israël, les chefs se réunissaient aux portes de la ville pour juger et gouverner."]}
+ ]
+}

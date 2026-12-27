@@ -1,0 +1,27 @@
+{
+ "book": "Joël",
+ "intro": [
+  {
+   "title": "Cadre historique",
+   "text": [
+    "Une invasion de sauterelles ravage Juda. À cette époque, elle signifie la famine : il n'existe ni réserves ni secours organisés."
+   ]
+  },
+  {
+   "title": "Date",
+   "text": [
+    "Le livre ne cite aucun roi. Les propositions vont des années 800 av. J.-C. jusqu'après l'exil à Babylone. On ne sait rien d'autre de Joël."
+   ]
+  }
+ ],
+ "notes": [
+  {"c": 1, "v": 4, "c2": 1, "v2": 4, "type": "Culture", "text": ["Les quatre noms désignent peut-être quatre stades de développement de la sauterelle. Certains y voient quatre empires."]},
+  {"c": 1, "v": 7, "c2": 1, "v2": 7, "type": "Lieu", "text": ["Un nuage de sauterelles peut détruire en peu de temps les récoltes, la vigne et les arbres."]},
+  {"c": 1, "v": 10, "c2": 1, "v2": 10, "type": "Coutume", "text": ["Le blé, le vin et l'huile étaient les trois productions essentielles du pays."]},
+  {"c": 2, "v": 1, "c2": 2, "v2": 1, "type": "Objet", "text": ["Des sentinelles sonnaient de la trompette, une corne de bélier, pour annoncer un danger."]},
+  {"c": 2, "v": 13, "c2": 2, "v2": 13, "type": "Coutume", "text": ["Déchirer ses vêtements était un signe de deuil."]},
+  {"c": 2, "v": 16, "c2": 2, "v2": 16, "type": "Coutume", "text": ["Les jeunes mariés étaient d'habitude dispensés de la plupart des devoirs publics."]},
+  {"c": 3, "v": 4, "c2": 3, "v2": 6, "type": "Pouvoir", "text": ["Des marchands de Tyr, de Sidon et de Philistie vendaient des prisonniers comme esclaves jusqu'en Grèce."]},
+  {"c": 3, "v": 13, "c2": 3, "v2": 13, "type": "Objet", "text": ["On coupait le blé à la faucille et on foulait le raisin aux pieds dans un pressoir."]}
+ ]
+}

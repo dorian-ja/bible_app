@@ -1,0 +1,24 @@
+{
+ "book": "Philippiens",
+ "intro": [
+  {
+   "title": "Cadre historique",
+   "text": [
+    "Philippes est une colonie romaine de Macédoine, dans le nord de la Grèce. Elle se trouve sur une grande route vers Rome."
+   ]
+  },
+  {
+   "title": "Auteur et date",
+   "text": [
+    "Paul écrit depuis une prison, à Rome ou à Ephèse."
+   ]
+  }
+ ],
+ "notes": [
+  {"c": 1, "v": 1, "c2": 1, "v2": 1, "type": "Lieu", "text": ["Philippes était une colonie romaine de Macédoine, dans le nord de la Grèce."]},
+  {"c": 2, "v": 8, "c2": 2, "v2": 8, "type": "Coutume", "text": ["Chez les Romains, la crucifixion était un châtiment cruel et humiliant, réservé aux criminels."]},
+  {"c": 2, "v": 17, "c2": 2, "v2": 18, "type": "Coutume", "text": ["Une libation est une boisson offerte, souvent du vin. On la versait sur le sacrifice ou au pied de l'autel."]},
+  {"c": 3, "v": 5, "c2": 3, "v2": 5, "type": "Culture", "text": ["Les pharisiens étaient un groupe juif connu pour son respect strict de la loi."]},
+  {"c": 4, "v": 22, "c2": 4, "v2": 22, "type": "Pouvoir", "text": ["La maison de César désigne des personnes employées au service du gouvernement romain."]}
+ ]
+}

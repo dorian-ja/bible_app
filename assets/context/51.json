@@ -1,0 +1,29 @@
+{
+ "book": "Colossiens",
+ "intro": [
+  {
+   "title": "Cadre historique",
+   "text": [
+    "Colosses est une ville d'Asie mineure, dans la Turquie actuelle, à environ 200 km d'Ephèse."
+   ]
+  },
+  {
+   "title": "Auteur et date",
+   "text": [
+    "La lettre porte le nom de Paul, alors en prison. Elle est liée à celle à Philémon."
+   ]
+  }
+ ],
+ "notes": [
+  {"c": 1, "v": 2, "c2": 1, "v2": 2, "type": "Lieu", "text": ["Colosses se trouvait dans l'ouest de l'Asie mineure, à environ 190 km à l'est d'Ephèse. Elle était sur une grande route romaine."]},
+  {"c": 2, "v": 1, "c2": 2, "v2": 5, "type": "Lieu", "text": ["Laodicée se trouvait à environ 15 km de Colosses."]},
+  {"c": 2, "v": 15, "c2": 2, "v2": 15, "type": "Coutume", "text": ["Après une grande victoire, le général romain défilait dans Rome avec ses prisonniers."]},
+  {"c": 2, "v": 16, "c2": 2, "v2": 16, "type": "Coutume", "text": ["Dans l'Antiquité, beaucoup de religions interdisaient certains aliments. Les Juifs et d'autres peuples fêtaient aussi la nouvelle lune."]},
+  {"c": 2, "v": 18, "c2": 2, "v2": 18, "type": "Culture", "text": ["Au premier siècle, on s'intéressait beaucoup aux anges et aux êtres spirituels."]},
+  {"c": 3, "v": 11, "c2": 3, "v2": 11, "type": "Culture", "text": ["Les Scythes vivaient au nord de la mer Noire. On les jugeait féroces et grossiers. « Barbare » désignait ceux qui parlaient mal le grec."]},
+  {"c": 4, "v": 6, "c2": 4, "v2": 6, "type": "Objet", "text": ["Le sel donnait du goût et servait à conserver les aliments."]},
+  {"c": 4, "v": 13, "c2": 4, "v2": 13, "type": "Lieu", "text": ["Laodicée et Hiérapolis étaient les deux villes les plus importantes de la vallée du Lycus."]},
+  {"c": 4, "v": 15, "c2": 4, "v2": 15, "type": "Coutume", "text": ["Pendant deux siècles, presque tous les chrétiens se sont réunis dans des maisons."]},
+  {"c": 4, "v": 18, "c2": 4, "v2": 18, "type": "Coutume", "text": ["On dictait souvent ses lettres à un scribe."]}
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "book": "Tite",
+ "intro": [
+  {
+   "title": "Cadre historique",
+   "text": [
+    "Tite se trouve en Crète, une grande île de la Méditerranée, au sud de la Grèce."
+   ]
+  },
+  {
+   "title": "Auteur et date",
+   "text": [
+    "La lettre porte le nom de Paul, mais son auteur est très discuté. Si elle est de Paul, elle date d'environ 62–65 apr. J.-C."
+   ]
+  }
+ ],
+ "notes": [
+  {"c": 1, "v": 5, "c2": 1, "v2": 5, "type": "Lieu", "text": ["La Crète est une grande île de la Méditerranée, au sud de la mer Egée. C'était un carrefour commercial. Des Juifs y vivaient."]},
+  {"c": 1, "v": 12, "c2": 1, "v2": 12, "type": "Culture", "text": ["Cette phrase est attribuée à Epiménide, un philosophe crétois qui a vécu vers 600 av. J.-C."]},
+  {"c": 3, "v": 12, "c2": 3, "v2": 12, "type": "Lieu", "text": ["Plusieurs villes s'appelaient Nicopolis. Il s'agit sans doute de celle de la côte ouest de la Grèce."]}
+ ]
+}

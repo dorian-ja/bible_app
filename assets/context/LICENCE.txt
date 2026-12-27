@@ -8,5 +8,8 @@ adaptés de :
 © 2023 Tyndale House Publishers.
 
 Licence : CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0
-Modifications pour MyOwnBible : notes sélectionnées, raccourcies et parfois
-adaptées ; introductions résumées. Ces fichiers restent sous la même licence.
+Modifications pour MyOwnBible : notes sélectionnées, raccourcies et souvent
+réécrites en phrases courtes ; introductions résumées. Quelques phrases sont
+des ajouts de MyOwnBible, absents de la source : par exemple le débat sur la
+réalité historique de l'Exode. Les auteurs de la source ne sont pas engagés par
+ces modifications. Ces fichiers restent sous la même licence.

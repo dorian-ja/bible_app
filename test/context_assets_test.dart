@@ -28,11 +28,78 @@ void main() {
       e.key: _json('assets/context/${e.value}.json') as Map<String, dynamic>,
   };
 
-  test('les livres triés sont livrés avec toutes leurs notes', () {
-    expect((books['Genèse']!['notes'] as List).length, 134);
-    expect((books['Exode']!['notes'] as List).length, 85);
-    expect((books['Ruth']!['notes'] as List).length, 18);
-    expect((books['Psaume']!['notes'] as List).length, 117);
+  test('les 66 livres sont livrés avec toutes leurs notes', () {
+    expect(books.keys, unorderedEquals(bible.keys));
+    expect({
+      for (final e in books.entries) e.key: (e.value['notes'] as List).length,
+    }, {
+      'Genèse': 134,
+      'Exode': 85,
+      'Lévitique': 70,
+      'Nombres': 101,
+      'Deutéronome': 109,
+      'Josué': 84,
+      'Juges': 85,
+      'Ruth': 18,
+      '1 Samuel': 83,
+      '2 Samuel': 66,
+      '1 Rois': 110,
+      '2 Rois': 110,
+      '1 Chroniques': 24,
+      '2 Chroniques': 88,
+      'Esdras': 43,
+      'Néhémie': 43,
+      'Esther': 26,
+      'Job': 45,
+      'Psaume': 117,
+      'Proverbes': 22,
+      'Ecclésiaste': 6,
+      'Cantique Des Cantiqu': 26,
+      'Ésaïe': 126,
+      'Jérémie': 138,
+      'Lamentations': 12,
+      'Ézéchiel': 100,
+      'Daniel': 57,
+      'Osée': 30,
+      'Joël': 8,
+      'Amos': 49,
+      'Abdias': 6,
+      'Jonas': 9,
+      'Michée': 20,
+      'Nahum': 12,
+      'Habacuc': 4,
+      'Sophonie': 11,
+      'Aggée': 9,
+      'Zacharie': 44,
+      'Malachie': 7,
+      'Matthieu': 98,
+      'Marc': 78,
+      'Luc': 164,
+      'Jean': 82,
+      'Actes': 100,
+      'Romains': 24,
+      '1 Corinthiens': 28,
+      '2 Corinthiens': 9,
+      'Galates': 9,
+      'Éphésiens': 7,
+      'Philippiens': 5,
+      'Colossiens': 10,
+      '1 Thessaloniciens': 8,
+      '2 Thessaloniciens': 2,
+      '1 Timothée': 9,
+      '2 Timothée': 6,
+      'Tite': 3,
+      'Philémon': 3,
+      'Hébreux': 20,
+      'Jacques': 6,
+      '1 Pierre': 8,
+      '2 Pierre': 4,
+      '1 Jean': 0,
+      '2 Jean': 0,
+      '3 Jean': 1,
+      'Jude': 3,
+      'Apocalypse': 39,
+    });
   });
 
   test('chaque fichier porte le nom de livre utilisé par l\'appli', () {

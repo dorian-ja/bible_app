@@ -1,0 +1,26 @@
+{
+ "book": "Malachie",
+ "intro": [
+  {
+   "title": "Cadre historique",
+   "text": [
+    "Le Temple a été rebâti (515 av. J.-C.). La Judée est une province de l'empire perse. Les espoirs du retour d'exil ont fait place à la lassitude."
+   ]
+  },
+  {
+   "title": "Auteur et date",
+   "text": [
+    "On ne sait rien de Malachie. Son nom signifie « mon messager ». Le livre se situe entre environ 500 et 400 av. J.-C."
+   ]
+  }
+ ],
+ "notes": [
+  {"c": 1, "v": 3, "c2": 1, "v2": 3, "type": "Lieu", "text": ["Les Edomites descendaient d'Esaü. Leur pays se trouvait au sud-est de la mer Morte."]},
+  {"c": 1, "v": 8, "c2": 1, "v2": 8, "type": "Pouvoir", "text": ["Le gouverneur était nommé par les Perses. On lui offrait des présents."]},
+  {"c": 2, "v": 11, "c2": 2, "v2": 11, "type": "Coutume", "text": ["Certains hommes renvoyaient leur femme pour épouser des étrangères, peut-être par intérêt."]},
+  {"c": 3, "v": 2, "c2": 3, "v2": 2, "type": "Objet", "text": ["La potasse, tirée de plantes, servait à laver et à blanchir les étoffes."]},
+  {"c": 3, "v": 8, "c2": 3, "v2": 9, "type": "Coutume", "text": ["La dîme était le dixième des récoltes. Elle faisait vivre les prêtres et les Lévites."]},
+  {"c": 3, "v": 16, "c2": 3, "v2": 16, "type": "Objet", "text": ["Les rois de Perse faisaient tenir des registres avec le nom de ceux qui les avaient bien servis."]},
+  {"c": 4, "v": 2, "c2": 4, "v2": 2, "type": "Culture", "text": ["Dans le Proche-Orient ancien, on représentait souvent le soleil par un disque ailé."]}
+ ]
+}

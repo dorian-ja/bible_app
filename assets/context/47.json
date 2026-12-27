@@ -1,0 +1,28 @@
+{
+ "book": "2 Corinthiens",
+ "intro": [
+  {
+   "title": "Cadre historique",
+   "text": [
+    "La lettre s'adresse aux chrétiens de Corinthe, grand port de Grèce. Jules César avait refondé la ville en 44 av. J.-C."
+   ]
+  },
+  {
+   "title": "Auteur et date",
+   "text": [
+    "Paul l'a écrite peu après la première lettre, vers 56 apr. J.-C."
+   ]
+  }
+ ],
+ "notes": [
+  {"c": 1, "v": 21, "c2": 1, "v2": 22, "type": "Coutume", "text": ["Les arrhes sont un acompte. Elles garantissent que le reste sera payé."]},
+  {"c": 2, "v": 12, "c2": 2, "v2": 13, "type": "Lieu", "text": ["La Macédoine était une province romaine, au nord de la Grèce."]},
+  {"c": 2, "v": 14, "c2": 2, "v2": 14, "type": "Coutume", "text": ["Après une victoire, un général romain défilait en triomphe avec ses prisonniers."]},
+  {"c": 2, "v": 15, "c2": 2, "v2": 16, "type": "Coutume", "text": ["On répandait de l'encens tout le long du défilé. Pour les prisonniers menés à la mort, cette odeur était un mauvais signe."]},
+  {"c": 6, "v": 15, "c2": 6, "v2": 15, "type": "Culture", "text": ["Bélial est un nom donné à Satan dans des textes juifs."]},
+  {"c": 8, "v": 1, "c2": 9, "v2": 15, "type": "Époque", "text": ["Cette collecte était destinée aux chrétiens pauvres de Jérusalem."]},
+  {"c": 11, "v": 23, "c2": 11, "v2": 24, "type": "Coutume", "text": ["La loi de Moïse limitait cette peine à quarante coups."]},
+  {"c": 11, "v": 32, "c2": 11, "v2": 33, "type": "Pouvoir", "text": ["Arétas IV était roi des Nabatéens. Il a gouverné Damas à partir de 37 apr. J.-C. et il est mort en 39 ou 40."]},
+  {"c": 13, "v": 12, "c2": 13, "v2": 13, "type": "Coutume", "text": ["Le baiser était une façon courante de se saluer."]}
+ ]
+}

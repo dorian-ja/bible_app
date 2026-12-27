@@ -1,0 +1,25 @@
+{
+ "book": "Jacques",
+ "intro": [
+  {
+   "title": "Cadre historique",
+   "text": [
+    "Au premier siècle, des communautés juives vivent dans tout le monde grec et romain. Elles sont nées des déportations vers l'Assyrie et Babylone, puis d'autres voyages."
+   ]
+  },
+  {
+   "title": "Auteur et date",
+   "text": [
+    "La tradition l'attribue à Jacques, frère de Jésus et responsable à Jérusalem. Elle pourrait dater d'environ 44–50 apr. J.-C."
+   ]
+  }
+ ],
+ "notes": [
+  {"c": 1, "v": 1, "c2": 1, "v2": 1, "type": "Lieu", "text": ["La « dispersion » désigne les Juifs installés hors de leur pays."]},
+  {"c": 1, "v": 22, "c2": 1, "v2": 22, "type": "Coutume", "text": ["Peu de gens savaient lire et les copies étaient rares. On écoutait donc les textes lus à haute voix."]},
+  {"c": 1, "v": 26, "c2": 1, "v2": 27, "type": "Coutume", "text": ["Les orphelins et les veuves étaient les plus démunis. Le mari ou le père apportait les revenus et la place dans la société."]},
+  {"c": 2, "v": 15, "c2": 2, "v2": 16, "type": "Coutume", "text": ["Beaucoup de pauvres manquaient de nourriture et de vêtements, en Palestine comme dans tout l'empire romain."]},
+  {"c": 3, "v": 11, "c2": 3, "v2": 11, "type": "Lieu", "text": ["Sur les hauteurs du Jourdain, certaines sources mêlaient eau douce et eau amère. Cette eau ne pouvait pas servir à une ville."]},
+  {"c": 5, "v": 4, "c2": 5, "v2": 4, "type": "Pouvoir", "text": ["De riches propriétaires employaient des ouvriers pour leurs moissons."]}
+ ]
+}

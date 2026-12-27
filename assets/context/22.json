@@ -1,0 +1,45 @@
+{
+ "book": "Cantique Des Cantiqu",
+ "intro": [
+  {
+   "title": "Cadre",
+   "text": [
+    "C'est un recueil ou une suite de chants d'amour. D'autres textes du même genre existent au Proche-Orient ancien, surtout en Egypte."
+   ]
+  },
+  {
+   "title": "Auteur et date",
+   "text": [
+    "Le titre rattache le livre à Salomon. Cela peut vouloir dire qu'il en est l'auteur, ou que le livre lui est dédié. Certains mots semblent venir de l'araméen et du perse, ce qui peut indiquer une date plus tardive."
+   ]
+  }
+ ],
+ "notes": [
+  {"c": 1, "v": 5, "c2": 1, "v2": 6, "type": "Lieu", "text": ["Kédar était une tribu d'Arabie. Les bergers vivaient dans des tentes sombres, en poil de chèvre."]},
+  {"c": 1, "v": 6, "c2": 1, "v2": 6, "type": "Coutume", "text": ["Dans les sociétés de l'Ancien Proche-Orient, les frères protégeaient leurs sœurs des relations intimes prématurées avec les hommes."]},
+  {"c": 1, "v": 7, "c2": 1, "v2": 8, "type": "Coutume", "text": ["Une femme voilée parmi les bergers risquait peut-être de passer pour une prostituée."]},
+  {"c": 1, "v": 13, "c2": 1, "v2": 13, "type": "Objet", "text": ["La myrrhe est une résine parfumée. Elle venait d'Arabie ou d'Inde et coûtait très cher."]},
+  {"c": 1, "v": 14, "c2": 1, "v2": 14, "type": "Lieu", "text": ["En-Guédi est une oasis au bord de la mer Morte. Le troène traduit ici le nom du henné, un arbuste parfumé."]},
+  {"c": 2, "v": 3, "c2": 2, "v2": 3, "type": "Culture", "text": ["Dans le Proche-Orient ancien, cet arbre et ses fruits évoquaient l'amour."]},
+  {"c": 2, "v": 5, "c2": 2, "v2": 6, "type": "Coutume", "text": ["On prêtait aux raisins et aux pommes le pouvoir d'exciter l'amour."]},
+  {"c": 2, "v": 10, "c2": 2, "v2": 13, "type": "Lieu", "text": ["L'hiver est la saison froide et pluvieuse. Le printemps arrive vite."]},
+  {"c": 3, "v": 3, "c2": 3, "v2": 3, "type": "Coutume", "text": ["Les gardes surveillaient les murs et les rues pendant la nuit."]},
+  {"c": 3, "v": 9, "c2": 3, "v2": 10, "type": "Objet", "text": ["Le bois du Liban était rare et coûteux. Il avait aussi servi pour le Temple."]},
+  {"c": 4, "v": 1, "c2": 5, "v2": 1, "type": "Coutume", "text": ["Décrire la beauté du corps, partie par partie, est un genre de poème connu. On en chantait encore dans des mariages arabes à l'époque moderne."]},
+  {"c": 4, "v": 8, "c2": 4, "v2": 8, "type": "Lieu", "text": ["L'Amana, le Senir et l'Hermon sont de hautes montagnes au nord d'Israël, près du Liban."]},
+  {"c": 4, "v": 9, "c2": 4, "v2": 9, "type": "Coutume", "text": ["La poésie amoureuse de l'ancien Proche-Orient utilise souvent les termes 'frère' et 'sœur' pour désigner deux personnes amoureuses."]},
+  {"c": 5, "v": 13, "c2": 5, "v2": 13, "type": "Coutume", "text": ["Les hommes portaient la barbe. Ils la parfumaient."]},
+  {"c": 5, "v": 15, "c2": 5, "v2": 15, "type": "Lieu", "text": ["Le Liban, au nord d'Israël, était célèbre pour ses grands cèdres parfumés."]},
+  {"c": 6, "v": 4, "c2": 6, "v2": 4, "type": "Lieu", "text": ["Thirtsa a été un temps la capitale du royaume du nord."]},
+  {"c": 6, "v": 8, "c2": 6, "v2": 9, "type": "Coutume", "text": ["Beaucoup des épouses de Salomon ont été obtenues par des mariages dans le cadre de traités internationaux.", "Les concubines étaient des épouses avec un statut secondaire, inférieur à celui d'une épouse mais supérieur à celui d'une esclave."]},
+  {"c": 6, "v": 13, "c2": 6, "v2": 13, "type": "Lieu", "text": ["« Sulamithe » désigne peut-être une femme de Sunem. C'est peut-être aussi un jeu de mots sur le nom de Salomon."]},
+  {"c": 7, "v": 4, "c2": 7, "v2": 4, "type": "Lieu", "text": ["Des bassins alimentés par un ruisseau existaient près de Hesbon, à l'est de la mer Morte."]},
+  {"c": 7, "v": 5, "c2": 7, "v2": 6, "type": "Objet", "text": ["La pourpre était une teinture très chère, réservée aux rois et aux riches."]},
+  {"c": 7, "v": 5, "c2": 7, "v2": 6, "type": "Lieu", "text": ["Le Carmel est une chaîne de montagnes au bord de la Méditerranée."]},
+  {"c": 7, "v": 13, "c2": 7, "v2": 13, "type": "Culture", "text": ["On attribuait à la mandragore le pouvoir d'exciter l'amour et de rendre fécond."]},
+  {"c": 8, "v": 1, "c2": 8, "v2": 1, "type": "Coutume", "text": ["On ne s'embrassait pas en public, sauf entre membres d'une même famille."]},
+  {"c": 8, "v": 6, "c2": 8, "v2": 6, "type": "Objet", "text": ["Le sceau, souvent une bague, laissait une marque dans l'argile ou la cire. Il prouvait à qui appartenait un objet."]},
+  {"c": 8, "v": 8, "c2": 8, "v2": 8, "type": "Coutume", "text": ["Les frères veillaient sur leur sœur jusqu'à son mariage."]},
+  {"c": 8, "v": 11, "c2": 8, "v2": 11, "type": "Lieu", "text": ["L'emplacement de Baal-Hamon est inconnu."]}
+ ]
+}

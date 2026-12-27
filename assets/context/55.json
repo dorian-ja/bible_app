@@ -1,0 +1,25 @@
+{
+ "book": "2 Timothée",
+ "intro": [
+  {
+   "title": "Cadre historique",
+   "text": [
+    "Le texte présente Paul en prison à Rome, sous l'empereur Néron."
+   ]
+  },
+  {
+   "title": "Auteur et date",
+   "text": [
+    "La lettre porte le nom de Paul, mais son auteur est discuté. Si elle est de lui, elle date d'environ 64–65 apr. J.-C."
+   ]
+  }
+ ],
+ "notes": [
+  {"c": 3, "v": 8, "c2": 3, "v2": 8, "type": "Culture", "text": ["Dans la tradition, Jannès et Jambrès sont les magiciens d'Egypte qui s'opposèrent à Moïse."]},
+  {"c": 4, "v": 10, "c2": 4, "v2": 10, "type": "Lieu", "text": ["La Dalmatie se trouvait au nord-ouest de la Grèce."]},
+  {"c": 4, "v": 13, "c2": 4, "v2": 13, "type": "Lieu", "text": ["Troas était une ville portuaire, au nord d'Ephèse."]},
+  {"c": 4, "v": 16, "c2": 4, "v2": 16, "type": "Pouvoir", "text": ["Un procès romain se faisait en deux temps : une première audience, puis le procès lui-même."]},
+  {"c": 4, "v": 20, "c2": 4, "v2": 20, "type": "Pouvoir", "text": ["On a retrouvé à Corinthe une inscription au nom d'un Eraste, trésorier de la ville. C'est peut-être le même homme."]},
+  {"c": 4, "v": 21, "c2": 4, "v2": 21, "type": "Coutume", "text": ["De novembre à mars, l'hiver interrompait les voyages en mer."]}
+ ]
+}
