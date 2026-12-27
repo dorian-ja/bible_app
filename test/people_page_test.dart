@@ -195,6 +195,21 @@ void main() {
         findsOneWidget);
   });
 
+  testWidgets('deux proches du même nom se distinguent', (tester) async {
+    await open(tester);
+    await search(tester, 'Bath-Schéba');
+    for (final label in [
+      'Nathan, fils',
+      'Nathan, prophète qui défend Salomon avec elle',
+    ]) {
+      expect(
+          find.descendant(
+              of: find.byType(PeopleCircle), matching: find.text(label)),
+          findsOneWidget,
+          reason: label);
+    }
+  });
+
   testWidgets('masquer un type de lien le retire autour du personnage',
       (tester) async {
     await open(tester);

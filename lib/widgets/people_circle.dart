@@ -48,12 +48,15 @@ class PeopleCircle extends StatelessWidget {
   }
 
   Widget _circle(List<Tie> shown) {
-    // Deux proches du même nom : le nom complet les distingue.
-    String nameOf(Person p) {
+    // Deux proches du même nom : le nom complet les distingue, sinon le lien.
+    String nameOf(Tie tie) {
+      final p = tie.person;
       final name = shortName(p);
-      return shown.where((t) => shortName(t.person) == name).length > 1
-          ? p.name
-          : name;
+      if (shown.where((t) => shortName(t.person) == name).length < 2) {
+        return name;
+      }
+      final alone = shown.where((t) => t.person.name == p.name).length < 2;
+      return alone ? p.name : '$name, ${tie.relations.first.label}';
     }
 
     return LayoutBuilder(builder: (context, constraints) {
@@ -92,7 +95,7 @@ class PeopleCircle extends StatelessWidget {
               rect: Rect.fromCenter(
                   center: place(i), width: box.width, height: box.height),
               child: _Node(
-                name: nameOf(t.person),
+                name: nameOf(t),
                 semantics: '${t.person.name}, '
                     '${t.relations.map((r) => r.label).join(', ')}',
                 onTap: () => onSelect(t.person),
