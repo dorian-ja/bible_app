@@ -45,5 +45,6 @@ flutter:
     - assets/bible.json
     - assets/context/
     - assets/map/
+    - assets/people/
     - assets/MyOwnBible_logo_trans.png
   uses-material-design: true

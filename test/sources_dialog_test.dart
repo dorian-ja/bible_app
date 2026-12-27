@@ -26,6 +26,8 @@ void main() {
       'OpenBible.info',
       'creativecommons.org/licenses/by/4.0',
       'Natural Earth',
+      'ACAI Biblical Entity Data',
+      'BiblioNexus',
     ]) {
       expect(find.textContaining(mention), findsOneWidget, reason: mention);
     }

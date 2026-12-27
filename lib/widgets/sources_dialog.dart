@@ -14,7 +14,12 @@ const String kContextSources =
     '(https://www.openbible.info/geo/), licence CC BY 4.0 : '
     'https://creativecommons.org/licenses/by/4.0. Lieux sélectionnés, noms '
     "repris du texte de l'appli. Côtes, lacs et fleuves : Natural Earth, "
-    'domaine public.';
+    'domaine public.\n\n'
+    'Personnages : noms, versets et liens de famille adaptés de ACAI Biblical '
+    'Entity Data, © 2024 BiblioNexus, © 2025 Mission Mutual '
+    '(https://github.com/BibleAquifer/ACAI), licence CC BY-SA 4.0. Les '
+    'présentations et les autres liens ont été rédigés pour MyOwnBible, sous '
+    'la même licence.';
 
 Future<void> showSourcesDialog(BuildContext context) => showDialog<void>(
       context: context,

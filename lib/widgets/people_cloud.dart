@@ -1,0 +1,319 @@
+import 'dart:math' as math;
+
+import 'package:flutter/gestures.dart';
+import 'package:flutter/material.dart';
+
+import '../services/people_service.dart';
+import 'people_colors.dart';
+
+/// Cadrage du nuage : point du nuage en haut à gauche, et zoom.
+class CloudView {
+  const CloudView(this.origin, this.scale);
+
+  final Offset origin;
+  final double scale;
+
+  static const double maxScale = 3;
+
+  Offset toScreen(Offset p) => (p - origin) * scale;
+
+  Offset toCloud(Offset p) => p / scale + origin;
+
+  /// Garde le nuage à l'écran ; centré s'il est plus étroit que l'écran.
+  CloudView clamped(Size screen, Size cloud) {
+    final s = scale.clamp(_minScale(screen, cloud), maxScale);
+    double axis(double o, double screen, double cloud) {
+      final visible = screen / s;
+      return visible >= cloud
+          ? (cloud - visible) / 2
+          : o.clamp(0.0, cloud - visible);
+    }
+
+    return CloudView(
+      Offset(axis(origin.dx, screen.width, cloud.width),
+          axis(origin.dy, screen.height, cloud.height)),
+      s,
+    );
+  }
+
+  static double _minScale(Size screen, Size cloud) => math.min(maxScale,
+      math.min(screen.width / cloud.width, screen.height / cloud.height));
+
+  CloudView zoomed(double factor, Offset focus) {
+    final target = scale * factor;
+    return CloudView(toCloud(focus) - focus / target, target);
+  }
+}
+
+/// Nuage des personnages principaux ; le temps va de haut en bas.
+class PeopleCloud extends StatefulWidget {
+  const PeopleCloud({
+    super.key,
+    required this.graph,
+    required this.kinds,
+    required this.onSelect,
+  });
+
+  final PeopleGraph graph;
+  final Set<LinkKind> kinds;
+  final ValueChanged<Person> onSelect;
+
+  @override
+  State<PeopleCloud> createState() => _PeopleCloudState();
+}
+
+class _PeopleCloudState extends State<PeopleCloud> {
+  static const double _tapRadius = 30;
+
+  CloudView? _view;
+  Size _size = Size.zero;
+  double _gestureScale = 1;
+  Map<int, TextPainter> _names = const {};
+  List<TextPainter> _eras = const [];
+
+  Size get _cloud => Size(widget.graph.width, widget.graph.height);
+
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    _disposeLabels();
+    final theme = Theme.of(context);
+    final font = theme.textTheme.bodyMedium ?? const TextStyle();
+    final scaler = MediaQuery.textScalerOf(context)
+        .clamp(minScaleFactor: 1, maxScaleFactor: 1.6);
+    TextPainter label(String text, TextStyle style) => TextPainter(
+          text: TextSpan(text: text, style: font.merge(style)),
+          textDirection: TextDirection.ltr,
+          textScaler: scaler,
+          maxLines: 1,
+        )..layout();
+    _names = {
+      for (final p in widget.graph.majors)
+        p.id: label(
+            shortName(p),
+            TextStyle(
+              color: theme.colorScheme.onSurface,
+              fontSize: 12,
+              fontWeight: FontWeight.w600,
+            )),
+    };
+    _eras = [
+      for (final e in widget.graph.eras)
+        label(
+            e.name,
+            TextStyle(
+              color: theme.colorScheme.onSurfaceVariant,
+              fontSize: 13,
+              fontStyle: FontStyle.italic,
+            )),
+    ];
+  }
+
+  @override
+  void dispose() {
+    _disposeLabels();
+    super.dispose();
+  }
+
+  void _disposeLabels() {
+    for (final l in [..._names.values, ..._eras]) {
+      l.dispose();
+    }
+    _names = const {};
+    _eras = const [];
+  }
+
+  void _move(CloudView view) =>
+      setState(() => _view = view.clamped(_size, _cloud));
+
+  void _onTap(TapUpDetails details) {
+    Person? nearest;
+    var best = _tapRadius;
+    for (final p in widget.graph.majors) {
+      final d =
+          (_view!.toScreen(p.position!) - details.localPosition).distance;
+      if (d < best) {
+        best = d;
+        nearest = p;
+      }
+    }
+    if (nearest != null) widget.onSelect(nearest);
+  }
+
+  void _onScaleUpdate(ScaleUpdateDetails details) {
+    final view = _view!;
+    final factor = details.scale / _gestureScale;
+    _gestureScale = details.scale;
+    _move(CloudView(
+            view.origin - details.focalPointDelta / view.scale, view.scale)
+        .zoomed(factor, details.localFocalPoint));
+  }
+
+  void _onPointerSignal(PointerSignalEvent event) {
+    if (event is! PointerScrollEvent) return;
+    final view = _view!;
+    // Molette : on descend dans le temps. Le zoom a ses boutons.
+    _move(CloudView(view.origin + event.scrollDelta / view.scale, view.scale));
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return LayoutBuilder(builder: (context, constraints) {
+      final size = constraints.biggest;
+      if (size != _size || _view == null) {
+        _size = size;
+        // À l'ouverture : toute la largeur, au début de l'histoire.
+        _view = CloudView(Offset.zero, math.min(size.width / _cloud.width, 1.4))
+            .clamped(size, _cloud);
+      }
+      final center = size.center(Offset.zero);
+      return ClipRect(
+        child: Stack(
+          children: [
+            Listener(
+              onPointerSignal: _onPointerSignal,
+              child: GestureDetector(
+                behavior: HitTestBehavior.opaque,
+                excludeFromSemantics: true,
+                onTapUp: _onTap,
+                onScaleStart: (_) => _gestureScale = 1,
+                onScaleUpdate: _onScaleUpdate,
+                child: CustomPaint(
+                  size: size,
+                  painter: _CloudPainter(
+                    graph: widget.graph,
+                    kinds: widget.kinds,
+                    view: _view!,
+                    names: _names,
+                    eras: _eras,
+                    colors: {
+                      for (final k in LinkKind.values) k: k.color(context),
+                    },
+                    scheme: Theme.of(context).colorScheme,
+                    background: Theme.of(context).scaffoldBackgroundColor,
+                  ),
+                ),
+              ),
+            ),
+            Positioned(
+              right: 8,
+              bottom: 8,
+              child: Column(
+                children: [
+                  IconButton.filledTonal(
+                    icon: const Icon(Icons.add),
+                    tooltip: 'Zoomer',
+                    onPressed: () => _move(_view!.zoomed(1.5, center)),
+                  ),
+                  IconButton.filledTonal(
+                    icon: const Icon(Icons.remove),
+                    tooltip: 'Dézoomer',
+                    onPressed: () => _move(_view!.zoomed(1 / 1.5, center)),
+                  ),
+                ],
+              ),
+            ),
+          ],
+        ),
+      );
+    });
+  }
+}
+
+/// Dans le nuage, l'entourage suffit à distinguer les homonymes.
+String shortName(Person p) => p.name.split(',').first;
+
+class _CloudPainter extends CustomPainter {
+  _CloudPainter({
+    required this.graph,
+    required this.kinds,
+    required this.view,
+    required this.names,
+    required this.eras,
+    required this.colors,
+    required this.scheme,
+    required this.background,
+  });
+
+  final PeopleGraph graph;
+  final Set<LinkKind> kinds;
+  final CloudView view;
+  final Map<int, TextPainter> names;
+  final List<TextPainter> eras;
+  final Map<LinkKind, Color> colors;
+  final ColorScheme scheme;
+  final Color background;
+
+  @override
+  void paint(Canvas canvas, Size size) {
+    final screen = Offset.zero & size;
+    final near = screen.inflate(60);
+
+    for (final (i, era) in graph.eras.indexed) {
+      final y = view.toScreen(Offset(0, era.top)).dy;
+      if (y < -20 || y > size.height) continue;
+      canvas.drawLine(Offset(0, y), Offset(size.width, y),
+          Paint()..color = scheme.outlineVariant);
+      eras[i].paint(canvas, Offset(12, y + 6));
+    }
+
+    for (final e in graph.cloudEdges) {
+      if (!kinds.contains(e.kind)) continue;
+      final a = view.toScreen(e.a.position!), b = view.toScreen(e.b.position!);
+      if (!near.overlaps(Rect.fromPoints(a, b).inflate(1))) continue;
+      paintLink(
+          canvas,
+          a,
+          b,
+          e.kind,
+          Paint()
+            ..color = colors[e.kind]!.withValues(alpha: 0.55)
+            ..strokeWidth = 1.4);
+    }
+
+    // Les personnages les plus liés gardent leur nom quand la place manque.
+    final people = [
+      for (final p in graph.majors)
+        if (near.contains(view.toScreen(p.position!))) p,
+    ]..sort((a, b) => graph.degreeOf(b).compareTo(graph.degreeOf(a)));
+    final taken = <Rect>[];
+    for (final p in people) {
+      final at = view.toScreen(p.position!);
+      final radius = _radius(p);
+      canvas
+        ..drawCircle(at, radius + 1.5, Paint()..color = background)
+        ..drawCircle(at, radius, Paint()..color = scheme.primary);
+      taken.add(Rect.fromCircle(center: at, radius: radius));
+    }
+    for (final p in people) {
+      final label = names[p.id]!;
+      final at = view.toScreen(p.position!);
+      final r = _radius(p) + 2;
+      final w = label.width, h = label.height;
+      for (final spot in [
+        Offset(at.dx - w / 2, at.dy + r),
+        Offset(at.dx - w / 2, at.dy - r - h),
+      ]) {
+        final rect = spot & Size(w, h);
+        if (taken.any((t) => t.overlaps(rect.deflate(1)))) continue;
+        canvas.drawRRect(
+            RRect.fromRectAndRadius(
+                rect.inflate(1), const Radius.circular(4)),
+            Paint()..color = background.withValues(alpha: 0.75));
+        label.paint(canvas, spot);
+        taken.add(rect);
+        break;
+      }
+    }
+  }
+
+  double _radius(Person p) =>
+      4 + math.min(6.0, math.sqrt(graph.degreeOf(p)) * 1.2);
+
+  @override
+  bool shouldRepaint(_CloudPainter old) =>
+      old.view != view ||
+      old.kinds != kinds ||
+      old.names != names ||
+      old.scheme != scheme;
+}
