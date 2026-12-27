@@ -9,8 +9,10 @@ import '../services/map_service.dart';
 class MapView {
   const MapView(this.center, this.scale);
 
-  /// Cadrage qui montre tous les lieux situés.
-  factory MapView.fit(Iterable<ChapterPlace> places, Size size) {
+  /// Cadrage qui montre tous les lieux situés, sans en cacher sous les
+  /// boutons, qui prennent [right] pixels à droite.
+  factory MapView.fit(Iterable<ChapterPlace> places, Size size,
+      {double right = 0}) {
     final points = [
       for (final p in places)
         if (p.place.isLocated) p.place.position,
@@ -24,10 +26,11 @@ class MapView {
     }
     final width = math.max(bounds.width * 1.35, _minSpan);
     final height = math.max(bounds.height * 1.35, _minSpan);
-    return MapView(
-      bounds.center,
-      math.min(size.width / width, size.height / height),
-    ).clamped();
+    final scale = math
+        .min((size.width - right) / width, size.height / height)
+        .clamp(minScale, maxScale);
+    return MapView(bounds.center + Offset(right / 2 / scale, 0), scale)
+        .clamped();
   }
 
   static const double _minSpan = 1.4;
@@ -83,6 +86,7 @@ class BibleMap extends StatefulWidget {
 
 class _BibleMapState extends State<BibleMap> {
   static const double _tapRadius = 28;
+  static const double _buttonsWidth = 60;
 
   MapView? _view;
   Size _size = Size.zero;
@@ -220,7 +224,8 @@ class _BibleMapState extends State<BibleMap> {
         _size = size;
         _view = null;
       }
-      final view = _view ??= MapView.fit(widget.places, size);
+      final view = _view ??= MapView.fit(widget.places, size,
+          right: _interactive ? _buttonsWidth : 0);
       final map = CustomPaint(
         size: size,
         painter: _MapPainter(
@@ -415,11 +420,11 @@ class _MapPainter extends CustomPainter {
       _paintLabel(canvas, size, p.place, taken);
     }
     for (final l in landmarks) {
-      if (_hasMarker(l)) {
+      final named = _paintLabel(canvas, size, l, taken);
+      if (named && _hasMarker(l)) {
         canvas.drawCircle(view.toScreen(l.position, size), 2,
             Paint()..color = colors.regionText);
       }
-      _paintLabel(canvas, size, l, taken);
     }
   }
 
@@ -479,12 +484,13 @@ class _MapPainter extends CustomPainter {
             ..color = colors.marker);
   }
 
-  void _paintLabel(
+  /// Écrit le nom s'il reste de la place, et dit s'il l'a fait.
+  bool _paintLabel(
       Canvas canvas, Size size, MapPlace place, List<Rect> taken) {
     final label = labels[place.id];
-    if (label == null) return;
+    if (label == null) return false;
     final at = view.toScreen(place.position, size);
-    if (!(Offset.zero & size).inflate(60).contains(at)) return;
+    if (!(Offset.zero & size).inflate(60).contains(at)) return false;
     final w = label.width, h = label.height;
     final spots = _hasMarker(place)
         ? [
@@ -506,9 +512,10 @@ class _MapPainter extends CustomPainter {
     final spot = open.where(inside).firstOrNull ??
         open.firstOrNull ??
         (place.id == selected ? spots.first : null);
-    if (spot == null) return;
+    if (spot == null) return false;
     label.paint(canvas, spot);
     taken.add(spot & Size(w, h));
+    return true;
   }
 
   @override

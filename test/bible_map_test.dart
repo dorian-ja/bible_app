@@ -45,6 +45,14 @@ void main() {
       }
     });
 
+    test('ne cache aucun lieu sous les boutons', () {
+      final view = MapView.fit([sichem, ai, egypte], size, right: 60);
+      for (final p in [sichem, ai, egypte]) {
+        final at = view.toScreen(p.place.position, size);
+        expect(at.dx, inInclusiveRange(0, 340), reason: p.place.name);
+      }
+    });
+
     test('un lieu seul n\'est pas grossi à l\'extrême', () {
       expect(MapView.fit([sichem], size).scale, lessThan(300));
     });
@@ -141,7 +149,7 @@ void main() {
       await open(tester);
       final map = find.byType(BibleMap);
       final size = tester.getSize(map);
-      final at = MapView.fit([sichem, ai, egypte], size)
+      final at = MapView.fit([sichem, ai, egypte], size, right: 60)
           .toScreen(egypte.place.position, size);
       await tester.tapAt(tester.getTopLeft(map) + at);
       await tester.pumpAndSettle();
