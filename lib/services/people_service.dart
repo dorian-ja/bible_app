@@ -136,20 +136,20 @@ class PeopleGraph {
       (_siblings[b] ??= []).add(a);
     }
     for (final link in links) {
-      final [a as int, b as int, kind, bLabel as String, aLabel as String, refs as List] =
-          link as List;
-      final linkKind = switch (kind) {
+      final l = link as List;
+      final a = l[0] as int, b = l[1] as int;
+      final kind = switch (l[2]) {
         'f' => LinkKind.family,
         'c' => LinkKind.conflict,
         _ => LinkKind.alliance,
       };
       final passages = [
-        for (final r in refs)
+        for (final r in l[5] as List)
           Passage(kCanonicalBookOrder[(r as List)[0] as int - 1], r[1] as int,
               r[2] as int, r[3] as int),
       ];
-      (_links[a] ??= []).add((b, Relation(linkKind, bLabel, passages)));
-      (_links[b] ??= []).add((a, Relation(linkKind, aLabel, passages)));
+      (_links[a] ??= []).add((b, Relation(kind, l[3] as String, passages)));
+      (_links[b] ??= []).add((a, Relation(kind, l[4] as String, passages)));
     }
   }
 
