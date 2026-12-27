@@ -31,7 +31,7 @@
   {"c": 7, "v": 58, "c2": 7, "v2": 58, "type": "Culture", "text": ["Saul est un nom hébreu. Paul est son nom romain."]},
   {"c": 8, "v": 27, "c2": 8, "v2": 27, "type": "Lieu", "text": ["L'Ethiopie se trouvait en Afrique, au sud de l'Egypte. Un eunuque était un fonctionnaire de la cour, souvent castré."]},
   {"c": 8, "v": 39, "c2": 8, "v2": 40, "type": "Lieu", "text": ["Césarée était un grand port bâti par Hérode le Grand. Le gouverneur romain y résidait."]},
-  {"c": 9, "v": 2, "c2": 9, "v2": 2, "type": "Lieu", "text": ["Damas, capitale de la Syrie, était la grande ville la plus proche au-delà des frontières du pays. Les Juifs s'y réunissaient dans des synagogues."]},
+  {"c": 9, "v": 2, "c2": 9, "v2": 2, "type": "Lieu", "text": ["Damas, aujourd'hui capitale de la Syrie, se trouvait à plus de 200 km au nord-est de Jérusalem. Les Juifs s'y réunissaient dans des synagogues."]},
   {"c": 9, "v": 30, "c2": 9, "v2": 30, "type": "Lieu", "text": ["Tarse, la ville de Saul, était la capitale de la Cilicie, dans la Turquie actuelle."]},
   {"c": 9, "v": 43, "c2": 9, "v2": 43, "type": "Coutume", "text": ["Le travail des peaux d'animaux morts rendait impur."]},
   {"c": 10, "v": 1, "c2": 10, "v2": 8, "type": "Pouvoir", "text": ["Un centenier commandait environ 100 soldats. Une cohorte en comptait environ 600."]},
@@ -77,7 +77,7 @@
   {"c": 19, "v": 24, "c2": 19, "v2": 24, "type": "Objet", "text": ["Des artisans vendaient des statuettes de la déesse et de petits temples d'argent."]},
   {"c": 19, "v": 29, "c2": 19, "v2": 29, "type": "Lieu", "text": ["On a retrouvé le théâtre d'Ephèse. Il pouvait contenir environ 24 000 personnes."]},
   {"c": 19, "v": 31, "c2": 19, "v2": 31, "type": "Pouvoir", "text": ["Les Asiarques étaient des notables de la province romaine d'Asie."]},
-  {"c": 19, "v": 35, "c2": 19, "v2": 35, "type": "Culture", "text": ["L'image « tombée de Jupiter » était peut-être une pierre venue du ciel, une météorite."]},
+  {"c": 19, "v": 35, "c2": 19, "v2": 35, "type": "Culture", "text": ["Le « simulacre tombé du ciel » était une image de la déesse. C'était peut-être une météorite."]},
   {"c": 20, "v": 13, "c2": 20, "v2": 15, "type": "Lieu", "text": ["Assos, Mytilène, Chios et Samos se trouvaient sur la côte d'Asie mineure ou sur les îles voisines."]},
   {"c": 20, "v": 17, "c2": 20, "v2": 17, "type": "Lieu", "text": ["Milet était une grande ville portuaire, au sud d'Ephèse."]},
   {"c": 21, "v": 1, "c2": 21, "v2": 1, "type": "Lieu", "text": ["Cos et Rhodes sont des îles de la mer Egée. Patara était un port de la côte sud de l'Asie mineure."]},
@@ -115,7 +115,7 @@
   {"c": 28, "v": 3, "c2": 28, "v2": 6, "type": "Culture", "text": ["Dans le monde grec, la Justice était une déesse qui punissait les coupables."]},
   {"c": 28, "v": 11, "c2": 28, "v2": 11, "type": "Coutume", "text": ["La navigation reprenait à la fin de l'hiver."]},
   {"c": 28, "v": 12, "c2": 28, "v2": 12, "type": "Lieu", "text": ["Syracuse était la grande ville de l'est de la Sicile."]},
-  {"c": 28, "v": 13, "c2": 28, "v2": 14, "type": "Lieu", "text": ["Rhégium et Pouzzoles étaient des ports d'Italie. Le blé destiné à Rome arrivait à Pouzzoles."]},
+  {"c": 28, "v": 13, "c2": 28, "v2": 14, "type": "Lieu", "text": ["Reggio et Pouzzoles étaient des ports d'Italie. Le blé destiné à Rome arrivait à Pouzzoles."]},
   {"c": 28, "v": 31, "c2": 28, "v2": 31, "type": "Époque", "text": ["Paul est resté deux ans à Rome, vers 60–62 apr. J.-C. Selon la tradition, il a été tué sous Néron, vers 64."]}
  ]
 }

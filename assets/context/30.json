@@ -47,7 +47,7 @@
   {"c": 5, "v": 10, "c2": 5, "v2": 10, "type": "Coutume", "text": ["Les procès se tenaient à la porte de la ville. Des riches achetaient les juges et les témoins."]},
   {"c": 5, "v": 11, "c2": 5, "v2": 11, "type": "Objet", "text": ["Les pauvres bâtissaient en briques de terre. La pierre de taille coûtait très cher."]},
   {"c": 5, "v": 24, "c2": 5, "v2": 24, "type": "Lieu", "text": ["Beaucoup de torrents de la région n'ont de l'eau que pendant la saison des pluies."]},
-  {"c": 5, "v": 26, "c2": 5, "v2": 27, "type": "Culture", "text": ["Ces noms désignent sans doute des dieux liés aux astres."]},
+  {"c": 5, "v": 26, "c2": 5, "v2": 27, "type": "Culture", "text": ["« La tente de votre roi » et « le piédestal de vos idoles » peuvent aussi se lire comme deux noms, Sikkouth et Kiyyoun. Ce sont sans doute des dieux liés aux astres."]},
   {"c": 6, "v": 1, "c2": 6, "v2": 1, "type": "Lieu", "text": ["Sion est la forteresse de Jérusalem. Samarie, capitale du nord, était bâtie sur une colline."]},
   {"c": 6, "v": 2, "c2": 6, "v2": 2, "type": "Lieu", "text": ["Calné et Hamath étaient des villes de Syrie. Gath était une ville philistine."]},
   {"c": 6, "v": 4, "c2": 6, "v2": 4, "type": "Coutume", "text": ["On servait généralement de la viande aux invités distingués. Au quotidien, on se nourrissait de pain, de fruits, de légumes et de produits laitiers."]},

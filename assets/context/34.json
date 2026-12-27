@@ -17,9 +17,9 @@
  "notes": [
   {"c": 1, "v": 1, "c2": 1, "v2": 1, "type": "Lieu", "text": ["Ninive est devenue la capitale de l'empire assyrien peu après 705 av. J.-C. Elle a été détruite en 612. L'emplacement d'Elkosch est inconnu."]},
   {"c": 1, "v": 4, "c2": 1, "v2": 4, "type": "Lieu", "text": ["Basan, le Carmel et le Liban étaient connus pour leur verdure et leurs forêts."]},
-  {"c": 1, "v": 12, "c2": 1, "v2": 12, "type": "Pouvoir", "text": ["En 701 av. J.-C., Sanchérib avait ravagé Juda et exigé un tribut. L'empire assyrien s'est effondré entre 625 et 605."]},
+  {"c": 1, "v": 12, "c2": 1, "v2": 12, "type": "Pouvoir", "text": ["En 701 av. J.-C., le roi d'Assyrie Sanchérib avait ravagé Juda et exigé un tribut. L'empire assyrien s'est effondré entre 625 et 605."]},
   {"c": 2, "v": 4, "c2": 2, "v2": 4, "type": "Pouvoir", "text": ["Les chars de guerre assyriens étaient redoutés."]},
-  {"c": 2, "v": 5, "c2": 2, "v2": 5, "type": "Objet", "text": ["On avançait vers les murs à l'abri d'une protection, contre les projectiles."]},
+  {"c": 2, "v": 5, "c2": 2, "v2": 5, "type": "Objet", "text": ["Le mot traduit par « défense » est obscur. Il désigne peut-être un abri qui protégeait les soldats des projectiles, près des murs."]},
   {"c": 2, "v": 6, "c2": 2, "v2": 6, "type": "Lieu", "text": ["Une rivière traversait Ninive et des barrages retenaient l'eau. Les assaillants l'ont peut-être lâchée contre les murs."]},
   {"c": 2, "v": 7, "c2": 2, "v2": 7, "type": "Coutume", "text": ["Se frapper la poitrine était un signe courant de deuil."]},
   {"c": 2, "v": 11, "c2": 2, "v2": 13, "type": "Culture", "text": ["Les rois d'Assyrie se comparaient à des lions. Leurs palais montrent des scènes de chasse au lion."]},

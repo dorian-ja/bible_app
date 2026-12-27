@@ -5,13 +5,13 @@
    "title": "Cadre historique",
    "text": [
     "Le livre raconte l'installation des Israélites en Canaan, après la mort de Moïse.",
-    "Canaan était surtout formé de petites cités-Etats. Chacune avait son roi, et elles s'alliaient de façon changeante."
+    "Canaan était surtout formé de petites cités-États. Chacune avait son roi, et elles s'alliaient de façon changeante."
    ]
   },
   {
    "title": "Lieux",
    "text": [
-    "Du nord au sud, le pays est divisé en quatre bandes : le plateau à l'est du Jourdain, la vallée du Jourdain et la mer Morte, la région montagneuse centrale, et la plaine côtière.",
+    "Le pays se divise en quatre bandes orientées nord-sud. D'est en ouest : le plateau à l'est du Jourdain, la vallée du Jourdain et la mer Morte, la région montagneuse centrale, et la plaine côtière.",
     "La rive de la mer Morte est le point le plus bas des terres émergées."
    ]
   },
@@ -19,7 +19,7 @@
    "title": "Auteur et date",
    "text": [
     "L'auteur est inconnu. L'expression « jusqu'à ce jour » suggère une rédaction après la mort de Josué.",
-    "Pour les auteurs de ces notes, le livre a pris sa forme au plus tard sous David ou Salomon."
+    "La date est discutée. Pour certains, le livre a pris sa forme au plus tard sous David ou Salomon. Pour de nombreux spécialistes, c'était vers la fin de la royauté ou pendant l'exil à Babylone."
    ]
   }
  ],
@@ -30,9 +30,9 @@
   {"c": 2, "v": 7, "c2": 2, "v2": 7, "type": "Objet", "text": ["Les villes de taille moyenne comme Jéricho possédaient une porte principale composée de deux très grandes portes en bois renforcées de bronze. La porte était fermée la nuit et réouverte le matin."]},
   {"c": 2, "v": 15, "c2": 2, "v2": 15, "type": "Objet", "text": ["La maison de Rahab était construite contre la muraille de la ville."]},
   {"c": 2, "v": 16, "c2": 2, "v2": 16, "type": "Lieu", "text": ["La région montagneuse au centre de Canaan s'élevait abruptement juste à l'ouest de Jéricho."]},
-  {"c": 3, "v": 10, "c2": 3, "v2": 10, "type": "Lieu", "text": ["Les Cananéens et Amoréens étaient des peuples distincts, mais leurs noms désignaient parfois tous les peuples pré-israélites de Canaan. Les Héthiens étaient liés à l'ancien Empire Héthien d'Asie Mineure, qui contrôlait une grande partie de Canaan. Les Jébusiens étaient originaires de la cité-état de Jérusalem, qu'Israël n'a pas entièrement conquise avant l'époque de David."]},
+  {"c": 3, "v": 10, "c2": 3, "v2": 10, "type": "Lieu", "text": ["Les Cananéens et les Amoréens étaient des peuples distincts, mais leurs noms désignaient parfois tous les habitants de Canaan.", "Le lien entre ces Héthiens et l'empire hittite d'Asie Mineure est discuté.", "Les Jébusiens habitaient Jérusalem, prise par Israël au temps de David."]},
   {"c": 3, "v": 15, "c2": 3, "v2": 15, "type": "Lieu", "text": ["Le Jourdain sortait de son lit à cause du ruissellement printanier des pluies et des chutes de neige de l'hiver, en particulier du mont Hermon."]},
-  {"c": 3, "v": 16, "c2": 3, "v2": 16, "type": "Lieu", "text": ["Adam se trouvait à environ 40 kilomètres en amont."]},
+  {"c": 3, "v": 16, "c2": 3, "v2": 16, "type": "Lieu", "text": ["Adam se trouvait à une trentaine de kilomètres en amont."]},
   {"c": 4, "v": 19, "c2": 4, "v2": 20, "type": "Lieu", "text": ["Guilgal est devenu un centre de culte important pour les débuts d'Israël en Canaan. Bien que son emplacement soit incertain, il devait se trouver quelque part juste à l'est ou au nord-est de Jéricho."]},
   {"c": 5, "v": 2, "c2": 5, "v2": 2, "type": "Objet", "text": ["Les couteaux de pierre étaient peut-être un symbole de pureté : la pierre était à l'état naturel."]},
   {"c": 5, "v": 11, "c2": 5, "v2": 11, "type": "Coutume", "text": ["Le peuple mangeait des pains sans levain et du grain rôti, aliment favori de la saison des récoltes."]},
@@ -43,15 +43,14 @@
   {"c": 7, "v": 6, "c2": 7, "v2": 6, "type": "Coutume", "text": ["Les dirigeants d'Israël déchirent leurs vêtements et se couvrent la tête de poussière, des signes publics habituels de chagrin ou de désespoir dans le Proche-Orient ancien."]},
   {"c": 7, "v": 14, "c2": 7, "v2": 14, "type": "Coutume", "text": ["Un clan représentait une unité plus petite au sein d'une tribu ; plus tard, lorsque les lots d'Israël dans le pays ont été distribués, un clan recevait généralement en possession une ville ainsi que les champs, forêts et pâturages environnants."]},
   {"c": 7, "v": 16, "c2": 7, "v2": 18, "type": "Objet", "text": ["La désignation s'est peut-être faite par l'urim et le thummim, un tirage au sort gardé par le grand prêtre. Les questions étaient posées de façon à recevoir un « oui » ou un « non »."]},
-  {"c": 7, "v": 21, "c2": 7, "v2": 21, "type": "Objet", "text": ["Ce manteau de Babylone montre que le commerce à longue distance était courant.", "L'argent se présentait en morceaux ou en lingots. La monnaie n'a été inventée qu'au 6e siècle av. J.-C."]},
-  {"c": 7, "v": 25, "c2": 7, "v2": 25, "type": "Coutume", "text": ["La lapidation était un des moyens d'exécutions prescrits."]},
+  {"c": 7, "v": 21, "c2": 7, "v2": 21, "type": "Objet", "text": ["Schinear désigne la Babylonie : ce manteau montre que le commerce à longue distance existait.", "L'argent se présentait en morceaux ou en lingots. Les premières pièces de monnaie datent du VIIe siècle av. J.-C."]},
+  {"c": 7, "v": 25, "c2": 7, "v2": 25, "type": "Coutume", "text": ["La lapidation était l'un des modes d'exécution prévus par la loi."]},
   {"c": 8, "v": 17, "c2": 8, "v2": 17, "type": "Pouvoir", "text": ["Une grande partie du gain d'un guerrier venait de sa part du butin."]},
   {"c": 8, "v": 28, "c2": 8, "v2": 28, "type": "Lieu", "text": ["Aï signifie « ruine ». Le nom que la ville portait avant sa destruction est inconnu."]},
-  {"c": 8, "v": 30, "c2": 8, "v2": 31, "type": "Lieu", "text": ["Des archéologues ont trouvé sur le mont Ebal un autel en pierres brutes, sans inscription."]},
+  {"c": 8, "v": 30, "c2": 8, "v2": 31, "type": "Lieu", "text": ["Sur le mont Ebal, des archéologues ont dégagé une grande construction en pierres brutes, sans inscription. Certains y voient un autel, d'autres un autre type de bâtiment."]},
   {"c": 8, "v": 32, "c2": 8, "v2": 32, "type": "Coutume", "text": ["Afficher des lois en public existait ailleurs. L'exemple le plus connu est le code de Hammurabi, roi de Babylone."]},
   {"c": 8, "v": 33, "c2": 8, "v2": 33, "type": "Lieu", "text": ["La ville de Sichem, située entre le mont Garizim au sud et le mont Ebal au nord, contrôlait le passage entre les deux monts."]},
-  {"c": 9, "v": 1, "c2": 9, "v2": 1, "type": "Lieu", "text": ["La région fertile située dans la vallée entre les montagnes de Juda et la côte sud était connue sous le nom de contreforts de l'ouest."]},
-  {"c": 9, "v": 1, "c2": 9, "v2": 27, "type": "Culture", "text": ["D'autres anciens récits du Proche-Orient ne mentionnent que les triomphes d'un chef ; l'auteur ici a toutefois aussi consigné les erreurs de Josué et des anciens d'Israël."]},
+  {"c": 9, "v": 1, "c2": 9, "v2": 1, "type": "Lieu", "text": ["« La vallée » désigne ici les collines basses et fertiles situées entre la montagne de Juda et la plaine côtière."]},
   {"c": 9, "v": 3, "c2": 9, "v2": 3, "type": "Lieu", "text": ["La ville de Gabaon se trouvait sur le plateau juste au nord de Jérusalem, à moins de vingt-cinq kilomètres du camp d'Israël à Guilgal."]},
   {"c": 9, "v": 7, "c2": 9, "v2": 8, "type": "Lieu", "text": ["Les Héviens ne sont connus que par la Bible."]},
   {"c": 9, "v": 15, "c2": 9, "v2": 15, "type": "Pouvoir", "text": ["Pour conclure une alliance, on coupait des animaux en deux et les deux parties marchaient entre les moitiés. Les alliances étaient aussi écrites, parfois gravées dans la pierre et exposées en public."]},
@@ -68,16 +67,16 @@
   {"c": 11, "v": 1, "c2": 11, "v2": 3, "type": "Lieu", "text": ["Hatsor se situait le long de la route commerciale du pays, et était de loin la plus grande et la plus importante ville de l'arrière-pays de Canaan."]},
   {"c": 11, "v": 4, "c2": 11, "v2": 4, "type": "Objet", "text": ["Dans le Proche-Orient ancien, à cette époque, les chevaux ne tiraient que des chars ; la cavalerie et les archers à cheval n'ont fait leur apparition que bien des siècles plus tard.", "Armes lourdes de bataille, les chars dominaient facilement les fantassins."]},
   {"c": 11, "v": 5, "c2": 11, "v2": 5, "type": "Lieu", "text": ["L'emplacement de Mérom est incertain. Il se trouvait probablement en Haute-Galilée, à quelques kilomètres à l'ouest de Hatsor."]},
-  {"c": 11, "v": 11, "c2": 11, "v2": 11, "type": "Lieu", "text": ["Des fouilles archéologiques confirment que la ville de Hatsor a été détruite par le feu, la même époque."]},
+  {"c": 11, "v": 11, "c2": 11, "v2": 11, "type": "Lieu", "text": ["Des fouilles ont montré que Hatsor a été détruite par un grand incendie. La date, souvent placée au XIIIe siècle av. J.-C., et les auteurs de cette destruction sont discutés."]},
   {"c": 11, "v": 13, "c2": 11, "v2": 13, "type": "Lieu", "text": ["Dans le Proche-Orient ancien, il était courant de reconstruire les villes sur les mêmes sites après leur destruction.", "De nombreuses villes ont ainsi été reconstruites plusieurs fois, gagnant lentement en hauteur à mesure que des débris s'accumulaient après chaque destruction."]},
-  {"c": 12, "v": 1, "c2": 12, "v2": 1, "type": "Lieu", "text": ["Le mont de l'Hermon se trouve à quarante kilomètres au nord-est de la mer de Galilée."]},
+  {"c": 12, "v": 1, "c2": 12, "v2": 1, "type": "Lieu", "text": ["Le mont Hermon se trouve à une soixantaine de kilomètres au nord-est de la mer de Galilée."]},
   {"c": 12, "v": 4, "c2": 12, "v2": 4, "type": "Lieu", "text": ["Les Rephaïm étaient un peuple qui vivait des deux côtés du Jourdain.", "Les rois importants avaient souvent des palais dans plusieurs villes."]},
-  {"c": 13, "v": 2, "c2": 13, "v2": 2, "type": "Lieu", "text": ["Les Philistins faisaient partie des groupes parmi les peuples de la mer ayant migré de la région égéenne, quelques décennies après l'entrée d'Israël en Canaan.", "Les Philistins venaient de Caphtor, probablement la Crète."]},
+  {"c": 13, "v": 2, "c2": 13, "v2": 2, "type": "Lieu", "text": ["Les Philistins faisaient partie des peuples de la mer, venus de la région égéenne. Ils se sont installés sur la côte vers 1200 av. J.-C.", "Selon la Bible, ils venaient de Caphtor, probablement la Crète."]},
   {"c": 13, "v": 3, "c2": 13, "v2": 3, "type": "Lieu", "text": ["Le Schichor marquait sans doute la frontière entre Canaan et l'Egypte.", "Les Philistins avaient cinq villes principales : Gaza, Asdod et Askalon sur la côte, Gath et Ekron à l'intérieur des terres."]},
   {"c": 13, "v": 4, "c2": 13, "v2": 6, "type": "Lieu", "text": ["Les Sidoniens vivaient au nord, le long de la côte, du nord du mont Carmel jusqu'au-dessus de Guebal (Byblos).", "Sidon était la principale ville phénicienne lorsque Israël est entré en Canaan."]},
   {"c": 15, "v": 2, "c2": 15, "v2": 4, "type": "Lieu", "text": ["La frontière sud de Juda s'étendait jusqu'au cœur du désert du Néguev, qui comprenait peu, voire aucune population sédentaire durant toute la période de l'Ancien Testament."]},
   {"c": 15, "v": 8, "c2": 15, "v2": 8, "type": "Lieu", "text": ["La vallée de Ben-Hinnom délimitait la frontière nord de Juda. Jérusalem se situait sur une crête s'élevant vers le nord depuis le fond de cette vallée, dans le territoire de la tribu de Benjamin."]},
-  {"c": 15, "v": 9, "c2": 15, "v2": 9, "type": "Lieu", "text": ["Ce nom rappelle peut-être le pharaon Mérenptah. Un papyrus égyptien mentionne des « puits de Mérenptah » dans les montagnes de Canaan."]},
+  {"c": 15, "v": 9, "c2": 15, "v2": 9, "type": "Lieu", "text": ["Le nom Nephthoach rappelle peut-être le pharaon Mérenptah. Un papyrus égyptien mentionne des « puits de Mérenptah » dans les montagnes de Canaan."]},
   {"c": 15, "v": 18, "c2": 15, "v2": 19, "type": "Lieu", "text": ["Néguev signifie « terre aride ». Les sources y étaient très précieuses."]},
   {"c": 15, "v": 20, "c2": 15, "v2": 63, "type": "Lieu", "text": ["Il n'est pas possible d'identifier avec certitude tous ces lieux."]},
   {"c": 15, "v": 33, "c2": 15, "v2": 33, "type": "Lieu", "text": ["Du point de vue des habitants de la région montagneuse de Judée, les collines basses situées entre eux et la plaine côtière étaient les contreforts occidentaux."]},
@@ -96,11 +95,11 @@
   {"c": 19, "v": 17, "c2": 19, "v2": 23, "type": "Lieu", "text": ["La terre attribuée à la tribu d'Issacar comprenait une bonne part de la vallée fertile de Jizreel. À l'époque de l'Ancien Testament, cette vallée était en grande partie un marécage entouré de villes prospères et importantes."]},
   {"c": 19, "v": 24, "c2": 19, "v2": 31, "type": "Lieu", "text": ["Le territoire d'Aser comprenait la plaine d'Acre, sur la côte, et l'ouest de la Galilée. Au nord se trouvaient les villes phéniciennes de Tyr et de Sidon."]},
   {"c": 19, "v": 32, "c2": 19, "v2": 39, "type": "Lieu", "text": ["La tribu de Nephthali occupait l'est de la Galilée et surplombait la mer de Galilée. Comme une branche de la route commerciale internationale allant de l'Egypte à la Mésopotamie traversait le territoire de Nephthali, cette tribu jouissait de périodes de prospérité lors des règnes de puissants rois d'Israël."]},
-  {"c": 19, "v": 43, "c2": 19, "v2": 43, "type": "Lieu", "text": ["Environ cinquante ans après l'entrée d'Israël en Canaan sous Josué, les Philistins se sont installés sur la plaine côtière sud et ont occupé les villes de Thimna et Ekron. Les Philistins faisaient partie des peuples de la mer ayant certainement été chassés du continent grec et des îles grecques par une invasion du nord."]},
+  {"c": 19, "v": 43, "c2": 19, "v2": 43, "type": "Lieu", "text": ["Les Philistins se sont installés dans la plaine côtière du sud vers 1200 av. J.-C. et ont occupé Thimna et Ekron. Ils faisaient partie des peuples de la mer, venus de la région égéenne. Les causes de leur départ sont discutées."]},
   {"c": 19, "v": 47, "c2": 19, "v2": 47, "type": "Lieu", "text": ["À cause des Philistins, un groupe de Danites est parti s'installer au nord, à Léschem, rebaptisée Dan."]},
   {"c": 20, "v": 3, "c2": 20, "v2": 3, "type": "Coutume", "text": ["Les proches de la victime d'un meurtre ou d'un homicide involontaire avaient la responsabilité de venger sa mort. Si le vengeur (en hébreu go'el) retrouvait le meurtrier en dehors d'une ville de refuge, il pouvait le tuer sans punition."]},
   {"c": 20, "v": 7, "c2": 20, "v2": 9, "type": "Lieu", "text": ["Depuis n'importe quel point dans le pays, l'une de ces six villes lévitiques notoires se trouvait à moins de deux jours de voyage."]},
-  {"c": 21, "v": 9, "c2": 21, "v2": 42, "type": "Lieu", "text": ["Il y avait un total de quarante-huit villes lévitiques.", "Six des villes lévitiques étaient aussi des villes refuge."]},
+  {"c": 21, "v": 9, "c2": 21, "v2": 42, "type": "Lieu", "text": ["Il y avait quarante-huit villes lévitiques.", "Six d'entre elles étaient aussi des villes de refuge."]},
   {"c": 22, "v": 23, "c2": 22, "v2": 23, "type": "Coutume", "text": ["À cette époque, le culte d'Israël se déroulait essentiellement au tabernacle à Silo."]},
   {"c": 24, "v": 1, "c2": 24, "v2": 27, "type": "Pouvoir", "text": ["Tant par sa forme que par son contenu, cette alliance s'apparente à un traité suzerain-vassal de l'ancien Proche-Orient."]},
   {"c": 24, "v": 3, "c2": 24, "v2": 3, "type": "Lieu", "text": ["Abraham vivait à Charan en Mésopotamie, de l'autre côté de l'Euphrate, avec son père Térach."]},

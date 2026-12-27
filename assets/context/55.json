@@ -19,7 +19,7 @@
   {"c": 4, "v": 10, "c2": 4, "v2": 10, "type": "Lieu", "text": ["La Dalmatie se trouvait au nord-ouest de la Grèce."]},
   {"c": 4, "v": 13, "c2": 4, "v2": 13, "type": "Lieu", "text": ["Troas était une ville portuaire, au nord d'Ephèse."]},
   {"c": 4, "v": 16, "c2": 4, "v2": 16, "type": "Pouvoir", "text": ["Un procès romain se faisait en deux temps : une première audience, puis le procès lui-même."]},
-  {"c": 4, "v": 20, "c2": 4, "v2": 20, "type": "Pouvoir", "text": ["On a retrouvé à Corinthe une inscription au nom d'un Eraste, trésorier de la ville. C'est peut-être le même homme."]},
+  {"c": 4, "v": 20, "c2": 4, "v2": 20, "type": "Pouvoir", "text": ["On a retrouvé à Corinthe une inscription au nom d'un Eraste, magistrat de la ville. On ne sait pas s'il s'agit du même homme."]},
   {"c": 4, "v": 21, "c2": 4, "v2": 21, "type": "Coutume", "text": ["De novembre à mars, l'hiver interrompait les voyages en mer."]}
  ]
 }

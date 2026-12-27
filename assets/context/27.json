@@ -11,7 +11,7 @@
   {
    "title": "Auteur et date",
    "text": [
-    "La date est très débattue. Certains pensent que Daniel a écrit le livre à la fin des années 500 av. J.-C. D'autres le datent d'environ 164 av. J.-C., car il décrit avec précision des faits de cette époque.",
+    "La date est très débattue. Certains pensent que Daniel a écrit le livre vers 530 av. J.-C. D'autres le datent d'environ 164 av. J.-C., car il décrit avec précision des faits de cette époque.",
     "Le livre est écrit en deux langues : l'hébreu et l'araméen (chapitres 2 à 7)."
    ]
   }
@@ -33,7 +33,7 @@
   {"c": 3, "v": 2, "c2": 3, "v2": 2, "type": "Pouvoir", "text": ["Les différentes classes de personnes répertoriées ici étaient toutes des fonctionnaires."]},
   {"c": 3, "v": 7, "c2": 3, "v2": 7, "type": "Coutume", "text": ["En Babylonie, se prosterner devant la statue d'un dieu était une pratique normale."]},
   {"c": 4, "v": 30, "c2": 4, "v2": 30, "type": "Objet", "text": ["Babylone avait de grandes murailles et des portes couvertes de briques bleues, décorées de lions et de dragons."]},
-  {"c": 5, "v": 1, "c2": 5, "v2": 1, "type": "Pouvoir", "text": ["Belschatsar était le fils de Nabonide, dernier roi de Babylone. Il gouvernait la ville à la place de son père, installé en Arabie. « Père » peut vouloir dire « ancêtre » ou « prédécesseur »."]},
+  {"c": 5, "v": 1, "c2": 5, "v2": 2, "type": "Pouvoir", "text": ["Belschatsar était le fils de Nabonide, dernier roi de Babylone. Il gouvernait la ville à la place de son père, installé en Arabie. « Père » peut vouloir dire « ancêtre » ou « prédécesseur »."]},
   {"c": 5, "v": 2, "c2": 5, "v2": 4, "type": "Culture", "text": ["Les historiens grecs Hérodote et Xénophon racontent aussi que l'on faisait la fête la nuit où Babylone a été prise."]},
   {"c": 5, "v": 25, "c2": 5, "v2": 28, "type": "Mesure", "text": ["En araméen, ces mots sont aussi des noms de poids utilisés sur une balance : la mine, le sicle et la demi-mine."]},
   {"c": 5, "v": 31, "c2": 5, "v2": 31, "type": "Pouvoir", "text": ["Darius le Mède n'est pas connu par d'autres sources. C'était peut-être un gouverneur nommé par Cyrus, ou un autre nom de Cyrus."]},

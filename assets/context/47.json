@@ -20,9 +20,9 @@
   {"c": 2, "v": 14, "c2": 2, "v2": 14, "type": "Coutume", "text": ["Après une victoire, un général romain défilait en triomphe avec ses prisonniers."]},
   {"c": 2, "v": 15, "c2": 2, "v2": 16, "type": "Coutume", "text": ["On répandait de l'encens tout le long du défilé. Pour les prisonniers menés à la mort, cette odeur était un mauvais signe."]},
   {"c": 6, "v": 15, "c2": 6, "v2": 15, "type": "Culture", "text": ["Bélial est un nom donné à Satan dans des textes juifs."]},
-  {"c": 8, "v": 1, "c2": 9, "v2": 15, "type": "Époque", "text": ["Cette collecte était destinée aux chrétiens pauvres de Jérusalem."]},
-  {"c": 11, "v": 23, "c2": 11, "v2": 24, "type": "Coutume", "text": ["La loi de Moïse limitait cette peine à quarante coups."]},
-  {"c": 11, "v": 32, "c2": 11, "v2": 33, "type": "Pouvoir", "text": ["Arétas IV était roi des Nabatéens. Il a gouverné Damas à partir de 37 apr. J.-C. et il est mort en 39 ou 40."]},
+  {"c": 8, "v": 1, "c2": 9, "v2": 15, "type": "Époque", "text": ["Paul organisait une collecte dans plusieurs églises, pour les chrétiens pauvres de Jérusalem."]},
+  {"c": 11, "v": 23, "c2": 11, "v2": 24, "type": "Coutume", "text": ["La loi de Moïse limitait la peine du fouet à quarante coups. On s'arrêtait à trente-neuf pour ne pas dépasser ce nombre par erreur."]},
+  {"c": 11, "v": 32, "c2": 11, "v2": 33, "type": "Pouvoir", "text": ["Arétas IV était roi des Nabatéens, un peuple d'Arabie. Il a peut-être contrôlé Damas à partir de 37 apr. J.-C. Il est mort en 39 ou 40."]},
   {"c": 13, "v": 12, "c2": 13, "v2": 13, "type": "Coutume", "text": ["Le baiser était une façon courante de se saluer."]}
  ]
 }

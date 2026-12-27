@@ -15,13 +15,13 @@
   }
  ],
  "notes": [
-  {"c": 1, "v": 1, "c2": 1, "v2": 1, "type": "Lieu", "text": ["Le Pont, la Galatie, la Cappadoce, l'Asie et la Bithynie étaient des provinces romaines, dans la Turquie actuelle."]},
+  {"c": 1, "v": 1, "c2": 1, "v2": 1, "type": "Lieu", "text": ["Le Pont, la Galatie, la Cappadoce, l'Asie et la Bithynie étaient des régions de l'empire romain, dans la Turquie actuelle."]},
   {"c": 1, "v": 13, "c2": 1, "v2": 13, "type": "Objet", "text": ["Avant de travailler ou de courir, un homme relevait sa longue tunique et la glissait dans sa ceinture."]},
   {"c": 1, "v": 18, "c2": 1, "v2": 18, "type": "Coutume", "text": ["Une rançon libérait un prisonnier ou un esclave."]},
   {"c": 2, "v": 13, "c2": 2, "v2": 13, "type": "Pouvoir", "text": ["Le « roi » est ici l'empereur romain."]},
   {"c": 2, "v": 18, "c2": 2, "v2": 18, "type": "Pouvoir", "text": ["Les esclaves n'avaient aucun droit. Certains avaient des postes importants, mais la plupart étaient durement traités."]},
   {"c": 3, "v": 7, "c2": 3, "v2": 7, "type": "Coutume", "text": ["Dans cette société, les femmes avaient moins de droits que les hommes."]},
-  {"c": 5, "v": 12, "c2": 5, "v2": 12, "type": "Coutume", "text": ["Silvain a sans doute écrit la lettre sous la dictée de Pierre."]},
+  {"c": 5, "v": 12, "c2": 5, "v2": 12, "type": "Coutume", "text": ["Silvain a peut-être écrit la lettre sous la dictée. Il a peut-être aussi été chargé de la porter."]},
   {"c": 5, "v": 13, "c2": 5, "v2": 13, "type": "Lieu", "text": ["« Babylone » désigne probablement Rome. Babylone avait été la capitale d'un grand empire et avait détruit Jérusalem."]}
  ]
 }
