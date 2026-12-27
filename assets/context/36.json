@@ -1,0 +1,30 @@
+{
+ "book": "Sophonie",
+ "intro": [
+  {
+   "title": "Cadre historique",
+   "text": [
+    "Sophonie parle à Jérusalem sous le roi Josias (640–609 av. J.-C.), sans doute avant ses réformes religieuses de 622. L'empire assyrien commence à s'affaiblir."
+   ]
+  },
+  {
+   "title": "Auteur",
+   "text": [
+    "Sophonie était peut-être un descendant du roi Ezéchias."
+   ]
+  }
+ ],
+ "notes": [
+  {"c": 1, "v": 1, "c2": 1, "v2": 1, "type": "Époque", "text": ["Josias a régné de 640 à 609 av. J.-C. L'Ezéchias cité ici est probablement l'ancien roi de Juda."]},
+  {"c": 1, "v": 5, "c2": 1, "v2": 5, "type": "Culture", "text": ["L'armée des cieux désigne le soleil, la lune et les étoiles, que beaucoup adoraient. En hébreu, « leur roi » peut aussi se lire Malcom, le nom du dieu des Ammonites."]},
+  {"c": 1, "v": 10, "c2": 1, "v2": 10, "type": "Lieu", "text": ["La porte des poissons se trouvait au nord de Jérusalem, le côté le plus facile à attaquer."]},
+  {"c": 2, "v": 2, "c2": 2, "v2": 2, "type": "Objet", "text": ["On lançait le blé battu en l'air : le vent emportait la paille et le grain retombait."]},
+  {"c": 2, "v": 4, "c2": 2, "v2": 4, "type": "Lieu", "text": ["Gaza, Askalon, Asdod et Ekron étaient quatre grandes villes philistines."]},
+  {"c": 2, "v": 5, "c2": 2, "v2": 5, "type": "Lieu", "text": ["Les Kéréthiens sont liés aux Philistins, venus probablement de Crète."]},
+  {"c": 2, "v": 8, "c2": 2, "v2": 8, "type": "Lieu", "text": ["Moab et Ammon étaient deux peuples voisins, à l'est du Jourdain et de la mer Morte."]},
+  {"c": 2, "v": 9, "c2": 2, "v2": 9, "type": "Lieu", "text": ["Le sol salé des bords de la mer Morte est stérile."]},
+  {"c": 2, "v": 12, "c2": 2, "v2": 12, "type": "Pouvoir", "text": ["Des rois éthiopiens avaient gouverné l'Egypte."]},
+  {"c": 2, "v": 13, "c2": 2, "v2": 13, "type": "Époque", "text": ["Ninive, capitale de l'Assyrie, a été détruite en 612 av. J.-C."]},
+  {"c": 3, "v": 10, "c2": 3, "v2": 10, "type": "Lieu", "text": ["Les fleuves de l'Ethiopie sont les sources lointaines du Nil. Elles représentaient le bout du monde."]}
+ ]
+}

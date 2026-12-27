@@ -7,9 +7,13 @@ import 'package:google_fonts/google_fonts.dart';
 import 'package:share_plus/share_plus.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import '../database/database.dart';
+import '../services/context_service.dart';
 import '../services/database_service.dart';
 import '../services/tts_service.dart';
 import '../utils/note_colors.dart';
+import '../widgets/context_button.dart';
+import '../widgets/context_sheet.dart';
+import '../widgets/fitted_dropdown.dart';
 import '../widgets/note_color_picker.dart';
 import '../widgets/share_verse_image_dialog.dart';
 import '../main.dart' show themeService;
@@ -58,6 +62,9 @@ class _LecturePageState extends State<LecturePage>
   String? selectedBook;
   String? selectedChapter;
 
+  /// Contexte du dernier livre chargé (peut précéder [selectedBook]).
+  BookContext? _bookContext;
+
   bool _isLoading = true;
   double _contentOpacity = 1.0;
   bool _isFirstChapterEmission = false;
@@ -101,7 +108,8 @@ class _LecturePageState extends State<LecturePage>
   void _onTtsChanged() {
     if (mounted) {
       setState(() {});
-      _scrollToCurrentVerse();
+      // À l'arrêt, ne pas détourner le défilement vers un verset demandé.
+      if (_tts.isPlaying) _scrollToCurrentVerse();
     }
   }
 
@@ -119,6 +127,13 @@ class _LecturePageState extends State<LecturePage>
   @override
   void didUpdateWidget(covariant LecturePage oldWidget) {
     super.didUpdateWidget(oldWidget);
+    // Une demande déjà suivie ne doit pas ramener en arrière.
+    if (widget.initialBook == null ||
+        (widget.initialBook == oldWidget.initialBook &&
+            widget.initialChapter == oldWidget.initialChapter &&
+            widget.initialVerse == oldWidget.initialVerse)) {
+      return;
+    }
     if ((widget.initialBook != null && widget.initialBook != selectedBook) ||
         (widget.initialChapter != null &&
             widget.initialChapter != selectedChapter)) {
@@ -131,6 +146,16 @@ class _LecturePageState extends State<LecturePage>
         if (!mounted) return;
         await _loadDataForSelection();
         if (mounted) widget.onRedirectionConsumed?.call();
+      });
+    } else {
+      // Chapitre déjà affiché : il suffit d'aller au verset.
+      final verse = widget.initialVerse;
+      WidgetsBinding.instance.addPostFrameCallback((_) {
+        if (!mounted) return;
+        if (verse != null) {
+          _chapterVerses.isEmpty ? _targetVerse = verse : _scrollToVerse(verse);
+        }
+        widget.onRedirectionConsumed?.call();
       });
     }
   }
@@ -526,6 +551,10 @@ class _LecturePageState extends State<LecturePage>
 
   Widget _buildVerseRow(BuildContext context, Verse verse, int index,
       bool isActive, Color? textColor) {
+    final bookContext =
+        _bookContext?.book == verse.book ? _bookContext : null;
+    final hasContext = bookContext != null &&
+        bookContext.notesForVerse(verse.chapter, verse.verse).isNotEmpty;
     return Row(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
@@ -569,6 +598,11 @@ class _LecturePageState extends State<LecturePage>
             switch (action) {
               case _VerseAction.note:
                 _showNoteDialog(verse);
+              case _VerseAction.context:
+                showContextSheet(context,
+                    data: bookContext!,
+                    chapter: verse.chapter,
+                    verse: verse.verse);
               case _VerseAction.favorite:
                 HapticFeedback.lightImpact();
                 DatabaseService.toggleFavorite(verse);
@@ -648,6 +682,15 @@ class _LecturePageState extends State<LecturePage>
                 contentPadding: EdgeInsets.zero,
               ),
             ),
+            if (hasContext)
+              const PopupMenuItem(
+                value: _VerseAction.context,
+                child: ListTile(
+                  leading: Icon(Icons.public),
+                  title: Text('Contexte'),
+                  contentPadding: EdgeInsets.zero,
+                ),
+              ),
           ],
         ),
         if (verse.isFavorite)
@@ -971,16 +1014,9 @@ class _LecturePageState extends State<LecturePage>
               child: Row(
                 children: [
                   Expanded(
-                    child: DropdownButton<String>(
-                      // Défense : pendant la transition (didUpdateWidget vient
-                      // d'installer un nouveau livre mais _books pas encore mis
-                      // à jour), évite l'assertion "value not in items".
-                      value: _books.contains(selectedBook) ? selectedBook : null,
-                      isExpanded: true,
-                      items: _books
-                          .map((b) =>
-                              DropdownMenuItem(value: b, child: Text(b)))
-                          .toList(),
+                    child: FittedDropdown(
+                      value: selectedBook,
+                      items: _books,
                       onChanged: (v) {
                         if (v != null) {
                           FocusScope.of(context).unfocus();
@@ -993,19 +1029,10 @@ class _LecturePageState extends State<LecturePage>
                   ),
                   const SizedBox(width: 16),
                   Expanded(
-                    child: DropdownButton<String>(
-                      // Défense : selectedChapter peut être pour le nouveau
-                      // livre alors que _chapters contient encore ceux de
-                      // l'ancien (rebuild entre didUpdateWidget et fin du
-                      // chargement async).
-                      value: _chapters.contains(selectedChapter)
-                          ? selectedChapter
-                          : null,
-                      isExpanded: true,
-                      items: _chapters
-                          .map((ch) => DropdownMenuItem(
-                              value: ch, child: Text('Ch. $ch')))
-                          .toList(),
+                    child: FittedDropdown(
+                      value: selectedChapter,
+                      items: _chapters,
+                      label: (ch) => 'Ch. $ch',
                       onChanged: (v) {
                         if (v != null) {
                           FocusScope.of(context).unfocus();
@@ -1017,6 +1044,11 @@ class _LecturePageState extends State<LecturePage>
                         }
                       },
                     ),
+                  ),
+                  ContextButton(
+                    book: selectedBook,
+                    chapter: int.tryParse(selectedChapter ?? ''),
+                    onLoaded: (data) => setState(() => _bookContext = data),
                   ),
                 ],
               ),
@@ -1086,6 +1118,7 @@ enum _VerseAction {
   shareImage,
   concordance,
   linkPrayer,
+  context,
 }
 
 // ── Widget barre de lecture audio ──────────────────────────────────────────

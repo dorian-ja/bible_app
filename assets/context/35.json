@@ -1,0 +1,23 @@
+{
+ "book": "Habacuc",
+ "intro": [
+  {
+   "title": "Cadre historique",
+   "text": [
+    "L'empire assyrien s'effondre et Babylone prend sa place, à la fin du VIIe siècle av. J.-C. Juda est menacé."
+   ]
+  },
+  {
+   "title": "Auteur et date",
+   "text": [
+    "On ne sait presque rien d'Habacuc. Le livre se situe probablement entre 645 et 605 av. J.-C., souvent sous le roi Jojakim (609–598)."
+   ]
+  }
+ ],
+ "notes": [
+  {"c": 1, "v": 5, "c2": 1, "v2": 11, "type": "Pouvoir", "text": ["Les Chaldéens sont les Babyloniens. Leur puissance grandit à la fin des années 600 av. J.-C."]},
+  {"c": 1, "v": 9, "c2": 1, "v2": 9, "type": "Époque", "text": ["Les Babyloniens ont déporté des habitants de Juda entre 605 et 586 av. J.-C."]},
+  {"c": 1, "v": 10, "c2": 1, "v2": 10, "type": "Pouvoir", "text": ["Pour prendre une ville, on construisait des rampes de terre contre ses murs."]},
+  {"c": 3, "v": 3, "c2": 3, "v2": 3, "type": "Lieu", "text": ["Théman était une ville ou une région d'Edom. Paran est la région désertique du Sinaï, au sud."]}
+ ]
+}

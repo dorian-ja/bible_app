@@ -244,8 +244,17 @@ class TtsService extends ChangeNotifier {
     }
   }
 
+  bool _disposed = false;
+
+  /// L'arrêt demandé en quittant la page se termine après sa fermeture.
+  @override
+  void notifyListeners() {
+    if (!_disposed) super.notifyListeners();
+  }
+
   @override
   void dispose() {
+    _disposed = true;
     _tts.stop();
     super.dispose();
   }

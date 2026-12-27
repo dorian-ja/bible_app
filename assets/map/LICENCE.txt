@@ -1,0 +1,10 @@
+Carte de MyOwnBible
+
+places.json : adapté de Bible Geocoding Data, © OpenBible.info,
+https://github.com/openbibleinfo/Bible-Geocoding-Data
+Licence : CC BY 4.0, https://creativecommons.org/licenses/by/4.0
+Modifications pour MyOwnBible : lieux sélectionnés, noms repris du texte de
+l'appli, un seul emplacement gardé par lieu, trois niveaux de certitude.
+
+base.json : côtes, lacs et fleuves actuels, adaptés de Natural Earth
+(domaine public), https://www.naturalearthdata.com

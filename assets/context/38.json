@@ -1,0 +1,63 @@
+{
+ "book": "Zacharie",
+ "intro": [
+  {
+   "title": "Cadre historique",
+   "text": [
+    "Zacharie parle à Jérusalem en même temps qu'Aggée, à partir de 520 av. J.-C. Les Juifs revenus d'exil rebâtissent le Temple, sous la domination perse."
+   ]
+  },
+  {
+   "title": "Auteur et date",
+   "text": [
+    "Zacharie était sans doute prêtre et prophète. Les chapitres 1 à 8 datent d'environ 520 à 515 av. J.-C. Les chapitres 9 à 14 semblent plus tardifs. Certains les attribuent à d'autres auteurs."
+   ]
+  }
+ ],
+ "notes": [
+  {"c": 1, "v": 1, "c2": 1, "v2": 1, "type": "Époque", "text": ["La deuxième année de Darius Ier est 520 av. J.-C."]},
+  {"c": 1, "v": 8, "c2": 1, "v2": 8, "type": "Lieu", "text": ["Les myrtes poussaient peut-être dans la vallée du Cédron, près de Jérusalem."]},
+  {"c": 1, "v": 18, "c2": 1, "v2": 19, "type": "Culture", "text": ["Les cornes représentent la puissance des peuples."]},
+  {"c": 2, "v": 6, "c2": 2, "v2": 6, "type": "Lieu", "text": ["Babylone est à l'est, mais la route passait par le nord. C'est pourquoi on l'appelle le « pays du septentrion »."]},
+  {"c": 3, "v": 1, "c2": 3, "v2": 1, "type": "Pouvoir", "text": ["Josué était le grand prêtre au retour de l'exil. Zorobabel était le gouverneur."]},
+  {"c": 4, "v": 7, "c2": 4, "v2": 7, "type": "Objet", "text": ["La pierre principale marquait la fin d'une construction."]},
+  {"c": 4, "v": 10, "c2": 4, "v2": 10, "type": "Objet", "text": ["Le mot traduit par « niveau » désigne sans doute un fil à plomb : une corde avec un poids au bout. Il servait à vérifier qu'un mur était bien droit."]},
+  {"c": 4, "v": 14, "c2": 4, "v2": 14, "type": "Coutume", "text": ["On versait de l'huile sur la tête des prêtres et des rois à leur entrée en fonction."]},
+  {"c": 5, "v": 1, "c2": 5, "v2": 1, "type": "Objet", "text": ["Un livre était un rouleau de cuir ou de papyrus."]},
+  {"c": 5, "v": 6, "c2": 5, "v2": 6, "type": "Mesure", "text": ["L'épha servait à mesurer le grain. Il contenait environ 20 litres."]},
+  {"c": 5, "v": 11, "c2": 5, "v2": 11, "type": "Lieu", "text": ["Schinear est un ancien nom de la Babylonie."]},
+  {"c": 6, "v": 1, "c2": 6, "v2": 1, "type": "Objet", "text": ["Ces montagnes rappellent peut-être les deux colonnes de bronze qui se dressaient à l'entrée du Temple de Salomon."]},
+  {"c": 6, "v": 10, "c2": 6, "v2": 10, "type": "Pouvoir", "text": ["Ces hommes apportaient sans doute les dons des Juifs restés à Babylone pour le Temple."]},
+  {"c": 7, "v": 1, "c2": 7, "v2": 1, "type": "Époque", "text": ["La quatrième année de Darius est 518 av. J.-C. Le Temple était en construction."]},
+  {"c": 7, "v": 5, "c2": 7, "v2": 5, "type": "Coutume", "text": ["Ces jeûnes rappelaient la destruction du Temple et sans doute l'assassinat du gouverneur Guedalia."]},
+  {"c": 7, "v": 10, "c2": 7, "v2": 10, "type": "Coutume", "text": ["La veuve, l'orphelin et l'étranger avaient peu de moyens de se défendre en justice."]},
+  {"c": 8, "v": 9, "c2": 8, "v2": 9, "type": "Époque", "text": ["Les fondations du Temple avaient été posées en 536 av. J.-C."]},
+  {"c": 8, "v": 16, "c2": 8, "v2": 16, "type": "Coutume", "text": ["Les procès se tenaient aux portes de la ville."]},
+  {"c": 8, "v": 19, "c2": 8, "v2": 19, "type": "Coutume", "text": ["Ces quatre jeûnes rappelaient les étapes de la chute de Jérusalem : le début du siège, la brèche dans la muraille, l'incendie du Temple et la mort de Guedalia."]},
+  {"c": 9, "v": 1, "c2": 9, "v2": 1, "type": "Lieu", "text": ["Hadrac et Damas se trouvaient en Syrie, au nord d'Israël."]},
+  {"c": 9, "v": 2, "c2": 9, "v2": 2, "type": "Lieu", "text": ["Hamath était une ville de Syrie. Tyr et Sidon étaient des ports de Phénicie, enrichis par le commerce."]},
+  {"c": 9, "v": 3, "c2": 9, "v2": 4, "type": "Lieu", "text": ["La forteresse de Tyr se trouvait sur une île. Alexandre le Grand l'a prise en 332 av. J.-C."]},
+  {"c": 9, "v": 5, "c2": 9, "v2": 6, "type": "Lieu", "text": ["Askalon, Gaza, Ekron et Asdod étaient des villes philistines, sur la plaine de la côte."]},
+  {"c": 9, "v": 7, "c2": 9, "v2": 7, "type": "Lieu", "text": ["Les Jébusiens habitaient Jérusalem avant David."]},
+  {"c": 9, "v": 10, "c2": 9, "v2": 10, "type": "Lieu", "text": ["Le fleuve est l'Euphrate."]},
+  {"c": 9, "v": 13, "c2": 9, "v2": 13, "type": "Pouvoir", "text": ["Javan est la Grèce. Grecs et Perses se faisaient la guerre à l'époque de Zacharie."]},
+  {"c": 9, "v": 15, "c2": 9, "v2": 15, "type": "Objet", "text": ["La fronde était une arme de guerre. Elle lançait avec force des pierres rondes, à peu près de la taille d'un poing."]},
+  {"c": 10, "v": 2, "c2": 10, "v2": 2, "type": "Coutume", "text": ["Les théraphim étaient de petites statues que l'on consultait pour connaître l'avenir."]},
+  {"c": 10, "v": 8, "c2": 10, "v2": 8, "type": "Coutume", "text": ["Les bergers sifflaient pour rassembler leur troupeau."]},
+  {"c": 10, "v": 10, "c2": 10, "v2": 10, "type": "Lieu", "text": ["Galaad, à l'est du Jourdain, et le Liban étaient des régions fertiles."]},
+  {"c": 11, "v": 2, "c2": 11, "v2": 2, "type": "Lieu", "text": ["Basan était connu pour ses forêts de chênes, le Liban pour ses cèdres."]},
+  {"c": 11, "v": 7, "c2": 11, "v2": 7, "type": "Objet", "text": ["La houlette est le bâton du berger."]},
+  {"c": 11, "v": 12, "c2": 11, "v2": 12, "type": "Mesure", "text": ["Trente sicles d'argent étaient le prix d'un esclave dans la loi d'Israël."]},
+  {"c": 11, "v": 13, "c2": 11, "v2": 13, "type": "Coutume", "text": ["Des potiers travaillaient peut-être pour le Temple. Une traduction ancienne dit « trésor » au lieu de « potier » : en hébreu, les deux mots se ressemblent."]},
+  {"c": 12, "v": 6, "c2": 12, "v2": 6, "type": "Objet", "text": ["Un foyer était un récipient de métal pour les braises."]},
+  {"c": 12, "v": 11, "c2": 12, "v2": 11, "type": "Lieu", "text": ["Hadadrimmon réunit les noms de deux dieux syriens de l'orage. Meguiddo gardait une grande route. Le roi Josias y avait été mortellement blessé."]},
+  {"c": 13, "v": 4, "c2": 13, "v2": 4, "type": "Coutume", "text": ["Le manteau de poil était le vêtement habituel des prophètes."]},
+  {"c": 13, "v": 6, "c2": 13, "v2": 6, "type": "Coutume", "text": ["Certains prophètes se faisaient des incisions pendant leurs transes."]},
+  {"c": 13, "v": 9, "c2": 13, "v2": 9, "type": "Objet", "text": ["On passait l'argent et l'or au feu pour les purifier."]},
+  {"c": 14, "v": 5, "c2": 14, "v2": 5, "type": "Époque", "text": ["La date de ce tremblement de terre est inconnue. Ozias a régné de 792 à 740 av. J.-C."]},
+  {"c": 14, "v": 8, "c2": 14, "v2": 8, "type": "Lieu", "text": ["La mer orientale est la mer Morte. La mer occidentale est la Méditerranée."]},
+  {"c": 14, "v": 10, "c2": 14, "v2": 10, "type": "Lieu", "text": ["Guéba et Rimmon marquaient les limites nord et sud de Juda."]},
+  {"c": 14, "v": 16, "c2": 14, "v2": 16, "type": "Coutume", "text": ["La fête des tabernacles, en automne, rappelait la vie dans le désert. Elle précédait la saison des pluies."]},
+  {"c": 14, "v": 21, "c2": 14, "v2": 21, "type": "Coutume", "text": ["Le mot traduit par « marchands » est aussi « Cananéens » en hébreu, un peuple connu pour le commerce."]}
+ ]
+}

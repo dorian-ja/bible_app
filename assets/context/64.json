@@ -1,0 +1,20 @@
+{
+ "book": "3 Jean",
+ "intro": [
+  {
+   "title": "Cadre historique",
+   "text": [
+    "Des enseignants voyagent d'une église à l'autre en Asie mineure, dans la Turquie actuelle. Ils comptent sur l'accueil des habitants."
+   ]
+  },
+  {
+   "title": "Auteur et date",
+   "text": [
+    "L'auteur se nomme « l'ancien ». La tradition y voit l'apôtre Jean, vers 85–90 apr. J.-C."
+   ]
+  }
+ ],
+ "notes": [
+  {"c": 1, "v": 13, "c2": 1, "v2": 13, "type": "Objet", "text": ["On écrivait avec un roseau taillé et de l'encre noire."]}
+ ]
+}

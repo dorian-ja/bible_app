@@ -18,6 +18,7 @@ import 'pages/recherche_page.dart';
 import 'pages/plan_de_lecture_page.dart';
 import 'pages/settings_page.dart';
 import 'pages/carnet_de_prieres_page.dart';
+import 'pages/people_page.dart';
 
 final FlutterLocalNotificationsPlugin flutterLocalNotificationsPlugin = FlutterLocalNotificationsPlugin();
 final GlobalKey<NavigatorState> navigatorKey = GlobalKey<NavigatorState>();
@@ -148,6 +149,8 @@ class BibleApp extends StatefulWidget {
 
 class _BibleAppState extends State<BibleApp> with TickerProviderStateMixin {
   int _selectedIndex = 0;
+  final PeopleTrail _peopleTrail = PeopleTrail();
+
   String? redirectedBook;
   String? redirectedChapter;
   int? redirectedVerse;
@@ -406,6 +409,19 @@ class _BibleAppState extends State<BibleApp> with TickerProviderStateMixin {
         appBar: AppBar(
           title: _appBarTitle(),
           actions: [
+            IconButton(
+              icon: const Icon(Icons.hub_outlined),
+              tooltip: 'Personnages',
+              onPressed: () => navigatorKey.currentState?.push(
+                MaterialPageRoute(
+                  builder: (_) => PeoplePage(
+                    trail: _peopleTrail,
+                    onPassage: (p) =>
+                        navigateToLecture(p.book, '${p.chapter}', p.verse),
+                  ),
+                ),
+              ),
+            ),
             IconButton(
               icon: const Icon(Icons.settings_outlined),
               tooltip: 'Paramètres',

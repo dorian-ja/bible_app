@@ -1,0 +1,39 @@
+{
+ "book": "Michée",
+ "intro": [
+  {
+   "title": "Cadre historique",
+   "text": [
+    "Michée parle en Juda entre environ 750 et 686 av. J.-C., à la même époque qu'Esaïe. L'Assyrie détruit le royaume du nord en 722 et ravage Juda en 701."
+   ]
+  },
+  {
+   "title": "Auteur et date",
+   "text": [
+    "Michée vient de Moréscheth, un village à environ 35 km au sud-ouest de Jérusalem. Certains pensent que le livre a été complété après l'exil."
+   ]
+  }
+ ],
+ "notes": [
+  {"c": 1, "v": 1, "c2": 1, "v2": 1, "type": "Époque", "text": ["Ces trois rois de Juda ont régné environ de 750 à 686 av. J.-C."]},
+  {"c": 1, "v": 1, "c2": 1, "v2": 1, "type": "Lieu", "text": ["Moréscheth se trouvait dans les collines du sud-ouest de Juda, près de Gath."]},
+  {"c": 1, "v": 5, "c2": 1, "v2": 5, "type": "Lieu", "text": ["Samarie était la capitale du royaume du nord, Jérusalem celle de Juda."]},
+  {"c": 1, "v": 6, "c2": 1, "v2": 7, "type": "Époque", "text": ["Les Assyriens ont pris Samarie en 722 av. J.-C., après un siège de trois ans."]},
+  {"c": 1, "v": 8, "c2": 1, "v2": 16, "type": "Culture", "text": ["Le cri du chacal et de l'autruche évoquait la plainte et les lieux déserts."]},
+  {"c": 1, "v": 10, "c2": 1, "v2": 15, "type": "Lieu", "text": ["Les villes connues de cette liste se trouvaient au sud-ouest de Juda, sur le chemin de l'armée assyrienne en 701 av. J.-C."]},
+  {"c": 1, "v": 13, "c2": 1, "v2": 13, "type": "Lieu", "text": ["Lakis était la deuxième ville de Juda. Les Assyriens l'ont prise en 701 av. J.-C."]},
+  {"c": 1, "v": 16, "c2": 1, "v2": 16, "type": "Coutume", "text": ["Se raser la tête était un signe de deuil."]},
+  {"c": 4, "v": 10, "c2": 4, "v2": 10, "type": "Lieu", "text": ["Babylone se trouvait à environ 1 700 km de Jérusalem par la route."]},
+  {"c": 4, "v": 12, "c2": 4, "v2": 12, "type": "Objet", "text": ["Sur l'aire, on battait le blé pour séparer le grain de la paille."]},
+  {"c": 5, "v": 2, "c2": 5, "v2": 2, "type": "Lieu", "text": ["Ephrata est un ancien nom de Bethléhem ou de sa région. C'était le village de David."]},
+  {"c": 5, "v": 5, "c2": 5, "v2": 5, "type": "Époque", "text": ["Les Assyriens ont détruit le royaume du nord en 722 av. J.-C. et ravagé Juda en 701."]},
+  {"c": 5, "v": 6, "c2": 5, "v2": 6, "type": "Lieu", "text": ["Le pays de Nimrod désigne l'Assyrie ou la Babylonie."]},
+  {"c": 5, "v": 13, "c2": 5, "v2": 14, "type": "Culture", "text": ["Les statues étaient des pierres dressées. Les idoles d'Astarté étaient des poteaux ou des arbres sacrés."]},
+  {"c": 6, "v": 1, "c2": 6, "v2": 2, "type": "Culture", "text": ["Dans les traités du Proche-Orient ancien, on prenait des dieux à témoin. Ici, ce sont les montagnes."]},
+  {"c": 6, "v": 4, "c2": 6, "v2": 5, "type": "Lieu", "text": ["Sittim, à l'est du Jourdain, était le dernier campement avant l'entrée en Canaan. Guilgal était le premier après le passage du fleuve."]},
+  {"c": 6, "v": 16, "c2": 6, "v2": 16, "type": "Pouvoir", "text": ["Omri et Achab étaient des rois du nord (885–853 av. J.-C.)."]},
+  {"c": 7, "v": 1, "c2": 7, "v2": 1, "type": "Coutume", "text": ["Après la dernière récolte, vers août et septembre, il ne restait ni figues ni raisins."]},
+  {"c": 7, "v": 2, "c2": 7, "v2": 2, "type": "Coutume", "text": ["On chassait avec des pièges et des filets."]},
+  {"c": 7, "v": 14, "c2": 7, "v2": 14, "type": "Lieu", "text": ["Basan et Galaad, à l'est du Jourdain, étaient de bons pâturages. L'Assyrie s'en était emparée."]}
+ ]
+}

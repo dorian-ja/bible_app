@@ -1,0 +1,63 @@
+{
+ "book": "Néhémie",
+ "intro": [
+  {
+   "title": "Cadre historique",
+   "text": [
+    "Les Juifs sont revenus d'exil depuis 538 av. J.-C. et ont rebâti le Temple, mais les murailles de Jérusalem sont encore en ruine. Juda est une petite province de l'empire perse.",
+    "Néhémie arrive en 445 av. J.-C., treize ans après Esdras."
+   ]
+  },
+  {
+   "title": "Auteur",
+   "text": [
+    "Le livre reprend sans doute les mémoires de Néhémie. Selon la tradition, c'est Esdras qui a rassemblé les textes."
+   ]
+  }
+ ],
+ "notes": [
+  {"c": 1, "v": 1, "c2": 1, "v2": 1, "type": "Époque", "text": ["Artaxerxès Ier a régné sur la Perse de 465 à 424 av. J.-C."]},
+  {"c": 1, "v": 1, "c2": 1, "v2": 1, "type": "Lieu", "text": ["Suse était la résidence d'hiver des rois de Perse."]},
+  {"c": 1, "v": 3, "c2": 1, "v2": 3, "type": "Époque", "text": ["Ces dégâts étaient sans doute récents. Ils ne datent probablement pas de la prise de la ville en 586 av. J.-C."]},
+  {"c": 2, "v": 10, "c2": 2, "v2": 10, "type": "Pouvoir", "text": ["Sanballat venait probablement de Beth-Horon, à une vingtaine de kilomètres au nord-ouest de Jérusalem. Un document trouvé en Egypte le présente comme gouverneur de Samarie."]},
+  {"c": 2, "v": 13, "c2": 2, "v2": 13, "type": "Lieu", "text": ["La source du dragon est peut-être En-Roguel, au sud de la ville. La porte du fumier menait à la vallée de Hinnom, où l'on jetait les ordures."]},
+  {"c": 2, "v": 14, "c2": 2, "v2": 14, "type": "Lieu", "text": ["L'étang du roi était un bassin au sud de la ville, alimenté par la source de Guihon."]},
+  {"c": 3, "v": 1, "c2": 3, "v2": 1, "type": "Lieu", "text": ["La porte des brebis servait à conduire les moutons au Temple pour les sacrifices.", "La tour de Méa et la tour de Hananeel étaient deux grandes tours militaires le long du mur nord."]},
+  {"c": 3, "v": 3, "c2": 3, "v2": 3, "type": "Lieu", "text": ["À la porte des poissons, on vendait du poisson provenant de la mer de Galilée et de la mer Méditerranée."]},
+  {"c": 3, "v": 7, "c2": 3, "v2": 7, "type": "Lieu", "text": ["Gabaon se trouvait à environ 9 kilomètres au nord-ouest de Jérusalem, et Mitspa à environ 13 kilomètres au nord."]},
+  {"c": 3, "v": 8, "c2": 3, "v2": 8, "type": "Lieu", "text": ["La muraille large se trouvait dans la partie ouest, plus récente, de la ville."]},
+  {"c": 3, "v": 11, "c2": 3, "v2": 11, "type": "Objet", "text": ["Ces fours servaient à cuire du pain ou de la poterie."]},
+  {"c": 3, "v": 13, "c2": 3, "v2": 13, "type": "Lieu", "text": ["Zanoach était un village situé à environ 21 kilomètres au sud-ouest de Jérusalem."]},
+  {"c": 3, "v": 14, "c2": 3, "v2": 14, "type": "Lieu", "text": ["Beth-Hakkérem se trouvait peut-être à Ramat Rahel, au sud de Jérusalem, ou à Aïn Karem, à l'ouest."]},
+  {"c": 3, "v": 15, "c2": 3, "v2": 15, "type": "Lieu", "text": ["Le jardin du roi se trouvait près du bassin de Siloé, là où se rejoignent les vallées du Cédron et de Hinnom."]},
+  {"c": 3, "v": 16, "c2": 3, "v2": 16, "type": "Lieu", "text": ["Beth-Tsur se trouvait juste au nord d'Hébron."]},
+  {"c": 4, "v": 2, "c2": 4, "v2": 2, "type": "Objet", "text": ["Le feu de 586 av. J.-C. avait fait éclater beaucoup de pierres. Elles étaient difficiles à réutiliser."]},
+  {"c": 4, "v": 7, "c2": 4, "v2": 7, "type": "Lieu", "text": ["Les adversaires entouraient Juda : la Samarie au nord, les Arabes au sud, les Ammonites à l'est, Asdod à l'ouest."]},
+  {"c": 5, "v": 4, "c2": 5, "v2": 4, "type": "Pouvoir", "text": ["L'impôt perse, très lourd, restait dû même pendant une famine."]},
+  {"c": 5, "v": 11, "c2": 5, "v2": 11, "type": "Mesure", "text": ["« Le centième » correspond peut-être à un intérêt d'un pour cent par mois. D'autres documents de l'époque citent des taux de vingt à soixante pour cent par an."]},
+  {"c": 5, "v": 14, "c2": 5, "v2": 14, "type": "Pouvoir", "text": ["Les gouverneurs perses recevaient d'habitude une allocation de nourriture, fournie par les habitants de leur province."]},
+  {"c": 6, "v": 2, "c2": 6, "v2": 2, "type": "Lieu", "text": ["La vallée d'Ono, près de Lod, se trouvait loin de Jérusalem, vers la plaine de la côte."]},
+  {"c": 7, "v": 4, "c2": 7, "v2": 5, "type": "Lieu", "text": ["La plupart des gens vivaient à la campagne, près de leurs champs. Jérusalem était peu peuplée."]},
+  {"c": 7, "v": 60, "c2": 7, "v2": 60, "type": "Coutume", "text": ["Les descendants des serviteurs de Salomon aidaient aux travaux du Temple."]},
+  {"c": 8, "v": 1, "c2": 8, "v2": 1, "type": "Lieu", "text": ["La porte des eaux se trouvait à l'est de la ville, au sud du Temple."]},
+  {"c": 8, "v": 2, "c2": 8, "v2": 2, "type": "Coutume", "text": ["Le premier jour du septième mois était la fête des trompettes, en début d'automne."]},
+  {"c": 8, "v": 7, "c2": 8, "v2": 9, "type": "Culture", "text": ["Beaucoup parlaient araméen depuis l'exil. Les Lévites traduisaient ou expliquaient sans doute le texte hébreu. Ces traductions orales ont été mises par écrit plus tard : ce sont les Targums."]},
+  {"c": 8, "v": 10, "c2": 8, "v2": 10, "type": "Coutume", "text": ["On ne mangeait de la viande et des plats gras que lors des grandes occasions."]},
+  {"c": 8, "v": 15, "c2": 8, "v2": 15, "type": "Coutume", "text": ["La fête des tabernacles rappelait la vie sous les tentes dans le désert."]},
+  {"c": 8, "v": 16, "c2": 8, "v2": 16, "type": "Lieu", "text": ["La porte d'Ephraïm se trouvait sans doute au nord de la ville."]},
+  {"c": 8, "v": 18, "c2": 8, "v2": 18, "type": "Coutume", "text": ["La loi devait être lue en public tous les sept ans, pendant la fête des tabernacles."]},
+  {"c": 10, "v": 34, "c2": 10, "v2": 34, "type": "Coutume", "text": ["Le feu de l'autel brûlait sans arrêt. Il fallait beaucoup de bois."]},
+  {"c": 10, "v": 35, "c2": 10, "v2": 37, "type": "Coutume", "text": ["Les prêtres et les Lévites n'avaient pas de terres agricoles. Les offrandes les faisaient vivre."]},
+  {"c": 10, "v": 37, "c2": 10, "v2": 39, "type": "Coutume", "text": ["La dîme était le dixième des récoltes. Les Lévites en vivaient et en reversaient eux-mêmes un dixième aux prêtres."]},
+  {"c": 11, "v": 21, "c2": 11, "v2": 21, "type": "Lieu", "text": ["L'Ophel, ou « la colline », était un terrain élevé juste au sud du Temple."]},
+  {"c": 11, "v": 30, "c2": 11, "v2": 30, "type": "Lieu", "text": ["Ces villes vont de Beer-Schéba, au sud, à la vallée de Hinnom, près de Jérusalem."]},
+  {"c": 12, "v": 7, "c2": 12, "v2": 7, "type": "Époque", "text": ["Josué était grand prêtre au retour de l'exil, vers 538 av. J.-C., et encore en 520."]},
+  {"c": 12, "v": 10, "c2": 12, "v2": 11, "type": "Culture", "text": ["Le Jonathan du verset 11 est sans doute le Jochanan du verset 22. Un grand prêtre de ce nom est cité dans un papyrus d'environ 410 av. J.-C., écrit par la colonie juive d'Eléphantine, en Egypte."]},
+  {"c": 12, "v": 27, "c2": 12, "v2": 29, "type": "Lieu", "text": ["Les Nethophatiens venaient de près de Bethléhem.", "Beth-Guilgal était près de Jéricho.", "Guéba et Azmaveth étaient dans le territoire de Benjamin."]},
+  {"c": 12, "v": 35, "c2": 12, "v2": 35, "type": "Objet", "text": ["Les trompettes étaient de longs instruments de métal."]},
+  {"c": 13, "v": 4, "c2": 13, "v2": 5, "type": "Lieu", "text": ["Les chambres du Temple servaient de réserve pour la dîme, les offrandes et les objets du culte."]},
+  {"c": 13, "v": 6, "c2": 13, "v2": 6, "type": "Époque", "text": ["Néhémie est retourné en Perse en 433 av. J.-C., après douze ans à Jérusalem."]},
+  {"c": 13, "v": 19, "c2": 13, "v2": 19, "type": "Coutume", "text": ["Le sabbat commençait au coucher du soleil le vendredi soir et se poursuivait jusqu'au coucher du soleil le samedi soir."]},
+  {"c": 13, "v": 23, "c2": 13, "v2": 24, "type": "Culture", "text": ["« Le juif » désigne ici l'hébreu, la langue des Ecritures. L'asdodien était la langue d'Asdod, une ville philistine."]}
+ ]
+}

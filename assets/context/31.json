@@ -1,0 +1,25 @@
+{
+ "book": "Abdias",
+ "intro": [
+  {
+   "title": "Cadre historique",
+   "text": [
+    "Edom, au sud-est de la mer Morte, était un voisin et un rival de Juda. Quand les Babyloniens ont pris Jérusalem, en 586 av. J.-C., Edom en a profité."
+   ]
+  },
+  {
+   "title": "Auteur et date",
+   "text": [
+    "On ne sait rien d'Abdias. Le livre a probablement été écrit peu après 586 av. J.-C."
+   ]
+  }
+ ],
+ "notes": [
+  {"c": 1, "v": 1, "c2": 1, "v2": 1, "type": "Pouvoir", "text": ["Avant une guerre, on envoyait des messagers pour rassembler des alliés."]},
+  {"c": 1, "v": 2, "c2": 1, "v2": 4, "type": "Lieu", "text": ["Edom était un pays de hautes montagnes et de rochers, facile à défendre."]},
+  {"c": 1, "v": 11, "c2": 1, "v2": 11, "type": "Époque", "text": ["Il s'agit probablement de la prise de Jérusalem par les Babyloniens, en 586 av. J.-C."]},
+  {"c": 1, "v": 12, "c2": 1, "v2": 12, "type": "Pouvoir", "text": ["Edomites et Israélites se disaient descendants de deux frères, Esaü et Jacob."]},
+  {"c": 1, "v": 18, "c2": 1, "v2": 18, "type": "Époque", "text": ["Le roi babylonien Nabonide a détruit des villes d'Edom vers 553 av. J.-C."]},
+  {"c": 1, "v": 20, "c2": 1, "v2": 20, "type": "Lieu", "text": ["L'emplacement de Sepharad est incertain, peut-être en Asie mineure."]}
+ ]
+}

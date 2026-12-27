@@ -1,0 +1,91 @@
+{
+ "book": "2 Samuel",
+ "intro": [
+  {
+   "title": "Cadre historique",
+   "text": [
+    "Le livre raconte le règne de David. Les tribus forment peu à peu un seul royaume, avec Jérusalem pour capitale, et la menace philistine recule."
+   ]
+  },
+  {
+   "title": "Archéologie",
+   "text": [
+    "En 1993, une inscription en araméen a été trouvée à Tel Dan, dans le nord d'Israël. Elle évoque la « maison de David » et date du temps du roi Hazaël (vers 842–800 av. J.-C.)."
+   ]
+  },
+  {
+   "title": "Auteur",
+   "text": [
+    "L'auteur est inconnu. Les deux livres de Samuel ont probablement le même auteur."
+   ]
+  }
+ ],
+ "notes": [
+  {"c": 1, "v": 18, "c2": 1, "v2": 18, "type": "Culture", "text": ["Le livre du Juste n'est pas dans la Bible. Il est aujourd'hui perdu."]},
+  {"c": 1, "v": 20, "c2": 1, "v2": 20, "type": "Coutume", "text": ["Gath et Askalon étaient d'importantes villes philistines.", "Dans l'ancienne culture guerrière, les femmes célébraient parfois leurs victoires en chantant."]},
+  {"c": 1, "v": 21, "c2": 1, "v2": 21, "type": "Culture", "text": ["Un texte cananéen d'environ 1300 av. J.-C. contient une malédiction semblable : un père maudit le lieu où son fils est mort."]},
+  {"c": 2, "v": 1, "c2": 2, "v2": 1, "type": "Lieu", "text": ["Hébron était située à trente kilomètres au sud-ouest de Jérusalem."]},
+  {"c": 2, "v": 8, "c2": 2, "v2": 8, "type": "Lieu", "text": ["Mahanaïm se trouvait à l'est du Jourdain, dans les hautes terres de Galaad."]},
+  {"c": 2, "v": 12, "c2": 2, "v2": 12, "type": "Lieu", "text": ["Gabaon était une ville importante du territoire de Benjamin, située à environ huit kilomètres au nord-ouest de Jérusalem."]},
+  {"c": 2, "v": 13, "c2": 2, "v2": 13, "type": "Lieu", "text": ["Des archéologues ont dégagé à Gabaon un grand bassin creusé dans la roche, profond de près de 24 mètres."]},
+  {"c": 2, "v": 14, "c2": 2, "v2": 14, "type": "Coutume", "text": ["Dans le monde antique, les armées ennemies choisissaient parfois des individus ou de petits groupes pour s'affronter à leur place, une coutume souvent appelée « guerre des champions »."]},
+  {"c": 2, "v": 28, "c2": 2, "v2": 28, "type": "Coutume", "text": ["Le son de la trompette signalait le début et la fin du combat."]},
+  {"c": 3, "v": 3, "c2": 3, "v2": 3, "type": "Lieu", "text": ["Gueschur était un petit royaume araméen, à l'est de la mer de Galilée."]},
+  {"c": 3, "v": 7, "c2": 3, "v2": 7, "type": "Coutume", "text": ["Prendre la femme ou la concubine d'un roi était une technique classique utilisée par les usurpateurs pour prendre sa place."]},
+  {"c": 3, "v": 16, "c2": 3, "v2": 16, "type": "Lieu", "text": ["Bachurim était un village situé à l'est de Jérusalem, qui soutenait probablement le clan de Saül."]},
+  {"c": 3, "v": 26, "c2": 3, "v2": 26, "type": "Lieu", "text": ["L'emplacement précis de la citerne de Sira est inconnu."]},
+  {"c": 3, "v": 27, "c2": 3, "v2": 27, "type": "Coutume", "text": ["Un proche parent devait venger un meurtre en tuant l'assassin. C'est ce que fait Joab."]},
+  {"c": 3, "v": 29, "c2": 3, "v2": 29, "type": "Culture", "text": ["Si la « lèpre » est une traduction possible, l'hébreu renvoie à une plus grande variété d'inflammations cutanées, et non pas seulement à la maladie de Hansen."]},
+  {"c": 4, "v": 2, "c2": 4, "v2": 3, "type": "Lieu", "text": ["La ville de Beéroth se situait dans le territoire de Benjamin, près de Gabaon."]},
+  {"c": 4, "v": 12, "c2": 4, "v2": 12, "type": "Coutume", "text": ["Refuser une sépulture à un mort était une grande humiliation."]},
+  {"c": 5, "v": 6, "c2": 5, "v2": 6, "type": "Lieu", "text": ["Les Jébusiens habitaient Jérusalem avant David. Ils ne sont connus que par la Bible."]},
+  {"c": 5, "v": 7, "c2": 5, "v2": 7, "type": "Mesure", "text": ["À cette époque, Jérusalem était probablement un petit site d'environ 40 000 mètres carrés (quatre hectares)."]},
+  {"c": 5, "v": 8, "c2": 5, "v2": 8, "type": "Lieu", "text": ["David a peut-être utilisé un tunnel d'eau pour faire entrer ses troupes. Les spécialistes ne sont pas tous d'accord."]},
+  {"c": 5, "v": 9, "c2": 5, "v2": 9, "type": "Lieu", "text": ["Jérusalem était un emplacement idéal pour que David puisse administrer efficacement son royaume élargi. C'était une ville indépendante située au centre du pays, à la frontière entre Juda et les territoires du nord."]},
+  {"c": 5, "v": 11, "c2": 5, "v2": 11, "type": "Lieu", "text": ["Hiram était roi de Tyr, une ville phénicienne de la côte."]},
+  {"c": 5, "v": 18, "c2": 5, "v2": 18, "type": "Lieu", "text": ["La vallée des Rephaïm est située entre Bethléhem et Jérusalem."]},
+  {"c": 5, "v": 25, "c2": 5, "v2": 25, "type": "Lieu", "text": ["David a chassé les Philistins de la région montagneuse centrale d'Israël, située entre Guéba à l'est (dans le territoire de Benjamin, au nord de Jérusalem) et Guézer à l'ouest."]},
+  {"c": 6, "v": 14, "c2": 6, "v2": 14, "type": "Objet", "text": ["L'éphod était un vêtement de sacrificateur. Celui de David est en lin.", "Le mot est proche de l'akkadien epattu, « vêtement coûteux ». En Mésopotamie, de riches vêtements habillaient les statues des dieux."]},
+  {"c": 7, "v": 2, "c2": 7, "v2": 2, "type": "Objet", "text": ["Un palais de cèdre était un palais en pierre dont l'intérieur était couvert de lambris de cèdre."]},
+  {"c": 7, "v": 8, "c2": 7, "v2": 8, "type": "Pouvoir", "text": ["Les rois du Proche-Orient ancien étaient souvent qualifiés de bergers."]},
+  {"c": 8, "v": 2, "c2": 8, "v2": 2, "type": "Lieu", "text": ["Moab se trouvait du côté est de la mer Morte."]},
+  {"c": 8, "v": 3, "c2": 8, "v2": 3, "type": "Lieu", "text": ["Tsoba était située au nord-est du royaume de David."]},
+  {"c": 8, "v": 4, "c2": 8, "v2": 4, "type": "Pouvoir", "text": ["Couper les jarrets des chevaux empêchait l'ennemi de les réutiliser."]},
+  {"c": 8, "v": 9, "c2": 8, "v2": 9, "type": "Lieu", "text": ["Hamath était une ville de Syrie, au nord de Tsoba, le royaume de Hadadézer."]},
+  {"c": 8, "v": 13, "c2": 8, "v2": 14, "type": "Lieu", "text": ["La vallée du sel se trouvait dans la région de la mer Morte."]},
+  {"c": 8, "v": 15, "c2": 8, "v2": 18, "type": "Pouvoir", "text": ["Cette liste montre l'administration de David : un chef d'armée, un archiviste, des prêtres et un secrétaire."]},
+  {"c": 8, "v": 18, "c2": 8, "v2": 18, "type": "Pouvoir", "text": ["Les Kéréthiens et les Péléthiens étaient probablement des mercenaires étrangers, peut-être venus de Crète."]},
+  {"c": 9, "v": 4, "c2": 9, "v2": 4, "type": "Lieu", "text": ["Lodebar se trouvait dans le nord de la Transjordanie, près de Mahanaïm."]},
+  {"c": 9, "v": 8, "c2": 9, "v2": 8, "type": "Pouvoir", "text": ["Dans le Proche-Orient ancien, un nouveau roi faisait souvent tuer les descendants de l'ancien roi, qui pouvaient réclamer le trône."]},
+  {"c": 10, "v": 4, "c2": 10, "v2": 4, "type": "Coutume", "text": ["Raser la moitié de la barbe de chaque homme servait à les humilier et à les couvrir de ridicule."]},
+  {"c": 10, "v": 5, "c2": 10, "v2": 5, "type": "Lieu", "text": ["La ville de Jéricho n'avait pas encore été formellement reconstruite, mais le site se trouvait à proximité de la plus grande et la plus abondante source du pays. Ainsi, les gens continuaient à habiter dans la région."]},
+  {"c": 10, "v": 16, "c2": 10, "v2": 16, "type": "Lieu", "text": ["Hélam est une ville inconnue."]},
+  {"c": 11, "v": 1, "c2": 11, "v2": 1, "type": "Coutume", "text": ["Au printemps, le sol sèche après les pluies d'hiver et les armées peuvent se déplacer."]},
+  {"c": 11, "v": 2, "c2": 11, "v2": 2, "type": "Objet", "text": ["Les toits des maisons étaient plats et servaient régulièrement à divers usages, tels que le séchage et le stockage des produits, les promenades et les rencontres, et le sommeil lorsqu'il faisait chaud."]},
+  {"c": 11, "v": 11, "c2": 11, "v2": 11, "type": "Objet", "text": ["Les tentes étaient des abris temporaires faits de branches et de feuillage. Les soldats en campagne, les bergers et les vendangeurs s'en servaient."]},
+  {"c": 12, "v": 24, "c2": 12, "v2": 24, "type": "Culture", "text": ["Le nom Salomon est proche du mot hébreu shalom, « paix »."]},
+  {"c": 12, "v": 31, "c2": 12, "v2": 31, "type": "Pouvoir", "text": ["Le texte hébreu est difficile. Beaucoup de traductions comprennent que les vaincus ont été forcés de travailler avec des scies, des herses et des haches, et à fabriquer des briques. D'autres y voient des supplices."]},
+  {"c": 13, "v": 19, "c2": 13, "v2": 19, "type": "Coutume", "text": ["Les cendres représentaient la mort ; s'asseoir au milieu des cendres ou se mettre des cendres sur la tête étaient des signes de deuil."]},
+  {"c": 13, "v": 23, "c2": 13, "v2": 23, "type": "Coutume", "text": ["La tonte des moutons était l'occasion de partager les richesses et les bénédictions avec les autres."]},
+  {"c": 13, "v": 37, "c2": 13, "v2": 37, "type": "Lieu", "text": ["Gueschur se trouvait en Aram, au nord-est du territoire d'Israël."]},
+  {"c": 14, "v": 16, "c2": 14, "v2": 16, "type": "Coutume", "text": ["Si son seul fils restant était tué, la famille de la femme perdrait la propriété de ses biens ancestraux."]},
+  {"c": 15, "v": 23, "c2": 15, "v2": 23, "type": "Lieu", "text": ["La vallée du Cédron, à l'est de Jérusalem, séparait la cité de David du mont des Oliviers."]},
+  {"c": 15, "v": 32, "c2": 15, "v2": 32, "type": "Coutume", "text": ["À cette époque de l'histoire d'Israël, les gens adoraient Dieu sur de multiples autels à travers le pays."]},
+  {"c": 16, "v": 5, "c2": 16, "v2": 5, "type": "Lieu", "text": ["Bachurim se trouvait sur le territoire de Benjamin à l'est du mont des Oliviers sur le chemin menant au Jourdain."]},
+  {"c": 17, "v": 17, "c2": 17, "v2": 17, "type": "Lieu", "text": ["L'emplacement exact d'En-Roguel est incertain. La source se trouvait près de Jérusalem."]},
+  {"c": 17, "v": 24, "c2": 17, "v2": 24, "type": "Lieu", "text": ["Mahanaïm, autrefois la capitale d'Isch-Boscheth et d'Abner, est devenue le centre stratégique de David pour ses opérations militaires."]},
+  {"c": 18, "v": 6, "c2": 18, "v2": 6, "type": "Lieu", "text": ["Cette « forêt d'Ephraïm » se trouvait à l'est du Jourdain."]},
+  {"c": 19, "v": 24, "c2": 19, "v2": 24, "type": "Coutume", "text": ["Négliger sa toilette était un signe de deuil."]},
+  {"c": 20, "v": 14, "c2": 20, "v2": 14, "type": "Lieu", "text": ["Abel-Beth-Maaca se trouvait tout au nord du pays, à environ six kilomètres à l'ouest de Dan."]},
+  {"c": 20, "v": 15, "c2": 20, "v2": 15, "type": "Pouvoir", "text": ["Une rampe de siège était généralement une rampe en terre construite contre le mur, une tactique bien connue pour percer les défenses d'une ville fortifiée."]},
+  {"c": 20, "v": 18, "c2": 20, "v2": 19, "type": "Culture", "text": ["Il était courant de décrire les villages périphériques autour d'une plus grande ville comme les « filles » de la ville « mère »."]},
+  {"c": 21, "v": 2, "c2": 21, "v2": 2, "type": "Lieu", "text": ["« Amoréens » désigne ici les habitants pré-israélites de Canaan."]},
+  {"c": 21, "v": 6, "c2": 21, "v2": 6, "type": "Pouvoir", "text": ["Les lois d'autres nations de l'ancien Proche-Orient permettaient parfois de punir des membres d'une famille pour le crime d'un seul coupable. La loi d'Israël interdisait une telle pratique parmi les Israélites."]},
+  {"c": 21, "v": 9, "c2": 21, "v2": 9, "type": "Coutume", "text": ["Le début de la récolte de l'orge était en avril."]},
+  {"c": 23, "v": 13, "c2": 23, "v2": 13, "type": "Lieu", "text": ["La vallée des Rephaïm se trouvait entre Bethléhem et Jérusalem."]},
+  {"c": 24, "v": 2, "c2": 24, "v2": 2, "type": "Lieu", "text": ["Dan, au nord, et Beer-Schéba, au sud, marquaient les limites du pays."]},
+  {"c": 24, "v": 11, "c2": 24, "v2": 11, "type": "Coutume", "text": ["« Voyant » est un ancien nom du prophète."]},
+  {"c": 24, "v": 16, "c2": 24, "v2": 16, "type": "Lieu", "text": ["Une aire était un espace plat et ouvert où l'on battait et vannait le grain. Celle d'Aravna est devenue plus tard le site du Temple."]},
+  {"c": 24, "v": 17, "c2": 24, "v2": 17, "type": "Pouvoir", "text": ["Le roi était souvent comparé à un berger."]}
+ ]
+}

@@ -1,0 +1,11 @@
+Personnages de MyOwnBible (people.json)
+
+Noms, versets et liens de famille : adaptés de ACAI Biblical Entity Data,
+https://github.com/BibleAquifer/ACAI
+© 2024 BiblioNexus, © 2025 Mission Mutual.
+Licence : CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0
+
+Modifications pour MyOwnBible : noms repris du texte de l'appli, versets
+convertis dans sa numérotation, liens douteux retirés. Les présentations des
+personnages principaux et les liens d'alliance ou de conflit ont été rédigés
+pour MyOwnBible. Ce fichier reste sous la même licence.

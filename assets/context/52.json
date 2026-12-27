@@ -1,0 +1,27 @@
+{
+ "book": "1 Thessaloniciens",
+ "intro": [
+  {
+   "title": "Cadre historique",
+   "text": [
+    "Thessalonique est une grande ville de Macédoine, dans le nord de la Grèce."
+   ]
+  },
+  {
+   "title": "Auteur et date",
+   "text": [
+    "Paul a écrit cette lettre à Corinthe, vers l'an 50 apr. J.-C."
+   ]
+  }
+ ],
+ "notes": [
+  {"c": 2, "v": 19, "c2": 2, "v2": 19, "type": "Coutume", "text": ["Une couronne honorait le vainqueur des jeux ou une personne qui avait bien servi sa ville."]},
+  {"c": 4, "v": 5, "c2": 4, "v2": 5, "type": "Coutume", "text": ["Les coutumes romaines interdisaient aux femmes les relations hors mariage, mais pas aux hommes."]},
+  {"c": 4, "v": 13, "c2": 4, "v2": 13, "type": "Culture", "text": ["Dans les textes grecs, juifs et chrétiens, « dormir » était une façon douce de parler de la mort."]},
+  {"c": 4, "v": 15, "c2": 4, "v2": 15, "type": "Pouvoir", "text": ["Le mot grec traduit par « avènement » décrivait souvent l'arrivée de l'empereur dans une ville, avec de grandes fêtes."]},
+  {"c": 4, "v": 17, "c2": 4, "v2": 17, "type": "Coutume", "text": ["Quand un haut personnage arrivait, une délégation sortait à sa rencontre et l'accompagnait jusque dans la ville."]},
+  {"c": 5, "v": 3, "c2": 5, "v2": 3, "type": "Pouvoir", "text": ["« Paix et sûreté » était une expression courante de la paix romaine."]},
+  {"c": 5, "v": 26, "c2": 5, "v2": 26, "type": "Coutume", "text": ["Un baiser sur la joue ou le front était une salutation courante."]},
+  {"c": 5, "v": 27, "c2": 5, "v2": 27, "type": "Coutume", "text": ["On lisait les textes à haute voix devant l'assemblée, dans les synagogues comme dans les églises."]}
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "book": "2 Thessaloniciens",
+ "intro": [
+  {
+   "title": "Cadre historique",
+   "text": [
+    "La lettre s'adresse aux chrétiens de Thessalonique, grande ville de Macédoine, dans le nord de la Grèce."
+   ]
+  },
+  {
+   "title": "Auteur et date",
+   "text": [
+    "Elle porte le nom de Paul. Elle aurait été écrite peu après la première."
+   ]
+  }
+ ],
+ "notes": [
+  {"c": 2, "v": 4, "c2": 2, "v2": 4, "type": "Pouvoir", "text": ["Thessalonique avait des temples pour le culte de l'empereur.", "En 167 av. J.-C., le roi grec Antiochus IV avait profané le Temple de Jérusalem."]},
+  {"c": 3, "v": 17, "c2": 3, "v2": 17, "type": "Coutume", "text": ["Un secrétaire écrivait souvent la lettre. L'auteur la signait de sa main."]}
+ ]
+}
