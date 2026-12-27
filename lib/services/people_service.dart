@@ -145,7 +145,7 @@ class PeopleGraph {
       };
       final passages = [
         for (final r in l[5] as List)
-          Passage(kCanonicalBookOrder[(r as List)[0] as int - 1], r[1] as int,
+          Passage(kCanonicalBookOrder[((r as List)[0] as int) - 1], r[1] as int,
               r[2] as int, r[3] as int),
       ];
       (_links[a] ??= []).add((b, Relation(kind, l[3] as String, passages)));
