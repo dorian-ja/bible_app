@@ -16,9 +16,16 @@ class ManualService extends ContextService {
       (answers[book] ??= Completer()).future;
 }
 
-Widget page(String? book, int? chapter, ContextService service) => MaterialApp(
+Widget page(String? book, int? chapter, ContextService service,
+        {ValueChanged<BookContext?>? onLoaded}) =>
+    MaterialApp(
       home: Scaffold(
-        body: ContextButton(book: book, chapter: chapter, service: service),
+        body: ContextButton(
+          book: book,
+          chapter: chapter,
+          service: service,
+          onLoaded: onLoaded,
+        ),
       ),
     );
 
@@ -63,6 +70,17 @@ void main() {
     await tester.pumpAndSettle();
     expect(find.text('Psaume 127'), findsOneWidget);
     expect(find.text('Les pèlerinages.'), findsOneWidget);
+  });
+
+  testWidgets('ne signale à la page que le livre affiché', (tester) async {
+    final loaded = <String?>[];
+    void onLoaded(BookContext? data) => loaded.add(data?.book);
+    await tester.pumpWidget(page('Genèse', 10, service, onLoaded: onLoaded));
+    await tester.pumpWidget(page('Psaume', 127, service, onLoaded: onLoaded));
+    service.answers['Genèse']!.complete(genesis);
+    service.answers['Psaume']!.complete(psalms);
+    await tester.pump();
+    expect(loaded, ['Psaume']);
   });
 
   testWidgets('disparaît dès que l\'on passe à un livre sans contexte',
