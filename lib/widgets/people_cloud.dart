@@ -71,7 +71,8 @@ class _PeopleCloudState extends State<PeopleCloud> {
   Map<int, TextPainter> _names = const {};
   List<TextPainter> _eras = const [];
 
-  Size get _cloud => Size(widget.graph.width, widget.graph.height);
+  /// Un peu de vide en bas : les boutons ne cachent pas les derniers noms.
+  Size get _cloud => Size(widget.graph.width, widget.graph.height + 90);
 
   @override
   void didChangeDependencies() {
@@ -249,12 +250,15 @@ class _CloudPainter extends CustomPainter {
     final screen = Offset.zero & size;
     final near = screen.inflate(60);
 
+    final taken = <Rect>[];
     for (final (i, era) in graph.eras.indexed) {
       final y = view.toScreen(Offset(0, era.top)).dy;
       if (y < -20 || y > size.height) continue;
       canvas.drawLine(Offset(0, y), Offset(size.width, y),
           Paint()..color = scheme.outlineVariant);
-      eras[i].paint(canvas, Offset(12, y + 6));
+      final title = Offset(12, y + 6) & eras[i].size;
+      eras[i].paint(canvas, title.topLeft);
+      taken.add(title);
     }
 
     for (final e in graph.cloudEdges) {
@@ -276,36 +280,58 @@ class _CloudPainter extends CustomPainter {
       for (final p in graph.majors)
         if (near.contains(view.toScreen(p.position!))) p,
     ]..sort((a, b) => graph.degreeOf(b).compareTo(graph.degreeOf(a)));
-    final taken = <Rect>[];
+    final dots = <Rect>[];
     for (final p in people) {
       final at = view.toScreen(p.position!);
       final radius = _radius(p);
       canvas
         ..drawCircle(at, radius + 1.5, Paint()..color = background)
         ..drawCircle(at, radius, Paint()..color = scheme.primary);
-      taken.add(Rect.fromCircle(center: at, radius: radius));
+      dots.add(Rect.fromCircle(center: at, radius: radius));
     }
     for (final p in people) {
       final label = names[p.id]!;
       final at = view.toScreen(p.position!);
-      final r = _radius(p) + 2;
-      final w = label.width, h = label.height;
-      for (final spot in [
-        Offset(at.dx - w / 2, at.dy + r),
-        Offset(at.dx - w / 2, at.dy - r - h),
-      ]) {
-        final rect = spot & Size(w, h);
-        if (taken.any((t) => t.overlaps(rect.deflate(1)))) continue;
-        canvas.drawRRect(
-            RRect.fromRectAndRadius(
-                rect.inflate(1), const Radius.circular(4)),
-            Paint()..color = background.withValues(alpha: 0.75));
-        label.paint(canvas, spot);
-        taken.add(rect);
-        break;
-      }
+      final rect = _labelRect(p, at, label.size, screen, dots, taken);
+      if (rect == null) continue;
+      canvas.drawRRect(
+          RRect.fromRectAndRadius(rect.inflate(1), const Radius.circular(4)),
+          Paint()..color = background.withValues(alpha: 0.75));
+      label.paint(canvas, rect.topLeft);
+      taken.add(rect);
     }
   }
+
+  /// Place libre pour un nom : dessous, dessus, à droite ou à gauche.
+  Rect? _labelRect(Person p, Offset at, Size label, Rect screen,
+      List<Rect> dots, List<Rect> taken) {
+    final r = _radius(p) + 2;
+    final w = label.width, h = label.height;
+    var x = at.dx - w / 2;
+    if (screen.contains(at) && w + 4 < screen.width) {
+      x = x.clamp(2.0, screen.width - w - 2);
+    }
+    final rects = [
+      Offset(x, at.dy + r) & label,
+      Offset(x, at.dy - r - h) & label,
+      Offset(at.dx + r + 2, at.dy - h / 2) & label,
+      Offset(at.dx - r - 2 - w, at.dy - h / 2) & label,
+    ];
+    bool free(Rect rect, List<Rect> others) =>
+        !others.any((o) => o.overlaps(rect.deflate(1)));
+    for (final rect in rects) {
+      if (free(rect, taken) && free(rect, dots)) return rect;
+    }
+    // Un personnage central reste nommé, quitte à mordre sur un point voisin.
+    if (graph.degreeOf(p) >= _alwaysNamed) {
+      for (final rect in rects) {
+        if (free(rect, taken)) return rect;
+      }
+    }
+    return null;
+  }
+
+  static const int _alwaysNamed = 10;
 
   double _radius(Person p) =>
       4 + math.min(6.0, math.sqrt(graph.degreeOf(p)) * 1.2);

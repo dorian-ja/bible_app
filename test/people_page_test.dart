@@ -137,11 +137,13 @@ void main() {
     await tester.tap(find.widgetWithText(FilterChip, 'Conflit'));
     await tester.pumpAndSettle();
     expect(around('David'), findsNothing);
-    expect(
+    // La fiche garde la liste complète.
+    await tester.scrollUntilVisible(
         find.descendant(
             of: find.byType(PersonDetails), matching: find.text('David')),
-        findsOneWidget,
-        reason: 'la fiche garde la liste complète');
+        80,
+        scrollable: find.descendant(
+            of: find.byType(PersonDetails), matching: find.byType(Scrollable)));
   });
 
   testWidgets('un verset touché ouvre la lecture', (tester) async {
@@ -150,6 +152,8 @@ void main() {
     await tester.scrollUntilVisible(find.text('1 Samuel 17:49–51'), 80,
         scrollable: find.descendant(
             of: find.byType(PersonDetails), matching: find.byType(Scrollable)));
+    await tester.ensureVisible(find.text('1 Samuel 17:49–51'));
+    await tester.pumpAndSettle();
     await tester.tap(find.text('1 Samuel 17:49–51'));
     await tester.pumpAndSettle();
     expect(read.single.label, '1 Samuel 17:49–51');
