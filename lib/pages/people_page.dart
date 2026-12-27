@@ -25,8 +25,9 @@ class _PeoplePageState extends State<PeoplePage> {
   final List<Person> _path = [];
   Set<LinkKind> _kinds = LinkKind.values.toSet();
 
+  // L'erreur est affichée par le FutureBuilder, même si elle le devance.
   Future<PeopleGraph> _load() =>
-      (widget.service ?? PeopleService.instance).load();
+      (widget.service ?? PeopleService.instance).load()..ignore();
 
   void _open(Person person) {
     if (_path.isNotEmpty && _path.last == person) return;

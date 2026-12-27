@@ -314,8 +314,10 @@ class _CloudPainter extends CustomPainter {
     final rects = [
       Offset(x, at.dy + r) & label,
       Offset(x, at.dy - r - h) & label,
-      Offset(at.dx + r + 2, at.dy - h / 2) & label,
-      Offset(at.dx - r - 2 - w, at.dy - h / 2) & label,
+      // Jamais de nom coupé par le bord de l'écran.
+      if (at.dx + r + w + 4 < screen.width)
+        Offset(at.dx + r + 2, at.dy - h / 2) & label,
+      if (at.dx - r - w - 4 > 0) Offset(at.dx - r - 2 - w, at.dy - h / 2) & label,
     ];
     bool free(Rect rect, List<Rect> others) =>
         !others.any((o) => o.overlaps(rect.deflate(1)));
