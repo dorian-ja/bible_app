@@ -1,0 +1,31 @@
+{
+ "book": "Nahum",
+ "intro": [
+  {
+   "title": "Cadre historique",
+   "text": [
+    "L'empire assyrien, avec sa capitale Ninive, domine tout le Proche-Orient. Juda lui est soumis. Ninive tombe en 612 av. J.-C."
+   ]
+  },
+  {
+   "title": "Date",
+   "text": [
+    "Le livre cite la prise de Thèbes, en Egypte (663 av. J.-C.), et annonce celle de Ninive (612). On le situe entre ces deux dates. On ne sait rien d'autre de Nahum."
+   ]
+  }
+ ],
+ "notes": [
+  {"c": 1, "v": 1, "c2": 1, "v2": 1, "type": "Lieu", "text": ["Ninive est devenue la capitale de l'empire assyrien peu après 705 av. J.-C. Elle a été détruite en 612. L'emplacement d'Elkosch est inconnu."]},
+  {"c": 1, "v": 4, "c2": 1, "v2": 4, "type": "Lieu", "text": ["Basan, le Carmel et le Liban étaient connus pour leur verdure et leurs forêts."]},
+  {"c": 1, "v": 12, "c2": 1, "v2": 12, "type": "Pouvoir", "text": ["En 701 av. J.-C., le roi d'Assyrie Sanchérib avait ravagé Juda et exigé un tribut. L'empire assyrien s'est effondré entre 625 et 605."]},
+  {"c": 2, "v": 4, "c2": 2, "v2": 4, "type": "Pouvoir", "text": ["Les chars de guerre assyriens étaient redoutés."]},
+  {"c": 2, "v": 5, "c2": 2, "v2": 5, "type": "Objet", "text": ["Le mot traduit par « défense » est obscur. Il désigne peut-être un abri qui protégeait les soldats des projectiles, près des murs."]},
+  {"c": 2, "v": 6, "c2": 2, "v2": 6, "type": "Lieu", "text": ["Une rivière traversait Ninive et des barrages retenaient l'eau. Les assaillants l'ont peut-être lâchée contre les murs."]},
+  {"c": 2, "v": 7, "c2": 2, "v2": 7, "type": "Coutume", "text": ["Se frapper la poitrine était un signe courant de deuil."]},
+  {"c": 2, "v": 11, "c2": 2, "v2": 13, "type": "Culture", "text": ["Les rois d'Assyrie se comparaient à des lions. Leurs palais montrent des scènes de chasse au lion."]},
+  {"c": 3, "v": 1, "c2": 3, "v2": 1, "type": "Pouvoir", "text": ["Les Assyriens montraient eux-mêmes leur cruauté envers les prisonniers dans leurs récits et leurs images."]},
+  {"c": 3, "v": 8, "c2": 3, "v2": 8, "type": "Lieu", "text": ["No-Amon est Thèbes, l'ancienne capitale de l'Egypte, au bord du Nil."]},
+  {"c": 3, "v": 9, "c2": 3, "v2": 10, "type": "Époque", "text": ["Les Assyriens ont pris Thèbes en 663 av. J.-C. L'Ethiopie, Puth et les Libyens étaient ses alliés."]},
+  {"c": 3, "v": 16, "c2": 3, "v2": 16, "type": "Pouvoir", "text": ["Le commerce assyrien s'étendait à tout le Proche-Orient."]}
+ ]
+}

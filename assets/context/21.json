@@ -1,0 +1,26 @@
+{
+ "book": "Ecclésiaste",
+ "intro": [
+  {
+   "title": "Cadre",
+   "text": [
+    "Le livre se place au temps d'un roi riche et puissant de Jérusalem. Cela évoque le règne de Salomon, une époque de paix, de commerce et de grandes constructions."
+   ]
+  },
+  {
+   "title": "Auteur",
+   "text": [
+    "Celui qui parle se présente comme « fils de David ». La tradition y voit Salomon. Son nom hébreu, Qohélet, signifie « celui qui parle à l'assemblée ». C'est aussi le sens d'« Ecclésiaste » en grec.",
+    "Beaucoup de spécialistes pensent que le livre est plus tardif."
+   ]
+  }
+ ],
+ "notes": [
+  {"c": 2, "v": 4, "c2": 2, "v2": 8, "type": "Pouvoir", "text": ["Salomon a fait construire des palais, des villes et des forteresses."]},
+  {"c": 2, "v": 8, "c2": 2, "v2": 8, "type": "Pouvoir", "text": ["Les richesses venaient du commerce, des cadeaux des rois voisins et des impôts."]},
+  {"c": 3, "v": 2, "c2": 3, "v2": 8, "type": "Coutume", "text": ["En temps de deuil, on avait coutume au Proche-Orient de déchirer ses vêtements."]},
+  {"c": 3, "v": 16, "c2": 3, "v2": 16, "type": "Coutume", "text": ["Les anciens rendaient la justice aux portes de la ville."]},
+  {"c": 9, "v": 10, "c2": 9, "v2": 10, "type": "Culture", "text": ["Dans l'Ancien Testament, le séjour des morts est la demeure des défunts."]},
+  {"c": 12, "v": 5, "c2": 12, "v2": 5, "type": "Objet", "text": ["La câpre passait dans l'Antiquité pour un aphrodisiaque."]}
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "book": "Apocalypse",
+ "intro": [
+  {
+   "title": "Cadre historique",
+   "text": [
+    "Le livre s'adresse à sept villes de la province romaine d'Asie, dans l'ouest de la Turquie actuelle. On y rend un culte à l'empereur, et le refuser expose à des sanctions.",
+    "Il emploie beaucoup d'images, comme d'autres écrits juifs de l'époque appelés apocalypses."
+   ]
+  },
+  {
+   "title": "Auteur et date",
+   "text": [
+    "L'auteur se nomme Jean. Il écrit depuis Patmos, une île où Rome envoyait des exilés.",
+    "Le livre daterait des années 90 apr. J.-C., sous l'empereur Domitien. Certains pensent plutôt aux années 60, sous Néron."
+   ]
+  }
+ ],
+ "notes": [
+  {"c": 1, "v": 9, "c2": 1, "v2": 9, "type": "Lieu", "text": ["Patmos est une île de la mer Egée, au large de l'Asie mineure. Les Romains y envoyaient des prisonniers et des exilés."]},
+  {"c": 2, "v": 1, "c2": 2, "v2": 1, "type": "Lieu", "text": ["Ephèse était la ville principale de la province d'Asie, dans la Turquie actuelle. Elle était très riche et abritait le temple de Diane."]},
+  {"c": 2, "v": 6, "c2": 2, "v2": 6, "type": "Culture", "text": ["On sait peu de choses sur les Nicolaïtes."]},
+  {"c": 2, "v": 8, "c2": 2, "v2": 8, "type": "Lieu", "text": ["Smyrne était un port. C'est aujourd'hui Izmir, en Turquie. La ville a été détruite et reconstruite plusieurs fois."]},
+  {"c": 2, "v": 12, "c2": 2, "v2": 17, "type": "Lieu", "text": ["Pergame a été la première capitale de la province d'Asie. Elle était connue pour sa grande bibliothèque et son parchemin."]},
+  {"c": 2, "v": 13, "c2": 2, "v2": 13, "type": "Culture", "text": ["Le « trône de Satan » désigne peut-être le grand autel de Zeus, le temple de l'empereur ou celui d'Asclépios, dont l'emblème était un serpent."]},
+  {"c": 2, "v": 17, "c2": 2, "v2": 17, "type": "Objet", "text": ["Les vainqueurs des jeux recevaient souvent une pierre blanche. Une telle pierre pouvait aussi servir d'entrée à une fête."]},
+  {"c": 2, "v": 18, "c2": 2, "v2": 18, "type": "Lieu", "text": ["Thyatire était connue pour ses artisans, surtout ses tisserands et ses teinturiers."]},
+  {"c": 3, "v": 1, "c2": 3, "v2": 1, "type": "Lieu", "text": ["Sardes se trouvait à environ 80 km à l'est de Smyrne. Une importante communauté juive y vivait."]},
+  {"c": 3, "v": 2, "c2": 3, "v2": 3, "type": "Époque", "text": ["Sardes avait déjà été prise deux fois par surprise : par Cyrus au VIe siècle av. J.-C., puis par Antiochus III."]},
+  {"c": 3, "v": 7, "c2": 3, "v2": 7, "type": "Lieu", "text": ["Philadelphie était entourée de plaines fertiles. De violents tremblements de terre la secouaient souvent."]},
+  {"c": 3, "v": 14, "c2": 3, "v2": 14, "type": "Lieu", "text": ["Laodicée se trouvait à environ 65 km au sud-est de Philadelphie. C'était un grand centre de commerce."]},
+  {"c": 3, "v": 15, "c2": 3, "v2": 16, "type": "Lieu", "text": ["Hiérapolis avait des sources chaudes, et Colosses une eau fraîche. Celle de Laodicée était tiède et désagréable."]},
+  {"c": 3, "v": 18, "c2": 3, "v2": 18, "type": "Objet", "text": ["Laodicée vendait des tissus de laine noire. Elle était aussi connue pour son collyre, un remède pour les yeux."]},
+  {"c": 4, "v": 5, "c2": 4, "v2": 5, "type": "Coutume", "text": ["Dans l'Antiquité, des torches brûlaient devant les souverains, en signe d'autorité."]},
+  {"c": 6, "v": 5, "c2": 6, "v2": 6, "type": "Mesure", "text": ["Un denier était le salaire d'une journée de travail. Une mesure de blé à ce prix était très chère."]},
+  {"c": 7, "v": 1, "c2": 7, "v2": 3, "type": "Coutume", "text": ["Dans l'Antiquité, un sceau ou un tatouage marquait la propriété."]},
+  {"c": 7, "v": 9, "c2": 7, "v2": 9, "type": "Objet", "text": ["Les robes blanches et les branches de palmier étaient des signes de victoire."]},
+  {"c": 9, "v": 13, "c2": 9, "v2": 14, "type": "Objet", "text": ["On a retrouvé des autels anciens avec des cornes aux quatre coins.", "Au-delà de l'Euphrate se trouvaient l'Assyrie et Babylone, qui avaient vaincu Israël et Juda."]},
+  {"c": 11, "v": 2, "c2": 11, "v2": 3, "type": "Lieu", "text": ["La cour extérieure du Temple de Jérusalem était ouverte aux non-Juifs."]},
+  {"c": 11, "v": 3, "c2": 11, "v2": 3, "type": "Objet", "text": ["Le sac, un tissu grossier, était un vêtement de deuil."]},
+  {"c": 11, "v": 9, "c2": 11, "v2": 9, "type": "Coutume", "text": ["Laisser un corps sans sépulture était un grand déshonneur."]},
+  {"c": 13, "v": 2, "c2": 13, "v2": 2, "type": "Pouvoir", "text": ["Au premier siècle, les empereurs romains se présentaient de plus en plus comme des dieux."]},
+  {"c": 13, "v": 3, "c2": 13, "v2": 3, "type": "Culture", "text": ["Certains y voient une allusion à l'empereur Néron, mort en 68. Une tradition disait qu'il reviendrait."]},
+  {"c": 13, "v": 13, "c2": 13, "v2": 15, "type": "Pouvoir", "text": ["Le culte de l'empereur était pratiqué dans tout l'empire romain. Le refuser pouvait être puni."]},
+  {"c": 13, "v": 18, "c2": 13, "v2": 18, "type": "Culture", "text": ["Dans l'Antiquité, les lettres servaient aussi de chiffres. Certains manuscrits portent 616 au lieu de 666."]},
+  {"c": 14, "v": 8, "c2": 14, "v2": 8, "type": "Lieu", "text": ["« Babylone » désigne probablement Rome."]},
+  {"c": 14, "v": 18, "c2": 14, "v2": 20, "type": "Lieu", "text": ["On construisait les pressoirs hors des villes.", "Mille six cents stades font environ 290 km."]},
+  {"c": 16, "v": 12, "c2": 16, "v2": 12, "type": "Lieu", "text": ["L'Euphrate était la frontière est de l'empire romain."]},
+  {"c": 16, "v": 16, "c2": 16, "v2": 16, "type": "Lieu", "text": ["Harmaguédon vient sans doute de l'hébreu « montagne de Meguiddo ». Cette forteresse gardait la route entre l'Egypte et la Mésopotamie. De nombreuses batailles y ont eu lieu."]},
+  {"c": 17, "v": 9, "c2": 17, "v2": 9, "type": "Lieu", "text": ["Rome était bâtie sur sept collines."]},
+  {"c": 17, "v": 10, "c2": 17, "v2": 11, "type": "Pouvoir", "text": ["Ces rois sont peut-être des empereurs romains. En partant d'Auguste, le cinquième est Néron. Le sixième est Vespasien, si l'on ne compte pas trois empereurs au règne très court."]},
+  {"c": 18, "v": 13, "c2": 18, "v2": 13, "type": "Pouvoir", "text": ["Rome avait un énorme marché d'esclaves. Selon certains historiens, ils formaient près de 20 % de la population."]},
+  {"c": 18, "v": 17, "c2": 18, "v2": 19, "type": "Pouvoir", "text": ["Rome avait débarrassé la Méditerranée des pirates. Le commerce par mer s'était beaucoup développé."]},
+  {"c": 18, "v": 21, "c2": 18, "v2": 21, "type": "Objet", "text": ["De lourdes meules de pierre écrasaient le grain ou les olives."]},
+  {"c": 20, "v": 4, "c2": 20, "v2": 4, "type": "Pouvoir", "text": ["La décapitation était la peine de mort habituelle des citoyens romains."]},
+  {"c": 21, "v": 1, "c2": 21, "v2": 1, "type": "Culture", "text": ["Dans l'Antiquité, la mer évoquait le chaos."]},
+  {"c": 21, "v": 17, "c2": 21, "v2": 17, "type": "Mesure", "text": ["Une coudée est la longueur de l'avant-bras, environ 45 cm."]},
+  {"c": 21, "v": 24, "c2": 21, "v2": 25, "type": "Coutume", "text": ["On fermait les portes des villes, surtout la nuit, pour se protéger des ennemis."]}
+ ]
+}

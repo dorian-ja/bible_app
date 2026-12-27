@@ -1,0 +1,28 @@
+{
+ "book": "1 Timothée",
+ "intro": [
+  {
+   "title": "Cadre historique",
+   "text": [
+    "Timothée est à Ephèse, grande ville d'Asie mineure. La lettre parle de l'organisation d'une église au premier siècle."
+   ]
+  },
+  {
+   "title": "Auteur et date",
+   "text": [
+    "La lettre porte le nom de Paul, mais son auteur est très discuté. Si elle est de Paul, elle date d'environ 62–65 apr. J.-C."
+   ]
+  }
+ ],
+ "notes": [
+  {"c": 2, "v": 8, "c2": 2, "v2": 8, "type": "Coutume", "text": ["Lever les mains était une posture ancienne de prière."]},
+  {"c": 3, "v": 1, "c2": 3, "v2": 1, "type": "Culture", "text": ["« Evêque » traduit un mot grec qui veut dire « surveillant ». Il désignait un responsable religieux, civil ou militaire."]},
+  {"c": 3, "v": 2, "c2": 3, "v2": 2, "type": "Coutume", "text": ["L'hospitalité était un devoir essentiel dans le monde antique."]},
+  {"c": 3, "v": 4, "c2": 3, "v2": 5, "type": "Coutume", "text": ["Une maison réunissait la famille, mais aussi d'autres personnes, comme les serviteurs."]},
+  {"c": 3, "v": 8, "c2": 3, "v2": 13, "type": "Culture", "text": ["« Diacre » vient d'un mot grec qui veut dire « serviteur »."]},
+  {"c": 4, "v": 14, "c2": 4, "v2": 14, "type": "Coutume", "text": ["Imposer les mains à quelqu'un signifiait qu'on le reconnaissait dans sa charge et qu'on le bénissait."]},
+  {"c": 5, "v": 3, "c2": 5, "v2": 16, "type": "Coutume", "text": ["Une veuve sans famille et sans argent n'avait aucune aide de la société."]},
+  {"c": 5, "v": 23, "c2": 5, "v2": 23, "type": "Coutume", "text": ["Le vin était parfois conseillé comme remède."]},
+  {"c": 6, "v": 5, "c2": 6, "v2": 5, "type": "Coutume", "text": ["Beaucoup d'enseignants voyageaient de ville en ville et se faisaient payer."]}
+ ]
+}

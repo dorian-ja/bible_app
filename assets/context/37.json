@@ -1,0 +1,28 @@
+{
+ "book": "Aggée",
+ "intro": [
+  {
+   "title": "Cadre historique",
+   "text": [
+    "Des Juifs sont rentrés de Babylone depuis 538 av. J.-C., mais la reconstruction du Temple est arrêtée. La région est une petite province pauvre de l'empire perse."
+   ]
+  },
+  {
+   "title": "Date",
+   "text": [
+    "Les quatre messages d'Aggée datent d'août à décembre 520 av. J.-C. Le Temple est achevé en 515."
+   ]
+  }
+ ],
+ "notes": [
+  {"c": 1, "v": 1, "c2": 1, "v2": 1, "type": "Époque", "text": ["La deuxième année de Darius Ier est 520 av. J.-C. La Judée faisait partie de l'empire perse."]},
+  {"c": 1, "v": 1, "c2": 1, "v2": 1, "type": "Pouvoir", "text": ["Zorobabel était le gouverneur nommé par les Perses. Josué était le grand prêtre."]},
+  {"c": 1, "v": 2, "c2": 1, "v2": 2, "type": "Époque", "text": ["Les travaux du Temple étaient arrêtés depuis plus de quinze ans. Les mauvaises récoltes avaient appauvri le pays."]},
+  {"c": 1, "v": 8, "c2": 1, "v2": 8, "type": "Lieu", "text": ["Le bois de charpente manquait autour de Jérusalem. Il venait surtout du Liban."]},
+  {"c": 2, "v": 1, "c2": 2, "v2": 1, "type": "Coutume", "text": ["Ce jour était le dernier de la fête des tabernacles."]},
+  {"c": 2, "v": 3, "c2": 2, "v2": 3, "type": "Époque", "text": ["Le premier Temple avait été détruit en 586 av. J.-C. Quelques personnes âgées l'avaient encore connu."]},
+  {"c": 2, "v": 13, "c2": 2, "v2": 13, "type": "Coutume", "text": ["Selon la loi d'Israël, toucher un mort rendait impur."]},
+  {"c": 2, "v": 21, "c2": 2, "v2": 21, "type": "Pouvoir", "text": ["Zorobabel descendait du roi David."]},
+  {"c": 2, "v": 23, "c2": 2, "v2": 23, "type": "Objet", "text": ["Une bague gravée servait à sceller les documents officiels. Elle représentait l'autorité du roi."]}
+ ]
+}

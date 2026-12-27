@@ -1,0 +1,63 @@
+{
+ "book": "Esdras",
+ "intro": [
+  {
+   "title": "Cadre historique",
+   "text": [
+    "Les Babyloniens ont détruit Jérusalem en 586 av. J.-C. et déporté une partie du peuple. En 539, les Perses prennent Babylone. Dès 538, le roi Cyrus autorise les Juifs à rentrer.",
+    "Le Temple est rebâti entre 520 et 515. Esdras arrive à Jérusalem en 458 av. J.-C."
+   ]
+  },
+  {
+   "title": "Auteur",
+   "text": [
+    "Selon la tradition, Esdras a écrit les livres d'Esdras et de Néhémie, qui formaient un seul ouvrage. Le livre cite des lettres officielles, en partie en araméen."
+   ]
+  }
+ ],
+ "notes": [
+  {"c": 1, "v": 1, "c2": 1, "v2": 1, "type": "Époque", "text": ["Cyrus II a régné sur la Perse de 559 à 530 av. J.-C. Ses troupes ont pris Babylone en octobre 539 av. J.-C."]},
+  {"c": 1, "v": 2, "c2": 1, "v2": 2, "type": "Pouvoir", "text": ["Dans un texte destiné aux Babyloniens, Cyrus se dit de même choisi par leur dieu Marduk."]},
+  {"c": 1, "v": 3, "c2": 1, "v2": 3, "type": "Pouvoir", "text": ["Les Assyriens et les Babyloniens déportaient les peuples vaincus. Les Perses ont autorisé des retours."]},
+  {"c": 1, "v": 5, "c2": 1, "v2": 6, "type": "Culture", "text": ["Des documents montrent que beaucoup de Juifs sont restés à Babylone, où ils avaient maisons, commerces et familles."]},
+  {"c": 1, "v": 8, "c2": 1, "v2": 8, "type": "Pouvoir", "text": ["Scheschbatsar est peut-être un autre nom de Zorobabel. Plus probablement, Zorobabel lui a succédé comme gouverneur."]},
+  {"c": 2, "v": 3, "c2": 2, "v2": 20, "type": "Coutume", "text": ["Dans le Proche-Orient ancien, on définissait une personne par sa famille ou par sa ville."]},
+  {"c": 2, "v": 41, "c2": 2, "v2": 42, "type": "Coutume", "text": ["Les chantres jouaient des instruments et chantaient dans le Temple pour le service du culte. Les portiers surveillaient les entrées du Temple."]},
+  {"c": 2, "v": 43, "c2": 2, "v2": 54, "type": "Coutume", "text": ["Les Néthiniens étaient des serviteurs du Temple. Ils aidaient les Lévites, en portant l'eau et le bois."]},
+  {"c": 2, "v": 59, "c2": 2, "v2": 60, "type": "Coutume", "text": ["Les familles gardaient avec soin leurs listes d'ancêtres."]},
+  {"c": 2, "v": 61, "c2": 2, "v2": 63, "type": "Objet", "text": ["L'urim et le thummim servaient à consulter Dieu. On ne sait pas exactement comment : c'était sans doute une sorte de tirage au sort."]},
+  {"c": 2, "v": 69, "c2": 2, "v2": 69, "type": "Mesure", "text": ["La darique est une pièce d'or. Elle valait environ un mois de solde. La mine d'argent pesait un peu plus de 500 grammes."]},
+  {"c": 3, "v": 1, "c2": 3, "v2": 1, "type": "Coutume", "text": ["Le septième mois, au début de l'automne, comptait trois fêtes : celle des trompettes, le jour des expiations et la fête des tabernacles."]},
+  {"c": 3, "v": 3, "c2": 3, "v2": 3, "type": "Lieu", "text": ["Les habitants du pays descendaient en partie de peuples installés là par les rois d'Assyrie."]},
+  {"c": 3, "v": 4, "c2": 3, "v2": 4, "type": "Coutume", "text": ["La fête des tabernacles durait sept jours. Elle rappelait la vie sous les tentes dans le désert."]},
+  {"c": 3, "v": 7, "c2": 3, "v2": 7, "type": "Lieu", "text": ["Juda n'avait pas de grands arbres. On faisait venir le bois et les artisans de Phénicie."]},
+  {"c": 3, "v": 8, "c2": 3, "v2": 8, "type": "Époque", "text": ["La deuxième année après le retour est sans doute 536 av. J.-C."]},
+  {"c": 4, "v": 2, "c2": 4, "v2": 2, "type": "Pouvoir", "text": ["Esar-Haddon a régné sur l'Assyrie de 680 à 669 av. J.-C."]},
+  {"c": 4, "v": 5, "c2": 4, "v2": 5, "type": "Époque", "text": ["Cyrus est mort en 530 av. J.-C. Darius Ier est devenu roi en 521. La reconstruction du Temple a duré de 520 à 515."]},
+  {"c": 4, "v": 6, "c2": 4, "v2": 23, "type": "Époque", "text": ["Ce passage parle de faits plus tardifs, sous Xerxès (486–465 av. J.-C.) et Artaxerxès Ier (465–424 av. J.-C.). Assuérus est le nom hébreu de Xerxès."]},
+  {"c": 4, "v": 7, "c2": 4, "v2": 7, "type": "Culture", "text": ["L'araméen était la langue de l'administration dans l'empire perse."]},
+  {"c": 4, "v": 10, "c2": 4, "v2": 10, "type": "Lieu", "text": ["Osnappar est probablement le roi assyrien Assurbanipal. « De ce côté du fleuve » désigne la province à l'ouest de l'Euphrate : la Syrie, Israël et Juda."]},
+  {"c": 4, "v": 13, "c2": 4, "v2": 13, "type": "Pouvoir", "text": ["Le tribut était une somme fixe due chaque année. L'impôt était sans doute une taxe sur les ventes. Le droit de passage se payait pour utiliser les routes."]},
+  {"c": 4, "v": 15, "c2": 4, "v2": 16, "type": "Pouvoir", "text": ["Les Perses avaient accès aux archives babyloniennes."]},
+  {"c": 4, "v": 18, "c2": 4, "v2": 18, "type": "Culture", "text": ["La lettre a été traduite de l'araméen en perse pour le roi."]},
+  {"c": 4, "v": 19, "c2": 4, "v2": 20, "type": "Époque", "text": ["Jojakim s'était révolté contre Babylone vers 601 av. J.-C., et Sédécias vers 588."]},
+  {"c": 5, "v": 1, "c2": 5, "v2": 1, "type": "Époque", "text": ["Aggée a commencé à prophétiser fin août 520 av. J.-C., et Zacharie environ deux mois plus tard."]},
+  {"c": 5, "v": 8, "c2": 5, "v2": 8, "type": "Objet", "text": ["Mettre des rangs de bois entre les pierres limitait les dégâts des tremblements de terre."]},
+  {"c": 5, "v": 11, "c2": 5, "v2": 11, "type": "Culture", "text": ["« Dieu des cieux » était un titre que les Perses comprenaient : il désignait le dieu suprême."]},
+  {"c": 6, "v": 2, "c2": 6, "v2": 2, "type": "Lieu", "text": ["Achmetha, ou Ecbatane, était la résidence d'été du roi, à près de 500 km au nord-est de Babylone. La Médie est une région de montagnes au nord de la Perse."]},
+  {"c": 6, "v": 4, "c2": 6, "v2": 4, "type": "Pouvoir", "text": ["L'empire perse a financé d'autres temples, en Egypte et en Mésopotamie."]},
+  {"c": 6, "v": 11, "c2": 6, "v2": 12, "type": "Coutume", "text": ["Les décrets et inscriptions officiels se terminaient souvent par des malédictions contre ceux qui les violeraient."]},
+  {"c": 6, "v": 15, "c2": 6, "v2": 15, "type": "Époque", "text": ["Le Temple a été achevé en 515 av. J.-C., environ soixante-dix ans après la destruction du premier. Hérode l'a agrandi plus tard. Les Romains l'ont détruit en 70 apr. J.-C."]},
+  {"c": 6, "v": 22, "c2": 6, "v2": 22, "type": "Coutume", "text": ["La fête des pains sans levain durait sept jours, juste après la Pâque."]},
+  {"c": 7, "v": 1, "c2": 7, "v2": 1, "type": "Époque", "text": ["Esdras est arrivé à Jérusalem en 458 av. J.-C., plus de cinquante ans après l'achèvement du Temple."]},
+  {"c": 7, "v": 9, "c2": 7, "v2": 9, "type": "Mesure", "text": ["Le voyage de Babylone à Jérusalem faisait environ 1 300 km. Il a duré quatre mois."]},
+  {"c": 7, "v": 23, "c2": 7, "v2": 23, "type": "Culture", "text": ["Dans le Proche-Orient ancien, on pensait souvent que chaque pays dépendait de ses propres dieux. Un roi avait intérêt à les respecter."]},
+  {"c": 7, "v": 24, "c2": 7, "v2": 24, "type": "Pouvoir", "text": ["Les exonérations fiscales dont bénéficiait le personnel du Temple de Jérusalem étaient semblables aux mesures conciliantes accordées dans d'autres pays."]},
+  {"c": 7, "v": 25, "c2": 7, "v2": 26, "type": "Pouvoir", "text": ["Esdras devait faire appliquer à la fois la loi de Dieu et la loi perse."]},
+  {"c": 8, "v": 15, "c2": 8, "v2": 15, "type": "Lieu", "text": ["Le fleuve d'Ahava était un canal proche de Babylone."]},
+  {"c": 8, "v": 21, "c2": 8, "v2": 21, "type": "Lieu", "text": ["Les brigands étaient un danger réel sur cette longue route."]},
+  {"c": 9, "v": 4, "c2": 9, "v2": 4, "type": "Coutume", "text": ["L'offrande du soir avait lieu vers 15 heures."]},
+  {"c": 9, "v": 8, "c2": 9, "v2": 9, "type": "Pouvoir", "text": ["Les Perses laissaient les peuples déportés rentrer chez eux et rebâtir leurs temples."]},
+  {"c": 10, "v": 9, "c2": 10, "v2": 9, "type": "Lieu", "text": ["Le neuvième mois tombe en décembre, pendant la saison froide et pluvieuse."]}
+ ]
+}

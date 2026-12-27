@@ -1,0 +1,27 @@
+{
+ "book": "Éphésiens",
+ "intro": [
+  {
+   "title": "Cadre historique",
+   "text": [
+    "Ephèse est la capitale de la province romaine d'Asie, dans la Turquie actuelle. Le grand temple de Diane s'y trouve.",
+    "La lettre était peut-être destinée à plusieurs églises de la région."
+   ]
+  },
+  {
+   "title": "Auteur et date",
+   "text": [
+    "La lettre porte le nom de Paul, alors en prison. Une partie des spécialistes pense qu'un autre auteur l'a écrite. Si elle est de Paul, elle date de 53–56 ou de 60–62 apr. J.-C."
+   ]
+  }
+ ],
+ "notes": [
+  {"c": 1, "v": 22, "c2": 1, "v2": 22, "type": "Coutume", "text": ["Dans l'ancien Proche-Orient, on représentait le roi vainqueur le pied posé sur le cou de son ennemi."]},
+  {"c": 2, "v": 11, "c2": 2, "v2": 11, "type": "Coutume", "text": ["Les Juifs appelaient les autres peuples « incirconcis ». La circoncision était le signe de leur alliance avec Dieu."]},
+  {"c": 2, "v": 14, "c2": 2, "v2": 14, "type": "Lieu", "text": ["Un mur bas entourait une partie du Temple de Jérusalem. Les non-Juifs n'avaient pas le droit de le dépasser."]},
+  {"c": 2, "v": 20, "c2": 2, "v2": 20, "type": "Objet", "text": ["La pierre angulaire est la pierre la plus importante des fondations."]},
+  {"c": 3, "v": 1, "c2": 3, "v2": 1, "type": "Époque", "text": ["La lettre se présente comme écrite par Paul en prison."]},
+  {"c": 6, "v": 14, "c2": 6, "v2": 17, "type": "Objet", "text": ["Ces armes sont celles d'un soldat romain."]},
+  {"c": 6, "v": 16, "c2": 6, "v2": 16, "type": "Objet", "text": ["On trempait parfois les flèches dans du goudron, puis on les enflammait avant de tirer."]}
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "book": "Amos",
+ "intro": [
+  {
+   "title": "Cadre historique",
+   "text": [
+    "Amos vient de Juda, mais il parle dans le royaume du nord, surtout à Béthel, peu avant 753 av. J.-C. Sous Jéroboam II, le pays est puissant. Les riches s'enrichissent et les pauvres sont écrasés de dettes."
+   ]
+  },
+  {
+   "title": "Auteur",
+   "text": [
+    "Amos était éleveur à Tekoa et cultivait des sycomores. Il n'était pas prophète de métier."
+   ]
+  }
+ ],
+ "notes": [
+  {"c": 1, "v": 1, "c2": 1, "v2": 1, "type": "Époque", "text": ["Ozias a régné sur Juda de 792 à 740 av. J.-C., et Jéroboam II sur Israël de 793 à 753."]},
+  {"c": 1, "v": 1, "c2": 1, "v2": 1, "type": "Lieu", "text": ["Tekoa était un village de Juda, au sud de Jérusalem. Amos était éleveur, et non prophète de métier."]},
+  {"c": 1, "v": 2, "c2": 1, "v2": 2, "type": "Lieu", "text": ["Le Carmel, près de la mer, reste vert même quand le reste du pays est sec."]},
+  {"c": 1, "v": 3, "c2": 1, "v2": 3, "type": "Objet", "text": ["Des traîneaux à pointes servaient à battre le blé. L'image évoque la cruauté de la guerre."]},
+  {"c": 1, "v": 3, "c2": 1, "v2": 5, "type": "Lieu", "text": ["Damas était la capitale de la Syrie. Galaad était le territoire d'Israël à l'est du Jourdain."]},
+  {"c": 1, "v": 4, "c2": 1, "v2": 4, "type": "Pouvoir", "text": ["Hazaël a régné à Damas d'environ 843 à 802 av. J.-C. Ben-Hadad était son fils. Les armées incendiaient les villes conquises."]},
+  {"c": 1, "v": 5, "c2": 1, "v2": 5, "type": "Lieu", "text": ["Les Syriens venaient de Kir, un lieu mal connu, peut-être en Mésopotamie."]},
+  {"c": 1, "v": 6, "c2": 1, "v2": 6, "type": "Lieu", "text": ["Gaza, une ville philistine, contrôlait la route entre l'Egypte et l'Asie. On y vendait des prisonniers comme esclaves."]},
+  {"c": 1, "v": 8, "c2": 1, "v2": 8, "type": "Lieu", "text": ["Asdod, Askalon, Ekron et Gaza étaient des villes philistines. Gath n'est pas citée : elle avait déjà été prise."]},
+  {"c": 1, "v": 9, "c2": 1, "v2": 9, "type": "Lieu", "text": ["Tyr était l'un des grands ports de Phénicie. On y faisait aussi le commerce des esclaves."]},
+  {"c": 1, "v": 10, "c2": 1, "v2": 10, "type": "Lieu", "text": ["La partie principale de Tyr se trouvait sur une île, difficile à prendre."]},
+  {"c": 1, "v": 12, "c2": 1, "v2": 12, "type": "Lieu", "text": ["Théman et Botsra étaient de grandes villes d'Edom."]},
+  {"c": 1, "v": 14, "c2": 1, "v2": 14, "type": "Lieu", "text": ["Rabba était la capitale des Ammonites, à l'est du Jourdain."]},
+  {"c": 2, "v": 1, "c2": 2, "v2": 1, "type": "Coutume", "text": ["Priver un mort de sépulture, en brûlant ses os, était une grave offense."]},
+  {"c": 2, "v": 2, "c2": 2, "v2": 3, "type": "Lieu", "text": ["Kerijoth était une ville de Moab. Une stèle moabite la cite comme lieu de culte du dieu Kemosch."]},
+  {"c": 2, "v": 5, "c2": 2, "v2": 5, "type": "Époque", "text": ["Les Babyloniens ont incendié Jérusalem en 586 av. J.-C."]},
+  {"c": 2, "v": 6, "c2": 2, "v2": 6, "type": "Coutume", "text": ["Une personne très pauvre pouvait être vendue comme esclave pour une petite dette. La paire de souliers évoque une somme infime ou le geste qui concluait un accord."]},
+  {"c": 2, "v": 8, "c2": 2, "v2": 8, "type": "Coutume", "text": ["Un manteau pris en gage devait être rendu avant la nuit."]},
+  {"c": 2, "v": 9, "c2": 2, "v2": 9, "type": "Lieu", "text": ["« Amoréens » désigne ici tous les anciens habitants de Canaan."]},
+  {"c": 2, "v": 11, "c2": 2, "v2": 12, "type": "Coutume", "text": ["Les nazaréens faisaient vœu de ne pas boire de vin."]},
+  {"c": 3, "v": 9, "c2": 3, "v2": 9, "type": "Lieu", "text": ["Asdod représente ici les Philistins."]},
+  {"c": 3, "v": 14, "c2": 3, "v2": 14, "type": "Culture", "text": ["Béthel était le sanctuaire officiel du royaume du nord. Un veau d'or s'y trouvait."]},
+  {"c": 3, "v": 15, "c2": 3, "v2": 15, "type": "Objet", "text": ["Des archéologues ont trouvé à Samarie des plaques d'ivoire qui décoraient des meubles ou des murs."]},
+  {"c": 4, "v": 1, "c2": 4, "v2": 1, "type": "Lieu", "text": ["Basan, à l'est du Jourdain, était connu pour son bétail bien nourri."]},
+  {"c": 4, "v": 2, "c2": 4, "v2": 2, "type": "Pouvoir", "text": ["Une stèle montre un roi assyrien tenant des prisonniers par des cordes passées dans les lèvres."]},
+  {"c": 4, "v": 4, "c2": 4, "v2": 4, "type": "Lieu", "text": ["Béthel et Guilgal étaient deux sanctuaires très fréquentés du royaume."]},
+  {"c": 5, "v": 1, "c2": 5, "v2": 1, "type": "Culture", "text": ["Une complainte est un chant de deuil, avec un rythme particulier."]},
+  {"c": 5, "v": 5, "c2": 5, "v2": 5, "type": "Lieu", "text": ["Beer-Schéba, au sud de Juda, était aussi devenu un lieu de culte."]},
+  {"c": 5, "v": 8, "c2": 5, "v2": 9, "type": "Culture", "text": ["Les Pléiades et l'Orion sont des groupes d'étoiles. Beaucoup de peuples anciens adoraient les astres."]},
+  {"c": 5, "v": 10, "c2": 5, "v2": 10, "type": "Coutume", "text": ["Les procès se tenaient à la porte de la ville. Des riches achetaient les juges et les témoins."]},
+  {"c": 5, "v": 11, "c2": 5, "v2": 11, "type": "Objet", "text": ["Les pauvres bâtissaient en briques de terre. La pierre de taille coûtait très cher."]},
+  {"c": 5, "v": 24, "c2": 5, "v2": 24, "type": "Lieu", "text": ["Beaucoup de torrents de la région n'ont de l'eau que pendant la saison des pluies."]},
+  {"c": 5, "v": 26, "c2": 5, "v2": 27, "type": "Culture", "text": ["« La tente de votre roi » et « le piédestal de vos idoles » peuvent aussi se lire comme deux noms, Sikkouth et Kiyyoun. Ce sont sans doute des dieux liés aux astres."]},
+  {"c": 6, "v": 1, "c2": 6, "v2": 1, "type": "Lieu", "text": ["Sion est la forteresse de Jérusalem. Samarie, capitale du nord, était bâtie sur une colline."]},
+  {"c": 6, "v": 2, "c2": 6, "v2": 2, "type": "Lieu", "text": ["Calné et Hamath étaient des villes de Syrie. Gath était une ville philistine."]},
+  {"c": 6, "v": 4, "c2": 6, "v2": 4, "type": "Coutume", "text": ["On servait généralement de la viande aux invités distingués. Au quotidien, on se nourrissait de pain, de fruits, de légumes et de produits laitiers."]},
+  {"c": 6, "v": 10, "c2": 6, "v2": 10, "type": "Coutume", "text": ["Brûler les morts était rare en Israël. On brûlait peut-être des parfums en leur honneur."]},
+  {"c": 6, "v": 12, "c2": 6, "v2": 12, "type": "Objet", "text": ["Les chevaux n'étaient pas ferrés. Les rochers abîmaient leurs sabots."]},
+  {"c": 6, "v": 14, "c2": 6, "v2": 14, "type": "Lieu", "text": ["Ces lieux marquaient les limites nord et sud du pays reconquis par Jéroboam II."]},
+  {"c": 7, "v": 1, "c2": 7, "v2": 1, "type": "Coutume", "text": ["La première coupe allait au roi, comme impôt. Le regain, la seconde pousse, nourrissait la famille et les bêtes."]},
+  {"c": 7, "v": 9, "c2": 7, "v2": 9, "type": "Pouvoir", "text": ["Zacharie, fils de Jéroboam II, a été assassiné après quelques mois de règne."]},
+  {"c": 7, "v": 14, "c2": 7, "v2": 14, "type": "Objet", "text": ["Le sycomore donne de petites figues, que mangeaient les pauvres et le bétail."]},
+  {"c": 8, "v": 2, "c2": 8, "v2": 2, "type": "Culture", "text": ["En hébreu, « fruit mûr » et « fin » se ressemblent."]},
+  {"c": 8, "v": 5, "c2": 8, "v2": 5, "type": "Mesure", "text": ["Les marchands trichaient avec une petite mesure pour vendre et un poids trop lourd pour être payés. On ne vendait ni à la nouvelle lune ni le jour du sabbat."]},
+  {"c": 8, "v": 12, "c2": 8, "v2": 12, "type": "Lieu", "text": ["« D'une mer à l'autre » désigne tout le pays, de la Méditerranée à la mer Morte."]},
+  {"c": 8, "v": 14, "c2": 8, "v2": 14, "type": "Culture", "text": ["Dan avait un sanctuaire avec un veau d'or. À Beer-Schéba, on a retrouvé les restes d'un autel à cornes."]},
+  {"c": 9, "v": 2, "c2": 9, "v2": 2, "type": "Culture", "text": ["On situait le séjour des morts sous la terre."]},
+  {"c": 9, "v": 3, "c2": 9, "v2": 3, "type": "Culture", "text": ["Le serpent de mer est un monstre des anciens récits du Proche-Orient."]},
+  {"c": 9, "v": 7, "c2": 9, "v2": 7, "type": "Lieu", "text": ["Les Ethiopiens vivaient au sud de l'Egypte. Caphtor désigne probablement la Crète."]}
+ ]
+}

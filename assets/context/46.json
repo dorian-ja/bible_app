@@ -1,0 +1,47 @@
+{
+ "book": "1 Corinthiens",
+ "intro": [
+  {
+   "title": "Cadre historique",
+   "text": [
+    "Corinthe, en Grèce, est un grand port de commerce, sur une étroite bande de terre entre deux mers. Sa population est très mélangée."
+   ]
+  },
+  {
+   "title": "Auteur et date",
+   "text": [
+    "Paul a écrit cette lettre à Ephèse, entre 53 et 56 apr. J.-C."
+   ]
+  }
+ ],
+ "notes": [
+  {"c": 1, "v": 22, "c2": 1, "v2": 22, "type": "Culture", "text": ["Les Grecs étaient connus pour leurs écoles de philosophie."]},
+  {"c": 1, "v": 26, "c2": 1, "v2": 26, "type": "Pouvoir", "text": ["La plupart des chrétiens de Corinthe étaient des gens ordinaires. Peu étaient riches."]},
+  {"c": 4, "v": 1, "c2": 4, "v2": 1, "type": "Coutume", "text": ["Un dispensateur, ou intendant, gérait les affaires de son maître."]},
+  {"c": 4, "v": 9, "c2": 4, "v2": 9, "type": "Coutume", "text": ["Des condamnés à mort étaient livrés aux bêtes dans l'arène, en spectacle."]},
+  {"c": 5, "v": 6, "c2": 5, "v2": 7, "type": "Coutume", "text": ["Avant la Pâque, les Juifs faisaient disparaître tout le levain de leur maison."]},
+  {"c": 5, "v": 7, "c2": 5, "v2": 8, "type": "Coutume", "text": ["À la Pâque, on sacrifiait un agneau et on mangeait du pain sans levain."]},
+  {"c": 7, "v": 18, "c2": 7, "v2": 19, "type": "Coutume", "text": ["Pour être acceptés dans la société grecque, certains Juifs cachaient leur circoncision par une opération."]},
+  {"c": 7, "v": 21, "c2": 7, "v2": 23, "type": "Pouvoir", "text": ["L'esclavage était très répandu dans le monde grec et romain. De nombreux chrétiens étaient esclaves."]},
+  {"c": 8, "v": 1, "c2": 11, "v2": 1, "type": "Coutume", "text": ["On offrait des animaux aux dieux dans les temples. Le reste de la viande était vendu au marché."]},
+  {"c": 9, "v": 13, "c2": 9, "v2": 13, "type": "Coutume", "text": ["Les prêtres du Temple de Jérusalem vivaient des offrandes. Il en était de même dans les temples de Corinthe."]},
+  {"c": 9, "v": 24, "c2": 9, "v2": 27, "type": "Coutume", "text": ["Les jeux isthmiques avaient lieu tous les deux ans près de Corinthe. Les athlètes s'entraînaient pendant des mois. Le vainqueur recevait souvent une couronne de feuilles."]},
+  {"c": 10, "v": 3, "c2": 10, "v2": 4, "type": "Culture", "text": ["Selon une ancienne tradition juive, le rocher d'où coulait l'eau suivait les Israélites dans le désert."]},
+  {"c": 11, "v": 3, "c2": 11, "v2": 16, "type": "Coutume", "text": ["Se couvrir la tête suivait les usages de l'époque. Le sens précis de ce passage est discuté."]},
+  {"c": 13, "v": 12, "c2": 13, "v2": 12, "type": "Objet", "text": ["Les miroirs étaient en bronze poli. L'image était floue."]},
+  {"c": 14, "v": 15, "c2": 14, "v2": 17, "type": "Coutume", "text": ["« Amen » était la réponse habituelle de l'assemblée à une prière."]},
+  {"c": 15, "v": 20, "c2": 15, "v2": 20, "type": "Coutume", "text": ["Les prémices sont les premiers fruits de la récolte. On les offrait à Dieu."]},
+  {"c": 15, "v": 25, "c2": 15, "v2": 25, "type": "Coutume", "text": ["Dans l'ancien Proche-Orient, on représentait le roi vainqueur le pied posé sur le cou de ses ennemis."]},
+  {"c": 15, "v": 29, "c2": 15, "v2": 29, "type": "Coutume", "text": ["On ne sait pas exactement en quoi consistait cette pratique. Des auteurs chrétiens plus tardifs l'attribuent à quelques groupes minoritaires."]},
+  {"c": 15, "v": 32, "c2": 15, "v2": 32, "type": "Coutume", "text": ["Voir des condamnés combattre des bêtes était un divertissement courant dans le monde romain."]},
+  {"c": 15, "v": 33, "c2": 15, "v2": 33, "type": "Culture", "text": ["Cette phrase vient du poète grec Ménandre, vers 300 av. J.-C."]},
+  {"c": 15, "v": 35, "c2": 15, "v2": 58, "type": "Culture", "text": ["Beaucoup de Grecs et de Romains croyaient à l'âme immortelle, mais pas à la résurrection du corps."]},
+  {"c": 16, "v": 1, "c2": 16, "v2": 1, "type": "Lieu", "text": ["La Galatie était une province romaine d'Asie mineure, dans la Turquie actuelle."]},
+  {"c": 16, "v": 2, "c2": 16, "v2": 2, "type": "Coutume", "text": ["Les chrétiens se réunissaient le premier jour de la semaine, le dimanche."]},
+  {"c": 16, "v": 5, "c2": 16, "v2": 5, "type": "Lieu", "text": ["La Macédoine était une province romaine, dans le nord de la Grèce."]},
+  {"c": 16, "v": 8, "c2": 16, "v2": 8, "type": "Coutume", "text": ["La Pentecôte avait lieu en mai ou en juin."]},
+  {"c": 16, "v": 20, "c2": 16, "v2": 20, "type": "Coutume", "text": ["On se saluait couramment par un baiser sur la joue."]},
+  {"c": 16, "v": 21, "c2": 16, "v2": 21, "type": "Coutume", "text": ["Les lettres étaient souvent dictées à un scribe. L'auteur ajoutait ici quelques mots de sa main."]},
+  {"c": 16, "v": 22, "c2": 16, "v2": 22, "type": "Culture", "text": ["« Maranatha » est une ancienne prière chrétienne. Elle veut dire « Viens, Seigneur ! »."]}
+ ]
+}

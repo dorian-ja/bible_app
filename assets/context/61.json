@@ -1,0 +1,23 @@
+{
+ "book": "2 Pierre",
+ "intro": [
+  {
+   "title": "Cadre historique",
+   "text": [
+    "La lettre s'adresse probablement aux mêmes lecteurs que la première, en Asie mineure."
+   ]
+  },
+  {
+   "title": "Auteur et date",
+   "text": [
+    "Elle porte le nom de Pierre. Certains spécialistes pensent qu'un autre auteur l'a écrite. Selon la tradition, Pierre est mort à Rome vers 64–65 apr. J.-C."
+   ]
+  }
+ ],
+ "notes": [
+  {"c": 1, "v": 1, "c2": 1, "v2": 1, "type": "Culture", "text": ["Simon était un nom juif très courant. Beaucoup de gens portaient à la fois un nom de leur langue et un nom grec."]},
+  {"c": 1, "v": 19, "c2": 1, "v2": 19, "type": "Culture", "text": ["L'étoile du matin est la planète Vénus. Elle apparaît souvent à l'est, juste avant l'aube."]},
+  {"c": 2, "v": 22, "c2": 2, "v2": 22, "type": "Culture", "text": ["Le second proverbe vient peut-être d'un recueil de dictons, le livre d'Ahiqar, vers 500 av. J.-C."]},
+  {"c": 3, "v": 15, "c2": 3, "v2": 15, "type": "Culture", "text": ["Selon la tradition, Pierre et Paul sont morts à Rome, sous l'empereur Néron, au milieu des années 60 apr. J.-C."]}
+ ]
+}

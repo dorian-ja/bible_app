@@ -28,3 +28,6 @@
 //     expect(find.text('1'), findsOneWidget);
 //   });
 // }
+
+// Sans fonction main, `flutter test` échoue au chargement de ce fichier.
+void main() {}

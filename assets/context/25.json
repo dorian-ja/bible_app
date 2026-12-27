@@ -1,0 +1,31 @@
+{
+ "book": "Lamentations",
+ "intro": [
+  {
+   "title": "Cadre historique",
+   "text": [
+    "Ces poèmes pleurent la destruction de Jérusalem et du Temple par les Babyloniens, en 586 av. J.-C., après un siège de plus de deux ans. Une grande partie des habitants a été déportée."
+   ]
+  },
+  {
+   "title": "Auteur",
+   "text": [
+    "Le livre ne nomme pas son auteur. La tradition l'attribue à Jérémie, présent à Jérusalem à cette époque. Certains spécialistes pensent à un auteur plus tardif."
+   ]
+  }
+ ],
+ "notes": [
+  {"c": 1, "v": 2, "c2": 1, "v2": 2, "type": "Pouvoir", "text": ["Les « amis » de Jérusalem sont ses alliés, comme l'Egypte, qui ne l'ont pas défendue."]},
+  {"c": 1, "v": 3, "c2": 1, "v2": 3, "type": "Époque", "text": ["Les Babyloniens ont déporté des habitants de Juda en 605, en 597, en 586 et en 581 av. J.-C."]},
+  {"c": 1, "v": 4, "c2": 1, "v2": 4, "type": "Lieu", "text": ["Sion désigne Jérusalem. On y venait en pèlerinage pour les grandes fêtes."]},
+  {"c": 1, "v": 15, "c2": 1, "v2": 15, "type": "Objet", "text": ["On foulait le raisin aux pieds dans un pressoir."]},
+  {"c": 1, "v": 19, "c2": 1, "v2": 19, "type": "Époque", "text": ["Le siège a duré de janvier 588 à l'été 586 av. J.-C. Beaucoup de gens sont morts de faim."]},
+  {"c": 2, "v": 6, "c2": 2, "v2": 6, "type": "Objet", "text": ["Une cabane de jardin était un abri léger, monté pour une saison."]},
+  {"c": 2, "v": 8, "c2": 2, "v2": 8, "type": "Objet", "text": ["Le cordeau servait à mesurer, pour bâtir ou pour démolir."]},
+  {"c": 2, "v": 10, "c2": 2, "v2": 10, "type": "Coutume", "text": ["Le sac était une étoffe rude de poil de chèvre ou de chameau. On le portait en signe de deuil et on se couvrait la tête de poussière."]},
+  {"c": 3, "v": 29, "c2": 3, "v2": 30, "type": "Coutume", "text": ["Dans l'ancien Proche-Orient, mettre sa bouche dans la poussière exprimait la soumission."]},
+  {"c": 4, "v": 7, "c2": 4, "v2": 7, "type": "Objet", "text": ["Le mot traduit par « saphir » désigne sans doute le lapis-lazuli, une belle pierre bleue assez tendre pour être sculptée."]},
+  {"c": 4, "v": 12, "c2": 4, "v2": 12, "type": "Époque", "text": ["Plus d'un siècle auparavant, l'armée assyrienne de Sanchérib avait échoué devant Jérusalem."]},
+  {"c": 4, "v": 21, "c2": 4, "v2": 21, "type": "Lieu", "text": ["Uts était une région à l'est ou au sud-est du Jourdain, proche d'Edom."]}
+ ]
+}
