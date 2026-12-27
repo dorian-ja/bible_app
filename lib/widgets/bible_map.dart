@@ -88,6 +88,7 @@ class _BibleMapState extends State<BibleMap> {
   Size _size = Size.zero;
   double _gestureScale = 1;
   Map<int, TextPainter> _labels = const {};
+  List<MapPlace> _landmarks = const [];
 
   bool get _interactive => widget.onSelect != null;
 
@@ -100,7 +101,7 @@ class _BibleMapState extends State<BibleMap> {
   @override
   void didUpdateWidget(BibleMap old) {
     super.didUpdateWidget(old);
-    if (old.places != widget.places) {
+    if (old.places != widget.places || old.base != widget.base) {
       _view = null;
       _buildLabels();
     }
@@ -126,20 +127,34 @@ class _BibleMapState extends State<BibleMap> {
   void _buildLabels() {
     _clearLabels();
     final colors = _MapColors.of(context);
+    final font = Theme.of(context).textTheme.bodyMedium ?? const TextStyle();
     final scaler = MediaQuery.textScalerOf(context)
         .clamp(minScaleFactor: 1, maxScaleFactor: 1.6);
-    _labels = {
+    final places = [
       for (final p in widget.places)
-        if (p.place.isLocated)
-          p.place.id: TextPainter(
-            text: TextSpan(
-              text: _labelOf(p.place),
-              style: colors.labelStyle(p.place.kind),
-            ),
-            textDirection: TextDirection.ltr,
-            textScaler: scaler,
-            maxLines: 1,
-          )..layout(),
+        if (p.place.isLocated) p.place,
+    ];
+    // Un repère d'orientation s'efface devant un lieu du chapitre.
+    _landmarks = [
+      for (final l in widget.base.landmarks)
+        if (!places.any((p) =>
+            p.name.toLowerCase().contains(l.name.toLowerCase()) ||
+            (p.position - l.position).distance < 0.12))
+          l,
+    ];
+    TextPainter label(MapPlace place, {bool landmark = false}) => TextPainter(
+          text: TextSpan(
+            text: _labelOf(place),
+            style: font
+                .merge(colors.labelStyle(place.kind, landmark: landmark)),
+          ),
+          textDirection: TextDirection.ltr,
+          textScaler: scaler,
+          maxLines: 1,
+        )..layout();
+    _labels = {
+      for (final p in places) p.id: label(p),
+      for (final l in _landmarks) l.id: label(l, landmark: true),
     };
   }
 
@@ -211,6 +226,7 @@ class _BibleMapState extends State<BibleMap> {
         painter: _MapPainter(
           base: widget.base,
           places: widget.places,
+          landmarks: _landmarks,
           labels: _labels,
           view: view,
           colors: _MapColors.of(context),
@@ -319,9 +335,15 @@ class _MapColors {
   final Color regionText;
   final Color waterText;
 
-  TextStyle labelStyle(PlaceKind kind) {
+  TextStyle labelStyle(PlaceKind kind, {bool landmark = false}) {
     final halo = [Shadow(color: land, blurRadius: 3), Shadow(color: land, blurRadius: 3)];
     return switch (kind) {
+      PlaceKind.point when landmark => TextStyle(
+          color: regionText,
+          fontSize: 11,
+          fontWeight: FontWeight.w400,
+          shadows: halo,
+        ),
       PlaceKind.region => TextStyle(
           color: regionText,
           fontSize: 13,
@@ -349,6 +371,7 @@ class _MapPainter extends CustomPainter {
   _MapPainter({
     required this.base,
     required this.places,
+    required this.landmarks,
     required this.labels,
     required this.view,
     required this.colors,
@@ -357,6 +380,7 @@ class _MapPainter extends CustomPainter {
 
   final MapBase base;
   final List<ChapterPlace> places;
+  final List<MapPlace> landmarks;
   final Map<int, TextPainter> labels;
   final MapView view;
   final _MapColors colors;
@@ -389,6 +413,13 @@ class _MapPainter extends CustomPainter {
     }
     for (final p in sorted) {
       _paintLabel(canvas, size, p.place, taken);
+    }
+    for (final l in landmarks) {
+      if (_hasMarker(l)) {
+        canvas.drawCircle(view.toScreen(l.position, size), 2,
+            Paint()..color = colors.regionText);
+      }
+      _paintLabel(canvas, size, l, taken);
     }
   }
 
@@ -463,15 +494,21 @@ class _MapPainter extends CustomPainter {
             Offset(at.dx - w / 2, at.dy + 8),
           ]
         : [Offset(at.dx - w / 2, at.dy - h / 2)];
-    for (final spot in spots) {
-      final rect = spot & Size(w, h);
-      final free = !taken.any((r) => r.overlaps(rect.deflate(1)));
-      if (free || (place.id == selected && spot == spots.first)) {
-        label.paint(canvas, spot);
-        taken.add(rect);
-        return;
-      }
+    bool free(Offset spot) {
+      final rect = (spot & Size(w, h)).deflate(1);
+      return !taken.any((r) => r.overlaps(rect));
     }
+
+    final screen = Offset.zero & size;
+    bool inside(Offset spot) =>
+        screen.contains(spot) && screen.contains(spot + Offset(w, h));
+    final open = spots.where(free);
+    final spot = open.where(inside).firstOrNull ??
+        open.firstOrNull ??
+        (place.id == selected ? spots.first : null);
+    if (spot == null) return;
+    label.paint(canvas, spot);
+    taken.add(spot & Size(w, h));
   }
 
   @override
@@ -479,6 +516,7 @@ class _MapPainter extends CustomPainter {
       old.view != view ||
       old.selected != selected ||
       old.places != places ||
+      old.landmarks != landmarks ||
       old.labels != labels ||
       old.colors != colors;
 }

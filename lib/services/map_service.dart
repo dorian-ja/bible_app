@@ -66,9 +66,14 @@ class ChapterPlace {
   }
 }
 
-/// Fond de carte : terres, lacs et fleuves.
+/// Fond de carte : terres, lacs, fleuves et quelques noms pour se situer.
 class MapBase {
-  const MapBase({required this.land, required this.lakes, required this.rivers});
+  const MapBase({
+    required this.land,
+    required this.lakes,
+    required this.rivers,
+    this.landmarks = const [],
+  });
 
   factory MapBase.fromJson(Map<String, dynamic> json) => MapBase(
         // Les mers intérieures sont des contours dans le contour : pair-impair.
@@ -76,11 +81,24 @@ class MapBase {
           ..fillType = PathFillType.evenOdd,
         lakes: _path(json['lakes'] as List, close: true),
         rivers: _path(json['rivers'] as List, close: false),
+        landmarks: [
+          for (final (i, l) in (json['landmarks'] as List).indexed)
+            MapPlace.fromJson(-1 - i, [
+              (l as List)[0],
+              l[1],
+              PlaceCertainty.established.index,
+              l[2],
+              l[3],
+            ]),
+        ],
       );
 
   final Path land;
   final Path lakes;
   final Path rivers;
+
+  /// Repères d'orientation, même si le chapitre n'en parle pas.
+  final List<MapPlace> landmarks;
 
   /// Chaque ligne est une suite d'écarts (longitude, latitude) en millièmes
   /// de degré.
