@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import 'package:bible_app/database/database.dart';
 import 'package:bible_app/pages/lecture_page.dart';
 import 'package:bible_app/services/database_service.dart';
@@ -42,7 +44,8 @@ void main() {
     SharedPreferences.setMockInitialValues({});
     TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger
         .setMockMethodCallHandler(
-            const MethodChannel('flutter_tts'), (_) async => 1);
+            const MethodChannel('flutter_tts'),
+            (call) async => call.method == 'getVoices' ? <Object?>[] : 1);
     db = AppDatabase.forTesting(NativeDatabase.memory());
     DatabaseService.db = db;
     await db.batch((b) => b.insertAll(db.verses, [
@@ -65,8 +68,23 @@ void main() {
     }
   }
 
+  /// Les polices se téléchargent : leur absence ne doit pas compter ici.
+  Future<void> withoutFonts(Future<void> Function() body) async {
+    (Object, StackTrace)? failure;
+    await runZonedGuarded(() async {
+      try {
+        await body();
+      } catch (e, s) {
+        failure = (e, s);
+      }
+    }, (e, s) {
+      if (!'$e'.contains('Failed to load font')) failure ??= (e, s);
+    });
+    if (failure case (final e, final s)) Error.throwWithStackTrace(e, s);
+  }
+
   testWidgets('verset du chapitre déjà affiché : on y va, puis on reste libre',
-      (tester) async {
+      (tester) => withoutFonts(() async {
     await tester.pumpWidget(const MaterialApp(home: Home()));
     await settle(tester);
     final home = tester.state<HomeState>(find.byType(Home));
@@ -90,5 +108,5 @@ void main() {
     await tester.pumpWidget(const SizedBox());
     await tester.runAsync(db.close);
     await tester.pump(const Duration(seconds: 5));
-  });
+  }));
 }
