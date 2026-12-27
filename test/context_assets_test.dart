@@ -28,8 +28,9 @@ void main() {
       e.key: _json('assets/context/${e.value}.json') as Map<String, dynamic>,
   };
 
-  test('les trois premiers livres sont livrés avec toutes leurs notes', () {
+  test('les livres triés sont livrés avec toutes leurs notes', () {
     expect((books['Genèse']!['notes'] as List).length, 134);
+    expect((books['Exode']!['notes'] as List).length, 85);
     expect((books['Ruth']!['notes'] as List).length, 18);
     expect((books['Psaume']!['notes'] as List).length, 117);
   });
