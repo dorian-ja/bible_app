@@ -37,6 +37,7 @@ void main() {
       double textScale = 1,
       Brightness brightness = Brightness.light,
       PeopleGraph? data,
+      PeopleTrail? trail,
       bool fails = false}) async {
     tester.view.physicalSize = size;
     tester.view.devicePixelRatio = 1;
@@ -53,7 +54,8 @@ void main() {
         builder: (context) => TextButton(
           onPressed: () => Navigator.of(context).push(MaterialPageRoute(
             builder: (_) =>
-                PeoplePage(onPassage: read.add, service: service),
+                PeoplePage(
+                    onPassage: read.add, service: service, trail: trail),
           )),
           child: const Text('accueil'),
         ),
@@ -88,6 +90,72 @@ void main() {
     expect(shown(tester), adam);
     expect(find.byType(PeopleCircle), findsOneWidget);
     expect(find.byType(PeopleCloud), findsNothing);
+  });
+
+  testWidgets('toucher un nom ouvre ce personnage, pas son voisin',
+      (tester) async {
+    await open(tester);
+    final cloud = find.byType(PeopleCloud);
+    final scale = tester.getSize(cloud).width / graph.width;
+    final cham = graph.majors.firstWhere((p) => p.name == 'Cham');
+    // Le nom est écrit juste sous le point.
+    await tester.tapAt(tester.getTopLeft(cloud) +
+        cham.position! * scale +
+        const Offset(0, 17));
+    await tester.pumpAndSettle();
+    expect(shown(tester), cham);
+  });
+
+  testWidgets('au retour, le nuage est là où on l\'avait laissé',
+      (tester) async {
+    await open(tester);
+    CloudView? view() =>
+        tester.widget<PeopleCloud>(find.byType(PeopleCloud)).initialView;
+    expect(view(), isNull);
+    await tester.drag(find.byType(PeopleCloud), const Offset(0, -500));
+    await tester.pumpAndSettle();
+    await search(tester, 'Ruth');
+    await tester.pageBack();
+    await tester.pumpAndSettle();
+    expect(view()!.origin.dy, greaterThan(500));
+  });
+
+  testWidgets('après un verset, la page reprend au même personnage',
+      (tester) async {
+    final trail = PeopleTrail();
+    await open(tester, trail: trail);
+    await search(tester, 'Goliath');
+    tester.state<NavigatorState>(find.byType(Navigator)).popUntil(
+        (route) => route.isFirst);
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('accueil'));
+    await tester.pumpAndSettle();
+    expect(shown(tester).name, 'Goliath');
+  });
+
+  testWidgets('recherche vide : les principaux, dans l\'ordre',
+      (tester) async {
+    await open(tester);
+    await tester.tap(find.byTooltip('Chercher un personnage'));
+    await tester.pumpAndSettle();
+    expect(find.widgetWithText(ListTile, 'Adam'), findsOneWidget);
+  });
+
+  testWidgets('un personnage très cité : ses versets par livre',
+      (tester) async {
+    await open(tester);
+    await search(tester, 'Jésus');
+    final scroll = find.descendant(
+        of: find.byType(PersonDetails), matching: find.byType(Scrollable));
+    await tester.scrollUntilVisible(
+        find.widgetWithText(ExpansionTile, 'Matthieu'), 300,
+        scrollable: scroll.first);
+    await tester.pumpAndSettle();
+    await tester.ensureVisible(find.widgetWithText(ExpansionTile, 'Matthieu'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.widgetWithText(ExpansionTile, 'Matthieu'));
+    await tester.pumpAndSettle();
+    expect(find.text('Matthieu 1:1'), findsOneWidget);
   });
 
   testWidgets('chercher, passer à un proche, puis revenir', (tester) async {

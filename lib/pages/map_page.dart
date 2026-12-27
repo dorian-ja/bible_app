@@ -62,22 +62,25 @@ class _MapPageState extends State<MapPage> {
     );
     return Scaffold(
       appBar: AppBar(title: Text(widget.title)),
-      body: LayoutBuilder(
-        builder: (context, box) => box.maxWidth > box.maxHeight
-            ? Row(children: [
-                Expanded(flex: 3, child: map),
-                Expanded(flex: 2, child: list),
-              ])
-            : Column(children: [
-                Expanded(flex: 3, child: map),
-                Expanded(flex: 2, child: list),
-              ]),
+      body: SafeArea(
+        top: false,
+        child: LayoutBuilder(
+          builder: (context, box) => box.maxWidth > box.maxHeight
+              ? Row(children: [
+                  Expanded(flex: 3, child: map),
+                  Expanded(flex: 2, child: list),
+                ])
+              : Column(children: [
+                  Expanded(flex: 3, child: map),
+                  Expanded(flex: 2, child: list),
+                ]),
+        ),
       ),
     );
   }
 
   void _select(ChapterPlace? place) {
     setState(() => _selected = place);
-    if (_list.hasClients) _list.jumpTo(0);
+    if (place != null && _list.hasClients) _list.jumpTo(0);
   }
 }

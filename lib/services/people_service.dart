@@ -40,6 +40,7 @@ class Person {
     this.era,
     this.position,
     this.description,
+    this.otherNames = const [],
   });
 
   factory Person.fromJson(int id, List<dynamic> json) {
@@ -54,6 +55,7 @@ class Person {
           ? Offset((json[4] as num).toDouble(), (json[5] as num).toDouble())
           : null,
       description: json.length > 3 ? json[6] as String : null,
+      otherNames: json.length > 7 ? (json[7] as List).cast<String>() : const [],
     );
   }
 
@@ -69,6 +71,9 @@ class Person {
   final int? era;
   final Offset? position;
   final String? description;
+
+  /// Autres formes du nom, pour la recherche seulement (« Bethsabée »).
+  final List<String> otherNames;
 
   bool get isMajor => era != null;
 
@@ -292,31 +297,41 @@ class PeopleGraph {
     return p.firstMention?.label ?? '';
   }
 
-  /// Noms qui commencent par [query], puis ceux qui le contiennent, puis les
-  /// personnages dont la présentation le cite (« Abram », « Saul »).
+  /// Noms qui commencent par [query], puis ceux qui en ont tous les mots, puis
+  /// les personnages dont la présentation les cite (« Abram », « Saul »).
   List<Person> search(String query) {
-    final q = _plain(query.trim());
+    final q = _plain(query);
     if (q.isEmpty) return const [];
-    final starts = <Person>[], contains = <Person>[], described = <Person>[];
+    final words = q.split(' ');
+    bool has(String text) {
+      final parts = text.split(' ');
+      return words.every((w) => parts.any((p) => p.startsWith(w)));
+    }
+
+    final starts = <Person>[], named = <Person>[], described = <Person>[];
     for (final p in people) {
-      final name = _plain(p.name);
-      if (name.startsWith(q)) {
+      final names = [_plain(p.name), for (final n in p.otherNames) _plain(n)];
+      if (names.any((n) => n.startsWith(q))) {
         starts.add(p);
-      } else if (name.contains(q)) {
-        contains.add(p);
-      } else if (p.description != null && _plain(p.description!).contains(q)) {
+      } else if (names.any(has)) {
+        named.add(p);
+      } else if (p.description != null &&
+          has('${names.join(' ')} ${_plain(p.description!)}')) {
         described.add(p);
       }
     }
     int byFame(Person a, Person b) => b.verses.length.compareTo(a.verses.length);
     return [
       ...starts..sort(byFame),
-      ...contains..sort(byFame),
+      ...named..sort(byFame),
       ...described..sort(byFame),
     ];
   }
 
-  static String _plain(String text) => removeDiacritics(text.toLowerCase());
+  /// Sans accents ni majuscules ; tirets et apostrophes valent des espaces.
+  static String _plain(String text) => removeDiacritics(text.toLowerCase())
+      .replaceAll(RegExp('[^a-z0-9]+'), ' ')
+      .trim();
 }
 
 /// Lit les personnages livrés avec l'appli (`assets/people/`).

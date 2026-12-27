@@ -6,13 +6,23 @@ import '../widgets/people_cloud.dart';
 import '../widgets/people_colors.dart';
 import '../widgets/person_details.dart';
 
+/// Où l'on en était : gardé d'une ouverture de la page à l'autre, pour
+/// reprendre après la lecture d'un verset.
+class PeopleTrail {
+  /// Personnages ouverts l'un après l'autre ; vide, on voit le nuage.
+  final List<Person> path = [];
+  CloudView? view;
+}
+
 /// Les personnages de la Bible et ce qui les unit.
 class PeoplePage extends StatefulWidget {
-  const PeoplePage({super.key, required this.onPassage, this.service});
+  const PeoplePage(
+      {super.key, required this.onPassage, this.service, this.trail});
 
   /// Ouvre un passage dans la lecture.
   final ValueChanged<Passage> onPassage;
   final PeopleService? service;
+  final PeopleTrail? trail;
 
   @override
   State<PeoplePage> createState() => _PeoplePageState();
@@ -21,8 +31,8 @@ class PeoplePage extends StatefulWidget {
 class _PeoplePageState extends State<PeoplePage> {
   late Future<PeopleGraph> _graph = _load();
 
-  /// Personnages ouverts l'un après l'autre ; vide, on voit le nuage.
-  final List<Person> _path = [];
+  late final PeopleTrail _trail = widget.trail ?? PeopleTrail();
+  List<Person> get _path => _trail.path;
   Set<LinkKind> _kinds = LinkKind.values.toSet();
 
   // L'erreur est affichée par le FutureBuilder, même si elle le devance.
@@ -54,13 +64,15 @@ class _PeoplePageState extends State<PeoplePage> {
     return PopScope(
       canPop: _path.isEmpty,
       onPopInvokedWithResult: (didPop, _) {
-        if (!didPop) setState(_path.removeLast);
+        if (!didPop && _path.isNotEmpty) setState(_path.removeLast);
       },
       child: FutureBuilder(
         future: _graph,
         builder: (context, snapshot) {
           final graph = snapshot.data;
           return Scaffold(
+            // Le clavier de la recherche ne doit pas déplacer le nuage.
+            resizeToAvoidBottomInset: false,
             appBar: AppBar(
               title: const Text('Personnages'),
               actions: [
@@ -79,7 +91,7 @@ class _PeoplePageState extends State<PeoplePage> {
               ],
             ),
             body: graph != null
-                ? _body(graph)
+                ? SafeArea(top: false, child: _body(graph))
                 : Center(
                     child: snapshot.hasError
                         ? Column(
@@ -107,33 +119,38 @@ class _PeoplePageState extends State<PeoplePage> {
     final person = _path.lastOrNull;
     return Column(
       children: [
-        Padding(
-          padding: const EdgeInsets.symmetric(horizontal: 12),
-          child: Row(
-            children: [
-              for (final kind in LinkKind.values)
-                Flexible(
-                  child: Padding(
+        Align(
+          alignment: Alignment.centerLeft,
+          child: SingleChildScrollView(
+            scrollDirection: Axis.horizontal,
+            padding: const EdgeInsets.symmetric(horizontal: 12),
+            child: Row(
+              children: [
+                for (final kind in LinkKind.values)
+                  Padding(
                     padding: const EdgeInsets.only(right: 8),
-                    child: FittedBox(
-                      fit: BoxFit.scaleDown,
-                      child: FilterChip(
-                        label: Text(kind.label),
-                        avatar: Icon(Icons.circle,
-                            size: 12, color: kind.color(context)),
-                        showCheckmark: false,
-                        selected: _kinds.contains(kind),
-                        onSelected: (_) => _toggle(kind),
-                      ),
+                    child: FilterChip(
+                      label: Text(kind.label),
+                      avatar: Icon(Icons.circle,
+                          size: 12, color: kind.color(context)),
+                      showCheckmark: false,
+                      selected: _kinds.contains(kind),
+                      onSelected: (_) => _toggle(kind),
                     ),
                   ),
-                ),
-            ],
+              ],
+            ),
           ),
         ),
         Expanded(
           child: person == null
-              ? PeopleCloud(graph: graph, kinds: _kinds, onSelect: _open)
+              ? PeopleCloud(
+                  graph: graph,
+                  kinds: _kinds,
+                  onSelect: _open,
+                  initialView: _trail.view,
+                  onViewChanged: (view) => _trail.view = view,
+                )
               : _personView(graph, person),
         ),
       ],
@@ -149,24 +166,7 @@ class _PeoplePageState extends State<PeoplePage> {
               if (_kinds.contains(r.kind)) r,
           ]),
     ];
-    final hidden = ties.length - PeopleCircle.maxTies;
-    final circle = Column(
-      children: [
-        Expanded(
-          child: PeopleCircle(person: person, ties: ties, onSelect: _open),
-        ),
-        if (hidden > 0)
-          Padding(
-            padding: const EdgeInsets.symmetric(vertical: 4),
-            child: Text(
-              hidden == 1
-                  ? '1 autre lien dans la fiche'
-                  : '$hidden autres liens dans la fiche',
-              style: Theme.of(context).textTheme.bodySmall,
-            ),
-          ),
-      ],
-    );
+    final circle = PeopleCircle(person: person, ties: ties, onSelect: _open);
     final details = PersonDetails(
       key: ValueKey(person.id),
       graph: graph,
@@ -231,14 +231,13 @@ class _PeopleSearch extends SearchDelegate<Person?> {
 
   @override
   Widget buildSuggestions(BuildContext context) {
-    final results = graph.search(query);
+    // Sans recherche : les principaux, dans l'ordre de l'histoire.
+    final results = query.trim().isEmpty ? graph.majors : graph.search(query);
     if (results.isEmpty) {
-      return Center(
+      return const Center(
         child: Padding(
-          padding: const EdgeInsets.all(24),
-          child: Text(query.trim().isEmpty
-              ? 'Tapez un nom, par exemple « Ruth ».'
-              : 'Aucun personnage trouvé.'),
+          padding: EdgeInsets.all(24),
+          child: Text('Aucun personnage trouvé.'),
         ),
       );
     }

@@ -25,6 +25,9 @@ class PersonDetails extends StatefulWidget {
 class _PersonDetailsState extends State<PersonDetails> {
   static const int _step = 12;
 
+  /// Au-delà, les versets sont rangés par livre.
+  static const int _byBook = 48;
+
   int _shownVerses = _step;
 
   @override
@@ -70,24 +73,57 @@ class _PersonDetailsState extends State<PersonDetails> {
                 ?.copyWith(fontWeight: FontWeight.bold),
           ),
           const SizedBox(height: 8),
-          Wrap(
-            spacing: 8,
-            children: [
-              for (final code in verses.take(_shownVerses))
-                _PassageChip(Passage.fromCode(code), widget.onPassage),
-            ],
-          ),
-          if (_shownVerses < verses.length)
+          if (verses.length > _byBook)
+            ..._books(verses)
+          else
+            Wrap(
+              spacing: 8,
+              children: [
+                for (final code in verses.take(_shownVerses))
+                  _PassageChip(Passage.fromCode(code), widget.onPassage),
+              ],
+            ),
+          if (verses.length <= _byBook && _shownVerses < verses.length)
             Align(
               alignment: Alignment.centerLeft,
               child: TextButton(
-                onPressed: () => setState(() => _shownVerses += _step * 4),
+                onPressed: () => setState(() => _shownVerses = verses.length),
                 child: const Text('Voir plus de versets'),
               ),
             ),
         ],
       ],
     );
+  }
+
+  /// Un volet par livre : ses versets ne sont construits qu'à l'ouverture.
+  List<Widget> _books(List<int> verses) {
+    final books = <String, List<Passage>>{};
+    for (final code in verses) {
+      final p = Passage.fromCode(code);
+      (books[p.book] ??= []).add(p);
+    }
+    return [
+      for (final MapEntry(key: book, value: passages) in books.entries)
+        ExpansionTile(
+          key: PageStorageKey('${widget.person.id} $book'),
+          tilePadding: EdgeInsets.zero,
+          shape: const Border(),
+          title: Text(book, style: const TextStyle(fontSize: 15)),
+          subtitle: Text(passages.length == 1
+              ? '1 verset'
+              : '${passages.length} versets'),
+          expandedAlignment: Alignment.centerLeft,
+          children: [
+            Wrap(
+              spacing: 8,
+              children: [
+                for (final p in passages) _PassageChip(p, widget.onPassage),
+              ],
+            ),
+          ],
+        ),
+    ];
   }
 
   List<Widget> _section(BuildContext context, LinkKind kind, List<Tie> ties) {

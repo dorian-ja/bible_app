@@ -52,11 +52,17 @@ class PeopleCloud extends StatefulWidget {
     required this.graph,
     required this.kinds,
     required this.onSelect,
+    this.initialView,
+    this.onViewChanged,
   });
 
   final PeopleGraph graph;
   final Set<LinkKind> kinds;
   final ValueChanged<Person> onSelect;
+
+  /// Cadrage à retrouver, sinon le début de l'histoire.
+  final CloudView? initialView;
+  final ValueChanged<CloudView>? onViewChanged;
 
   @override
   State<PeopleCloud> createState() => _PeopleCloudState();
@@ -65,11 +71,14 @@ class PeopleCloud extends StatefulWidget {
 class _PeopleCloudState extends State<PeopleCloud> {
   static const double _tapRadius = 30;
 
-  CloudView? _view;
+  late CloudView? _view = widget.initialView;
   Size _size = Size.zero;
   double _gestureScale = 1;
   Map<int, TextPainter> _names = const {};
   List<TextPainter> _eras = const [];
+
+  /// Emplacement des noms au dernier dessin : on peut les toucher.
+  final Map<int, Rect> _nameRects = {};
 
   /// Un peu de vide en bas : les boutons ne cachent pas les derniers noms.
   Size get _cloud => Size(widget.graph.width, widget.graph.height + 90);
@@ -124,13 +133,20 @@ class _PeopleCloudState extends State<PeopleCloud> {
     _eras = const [];
   }
 
-  void _move(CloudView view) =>
-      setState(() => _view = view.clamped(_size, _cloud));
+  void _move(CloudView view) {
+    setState(() => _view = view.clamped(_size, _cloud));
+    widget.onViewChanged?.call(_view!);
+  }
 
   void _onTap(TapUpDetails details) {
     Person? nearest;
     var best = _tapRadius;
     for (final p in widget.graph.majors) {
+      if (_nameRects[p.id]?.inflate(2).contains(details.localPosition) ??
+          false) {
+        nearest = p;
+        break;
+      }
       final d =
           (_view!.toScreen(p.position!) - details.localPosition).distance;
       if (d < best) {
@@ -162,36 +178,52 @@ class _PeopleCloudState extends State<PeopleCloud> {
     return LayoutBuilder(builder: (context, constraints) {
       final size = constraints.biggest;
       if (size != _size || _view == null) {
-        _size = size;
-        // À l'ouverture : toute la largeur, au début de l'histoire.
-        _view = CloudView(Offset.zero, math.min(size.width / _cloud.width, 1.4))
+        final view = _view;
+        // À l'ouverture : toute la largeur, au début de l'histoire. Quand
+        // l'écran tourne, le même endroit reste au centre.
+        _view = (view == null
+                ? CloudView(
+                    Offset.zero, math.min(size.width / _cloud.width, 1.4))
+                : _size.isEmpty
+                    ? view
+                    : CloudView(
+                        view.toCloud(_size.center(Offset.zero)) -
+                            size.center(Offset.zero) / view.scale,
+                        view.scale))
             .clamped(size, _cloud);
+        _size = size;
       }
       final center = size.center(Offset.zero);
       return ClipRect(
         child: Stack(
           children: [
-            Listener(
-              onPointerSignal: _onPointerSignal,
-              child: GestureDetector(
-                behavior: HitTestBehavior.opaque,
-                excludeFromSemantics: true,
-                onTapUp: _onTap,
-                onScaleStart: (_) => _gestureScale = 1,
-                onScaleUpdate: _onScaleUpdate,
-                child: CustomPaint(
-                  size: size,
-                  painter: _CloudPainter(
-                    graph: widget.graph,
-                    kinds: widget.kinds,
-                    view: _view!,
-                    names: _names,
-                    eras: _eras,
-                    colors: {
-                      for (final k in LinkKind.values) k: k.color(context),
-                    },
-                    scheme: Theme.of(context).colorScheme,
-                    background: Theme.of(context).scaffoldBackgroundColor,
+            Semantics(
+              label: 'Nuage des personnages. La recherche en donne la liste.',
+              child: Listener(
+                onPointerSignal: _onPointerSignal,
+                child: GestureDetector(
+                  behavior: HitTestBehavior.opaque,
+                  excludeFromSemantics: true,
+                  onTapUp: _onTap,
+                  onScaleStart: (_) => _gestureScale = 1,
+                  onScaleUpdate: _onScaleUpdate,
+                  child: RepaintBoundary(
+                    child: CustomPaint(
+                      size: size,
+                      painter: _CloudPainter(
+                        graph: widget.graph,
+                        kinds: widget.kinds,
+                        view: _view!,
+                        names: _names,
+                        nameRects: _nameRects,
+                        eras: _eras,
+                        colors: {
+                          for (final k in LinkKind.values) k: k.color(context),
+                        },
+                        scheme: Theme.of(context).colorScheme,
+                        background: Theme.of(context).scaffoldBackgroundColor,
+                      ),
+                    ),
                   ),
                 ),
               ),
@@ -230,6 +262,7 @@ class _CloudPainter extends CustomPainter {
     required this.kinds,
     required this.view,
     required this.names,
+    required this.nameRects,
     required this.eras,
     required this.colors,
     required this.scheme,
@@ -240,6 +273,9 @@ class _CloudPainter extends CustomPainter {
   final Set<LinkKind> kinds;
   final CloudView view;
   final Map<int, TextPainter> names;
+
+  /// Rempli au dessin, pour savoir quel nom est touché.
+  final Map<int, Rect> nameRects;
   final List<TextPainter> eras;
   final Map<LinkKind, Color> colors;
   final ColorScheme scheme;
@@ -280,6 +316,7 @@ class _CloudPainter extends CustomPainter {
       for (final p in graph.majors)
         if (near.contains(view.toScreen(p.position!))) p,
     ]..sort((a, b) => graph.degreeOf(b).compareTo(graph.degreeOf(a)));
+    nameRects.clear();
     final dots = <Rect>[];
     for (final p in people) {
       final at = view.toScreen(p.position!);
@@ -299,6 +336,7 @@ class _CloudPainter extends CustomPainter {
           Paint()..color = background.withValues(alpha: 0.75));
       label.paint(canvas, rect.topLeft);
       taken.add(rect);
+      nameRects[p.id] = rect;
     }
   }
 

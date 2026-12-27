@@ -57,6 +57,19 @@ void main() {
     expect(names['Aï']!.place.certainty, PlaceCertainty.debated);
   });
 
+  test('Josué 15 : deux villes du même nom restent distinctes', () async {
+    final places = await service.placesOf('Josué', 15);
+    final soco = places.where((p) => p.place.name == 'Soco').toList();
+    expect(soco.map((p) => p.versesLabel), ['v. 35', 'v. 48']);
+    expect((soco[0].place.position - soco[1].place.position).distance,
+        greaterThan(0.2));
+  });
+
+  test('Apocalypse 18 : Babylone n\'est pas placée sur la carte', () async {
+    final places = await service.placesOf('Apocalypse', 18);
+    expect(places.single.place.isLocated, isFalse);
+  });
+
   test('un chapitre sans lieu donne une liste vide', () async {
     expect(await service.placesOf('Psaume', 23), isEmpty);
   });

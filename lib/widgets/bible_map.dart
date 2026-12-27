@@ -226,16 +226,18 @@ class _BibleMapState extends State<BibleMap> {
       }
       final view = _view ??= MapView.fit(widget.places, size,
           right: _interactive ? _buttonsWidth : 0);
-      final map = CustomPaint(
-        size: size,
-        painter: _MapPainter(
-          base: widget.base,
-          places: widget.places,
-          landmarks: _landmarks,
-          labels: _labels,
-          view: view,
-          colors: _MapColors.of(context),
-          selected: widget.selected?.place.id,
+      final map = RepaintBoundary(
+        child: CustomPaint(
+          size: size,
+          painter: _MapPainter(
+            base: widget.base,
+            places: widget.places,
+            landmarks: _landmarks,
+            labels: _labels,
+            view: view,
+            colors: _MapColors.of(context),
+            selected: widget.selected?.place.id,
+          ),
         ),
       );
       if (!_interactive) return ClipRect(child: ExcludeSemantics(child: map));
