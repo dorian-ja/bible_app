@@ -16,6 +16,9 @@ class DatabaseService {
     return _db!;
   }
 
+  @visibleForTesting
+  static set db(AppDatabase value) => _db = value;
+
   /// Retourne la Bible complète depuis le cache mémoire (chargé une seule fois).
   static Future<Map<String, dynamic>> getBibleData() async {
     if (_bibleCache != null) return _bibleCache!;
