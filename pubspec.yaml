@@ -43,5 +43,6 @@ dev_dependencies:
 flutter:
   assets:
     - assets/bible.json
+    - assets/context/
     - assets/MyOwnBible_logo_trans.png
   uses-material-design: true

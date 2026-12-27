@@ -7,6 +7,7 @@ import 'package:path_provider/path_provider.dart';
 import 'package:share_plus/share_plus.dart';
 import '../services/database_service.dart';
 import '../services/notification_service.dart';
+import '../widgets/sources_dialog.dart';
 import '../main.dart' show themeService;
 
 class SettingsPage extends StatefulWidget {
@@ -230,6 +231,13 @@ class _SettingsPageState extends State<SettingsPage> {
                   title: const Text('Exporter mes données'),
                   subtitle: const Text('Favoris, notes et prières au format JSON'),
                   onTap: _exportData,
+                ),
+                const Divider(),
+                ListTile(
+                  leading: const Icon(Icons.menu_book_outlined),
+                  title: const Text('Sources et licences'),
+                  subtitle: const Text('Origine des notes de contexte'),
+                  onTap: () => showSourcesDialog(context),
                 ),
                 const Divider(),
                 Padding(

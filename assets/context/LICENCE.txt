@@ -1,0 +1,12 @@
+Les fichiers JSON de ce dossier (notes de contexte et introductions) sont
+adaptés de :
+
+- Aquifer Open Study Notes, https://github.com/BibleAquifer/AquiferOpenStudyNotes
+- Aquifer Open Study Notes (Book Intros), https://github.com/BibleAquifer/AquiferOpenStudyNotesBookIntros
+
+© 2026 Mission Mutual. Adaptés de Tyndale Open Study Notes,
+© 2023 Tyndale House Publishers.
+
+Licence : CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0
+Modifications pour MyOwnBible : notes sélectionnées, raccourcies et parfois
+adaptées ; introductions résumées. Ces fichiers restent sous la même licence.
