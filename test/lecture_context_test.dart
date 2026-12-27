@@ -65,7 +65,7 @@ void main() {
     await tester.pump();
     await tester.pumpWidget(page('Genèse', 11, service));
     service.answers['Genèse']?.complete(genesis);
-    await tester.pump();
+    await tester.pumpAndSettle();
     expect(button, findsOneWidget);
   });
 
