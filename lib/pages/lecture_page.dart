@@ -108,7 +108,8 @@ class _LecturePageState extends State<LecturePage>
   void _onTtsChanged() {
     if (mounted) {
       setState(() {});
-      _scrollToCurrentVerse();
+      // À l'arrêt, ne pas détourner le défilement vers un verset demandé.
+      if (_tts.isPlaying) _scrollToCurrentVerse();
     }
   }
 
@@ -126,6 +127,13 @@ class _LecturePageState extends State<LecturePage>
   @override
   void didUpdateWidget(covariant LecturePage oldWidget) {
     super.didUpdateWidget(oldWidget);
+    // Une demande déjà suivie ne doit pas ramener en arrière.
+    if (widget.initialBook == null ||
+        (widget.initialBook == oldWidget.initialBook &&
+            widget.initialChapter == oldWidget.initialChapter &&
+            widget.initialVerse == oldWidget.initialVerse)) {
+      return;
+    }
     if ((widget.initialBook != null && widget.initialBook != selectedBook) ||
         (widget.initialChapter != null &&
             widget.initialChapter != selectedChapter)) {
@@ -138,6 +146,16 @@ class _LecturePageState extends State<LecturePage>
         if (!mounted) return;
         await _loadDataForSelection();
         if (mounted) widget.onRedirectionConsumed?.call();
+      });
+    } else {
+      // Chapitre déjà affiché : il suffit d'aller au verset.
+      final verse = widget.initialVerse;
+      WidgetsBinding.instance.addPostFrameCallback((_) {
+        if (!mounted) return;
+        if (verse != null) {
+          _chapterVerses.isEmpty ? _targetVerse = verse : _scrollToVerse(verse);
+        }
+        widget.onRedirectionConsumed?.call();
       });
     }
   }

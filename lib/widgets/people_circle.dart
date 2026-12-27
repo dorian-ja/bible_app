@@ -17,15 +17,47 @@ class PeopleCircle extends StatelessWidget {
 
   static const int maxTies = 12;
 
+  /// Moins de proches quand la place manque, pour qu'ils restent lisibles.
+  static int _limit(Size size) => size.height < 260 ? 8 : maxTies;
+
   final Person person;
   final List<Tie> ties;
   final ValueChanged<Person> onSelect;
 
   @override
   Widget build(BuildContext context) {
-    final shown = ties.take(maxTies).toList();
-    final theme = Theme.of(context);
     return LayoutBuilder(builder: (context, constraints) {
+      final shown = ties.take(_limit(constraints.biggest)).toList();
+      final hidden = ties.length - shown.length;
+      return Column(
+        children: [
+          Expanded(child: _circle(shown)),
+          if (hidden > 0)
+            Padding(
+              padding: const EdgeInsets.symmetric(vertical: 4),
+              child: Text(
+                hidden == 1
+                    ? '1 autre lien dans la fiche'
+                    : '$hidden autres liens dans la fiche',
+                style: Theme.of(context).textTheme.bodySmall,
+              ),
+            ),
+        ],
+      );
+    });
+  }
+
+  Widget _circle(List<Tie> shown) {
+    // Deux proches du même nom : le nom complet les distingue.
+    String nameOf(Person p) {
+      final name = shortName(p);
+      return shown.where((t) => shortName(t.person) == name).length > 1
+          ? p.name
+          : name;
+    }
+
+    return LayoutBuilder(builder: (context, constraints) {
+      final theme = Theme.of(context);
       final size = constraints.biggest;
       final center = size.center(Offset.zero);
       final box = Size(math.min(92, size.width / 4), 50);
@@ -60,7 +92,7 @@ class PeopleCircle extends StatelessWidget {
               rect: Rect.fromCenter(
                   center: place(i), width: box.width, height: box.height),
               child: _Node(
-                name: shortName(t.person),
+                name: nameOf(t.person),
                 semantics: '${t.person.name}, '
                     '${t.relations.map((r) => r.label).join(', ')}',
                 onTap: () => onSelect(t.person),

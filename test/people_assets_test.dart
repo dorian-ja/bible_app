@@ -92,11 +92,33 @@ void main() {
     expect(graph.people.where((p) => p.name == 'Eternel'), isEmpty);
   });
 
+  test('les versets sont ceux de la bonne personne', () {
+    List<String> verses(String name) =>
+        [for (final c in named(name).verses) Passage.fromCode(c).label];
+    expect(verses('Jésus').first, 'Matthieu 1:1');
+    expect(verses('Jésus'), contains('Matthieu 4:4'));
+    expect(verses('Marie, mère de Jésus'), isNot(contains('Luc 24:10')));
+    expect(verses('Jézabel'), isNot(contains('Apocalypse 2:20')));
+    expect(ties('Roboam').keys, isNot(contains('Abichaïl')));
+  });
+
   test('la recherche trouve les anciens noms et ignore les accents', () {
     expect(graph.search('elie').first.name, 'Elie');
     expect(graph.search('abram').map((p) => p.name), contains('Abraham'));
     expect(graph.search('saul').first.name, 'Saül');
     expect(graph.search('saul').map((p) => p.name), contains('Paul'));
+    for (final (query, name) in [
+      ('Bethsabée', 'Bath-Schéba'),
+      ('booz', 'Boaz'),
+      ('Jean Baptiste', 'Jean-Baptiste'),
+      ('ponce pilate', 'Pilate'),
+      ('Simon Pierre', 'Pierre'),
+      ('marie madeleine', 'Marie de Magdala'),
+      ('Nabuchodonosor', 'Nebucadnetsar'),
+      ('arimathée', "Joseph d'Arimathée"),
+    ]) {
+      expect(graph.search(query).firstOrNull?.name, name, reason: query);
+    }
     expect(graph.search('  '), isEmpty);
     expect(graph.search('xyz'), isEmpty);
   });

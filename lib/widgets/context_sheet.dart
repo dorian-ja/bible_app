@@ -258,7 +258,10 @@ class _MapSection extends StatefulWidget {
 }
 
 class _MapSectionState extends State<_MapSection> {
-  late final Future<(MapBase, List<ChapterPlace>)> _data = _load();
+  /// Au-delà, la carte en plein écran donne la liste entière.
+  static const int _maxTiles = 20;
+
+  late Future<(MapBase, List<ChapterPlace>)> _data = _load();
 
   Future<(MapBase, List<ChapterPlace>)> _load() async => (
         await widget.service.loadBase(),
@@ -283,8 +286,19 @@ class _MapSectionState extends State<_MapSection> {
       future: _data,
       builder: (context, snapshot) {
         if (snapshot.hasError) {
-          return Text("La carte n'a pas pu être chargée.",
-              style: _bodyStyle(context));
+          return Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Text("La carte n'a pas pu être chargée.",
+                  style: _bodyStyle(context)),
+              TextButton(
+                onPressed: () => setState(() {
+                  _data = _load()..ignore();
+                }),
+                child: const Text('Réessayer'),
+              ),
+            ],
+          );
         }
         final data = snapshot.data;
         if (data == null) {
@@ -333,11 +347,16 @@ class _MapSectionState extends State<_MapSection> {
             ],
             const MapLegend(),
             const SizedBox(height: 8),
-            for (final p in places)
+            for (final p in places.take(_maxTiles))
               Material(
                 type: MaterialType.transparency,
                 child:
                     PlaceTile(item: p, onTap: () => _open(base, places, p)),
+              ),
+            if (places.length > _maxTiles)
+              TextButton(
+                onPressed: () => _open(base, places),
+                child: Text('Voir les ${places.length} lieux'),
               ),
           ],
         );
