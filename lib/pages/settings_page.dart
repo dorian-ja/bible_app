@@ -236,7 +236,7 @@ class _SettingsPageState extends State<SettingsPage> {
                 ListTile(
                   leading: const Icon(Icons.menu_book_outlined),
                   title: const Text('Sources et licences'),
-                  subtitle: const Text('Origine des notes de contexte'),
+                  subtitle: const Text('Origine des notes et des données'),
                   onTap: () => showSourcesDialog(context),
                 ),
                 const Divider(),

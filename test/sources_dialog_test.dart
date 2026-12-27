@@ -23,6 +23,9 @@ void main() {
       'raccourcies',
       'introductions',
       'https://github.com/BibleAquifer',
+      'OpenBible.info',
+      'creativecommons.org/licenses/by/4.0',
+      'Natural Earth',
     ]) {
       expect(find.textContaining(mention), findsOneWidget, reason: mention);
     }
