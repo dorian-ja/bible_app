@@ -87,8 +87,9 @@ class _PeoplePageState extends State<PeoplePage> {
                               const Text(
                                   "Les personnages n'ont pas pu être chargés."),
                               TextButton(
-                                onPressed: () =>
-                                    setState(() => _graph = _load()),
+                                onPressed: () => setState(() {
+                                  _graph = _load();
+                                }),
                                 child: const Text('Réessayer'),
                               ),
                             ],
